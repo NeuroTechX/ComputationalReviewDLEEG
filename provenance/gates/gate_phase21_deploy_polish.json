@@ -1,0 +1,198 @@
+{
+  "gate": "phase_21_deploy_polish",
+  "attempt": 1,
+  "timestamp_utc": "2026-12-06T23:06:08Z",
+  "repository": "https://github.com/NeuroTechX/ComputationalReviewDLEEG",
+  "branch": "review-v1",
+  "commit": "6459f5f1b510d1eb8f9634ad6f6d2596e1b34516",
+  "verdict": "FAIL_REQUIRES_FIX",
+  "deploy_accessible": false,
+  "input_source": "local_myst_site_build_substitute",
+  "input_situation": "User instructed a push to a new branch only. Deploy workflows trigger on main only, so no Pages build/deployment exists for review-v1; the existing Pages site serves main (unmodified template) and was not used. Static HTML export cannot run in this sandbox (site-server stage fails: uv_interface_addresses returned Unknown system error 1). Tier A checks were adapted to the built site data in _build/site (content/*.json ASTs, public/, config.json, myst.xref.json).",
+  "toolchain": {
+    "mystmd": "1.13.0",
+    "node": "v22.23.5",
+    "command": "node <myst env>/mystmd_py/myst.cjs build --html"
+  },
+  "prior_gate": "20V passed at this commit (va609b505_gate_repository_push_validation.json)",
+  "tier_a_summary": {
+    "pass": [
+      "DEPLOY_ARTIFACT_AVAILABLE",
+      "NO_FRONTMATTER_LEAK",
+      "FIGURE_DROPDOWN_COMPLETE",
+      "FIGURE_ASSETS_RESOLVE",
+      "PLUGIN_DATA_BOUND",
+      "DIRECTIVE_RENDERED_OK",
+      "FORBIDDEN_LEXICON_DEPLOYED",
+      "AUTHOR_IDENTITY_DEPLOYED"
+    ],
+    "fail": [
+      "INTERNAL_LINK_HEALTH"
+    ],
+    "not_applicable": [
+      "BUILD_GREEN_AT_HEAD"
+    ]
+  },
+  "tier_b_blocked": [
+    "PER_PAGE_HTTP_200",
+    "EXTERNAL_LINK_HEALTH"
+  ],
+  "checks": {
+    "BUILD_GREEN_AT_HEAD": {
+      "tier": "A",
+      "verdict": "NOT_APPLICABLE_BRANCH_ONLY",
+      "ci_status": "not_applicable_branch_only",
+      "evidence": [
+        "deploy.yml, plugins.yml, skills.yml trigger on push/pull_request to main only; no CI run exists for review-v1 @ 6459f5f.",
+        "Substitute: local `myst build --html` (mystmd 1.13.0, node 22.23.5): content stage built 16 pages in 17 s with 0 build warnings other than 11 myst.yml contributors extra-key/no-given-name notices; process then exited 1 at the documented site-server stage (uv_interface_addresses returned Unknown system error 1).",
+        "deploy.yml (identical to main, 0 diff lines) executes all figures/notebooks/*.ipynb before myst build. jupyter kernels cannot start in this sandbox (38/38 failed at kernel_info, infrastructure). Fallback: each notebook's code cells run with plain Python in the notebook directory with '' on sys.path (ipykernel-equivalent): 38/38 exit 0; regenerated PNGs byte-identical to committed PNGs 38/38."
+      ],
+      "local_build": {
+        "pages_built": 16,
+        "content_stage": "pass",
+        "site_server_stage": "fail_sandbox_uv_interface_addresses",
+        "notebooks_exec_plain_python": "38/38 exit 0"
+      }
+    },
+    "DEPLOY_ARTIFACT_AVAILABLE": {
+      "tier": "A",
+      "verdict": "PASS_SUBSTITUTE",
+      "evidence": [
+        "No Pages artifact or deployment exists for review-v1 (workflows gate on main); live Pages URL serves the unmodified template on main and was NOT used.",
+        "Substitute input: local _build/site (config.json, myst.xref.json with 203 references, 16 content/*.json page ASTs, 61 public/ assets)."
+      ]
+    },
+    "PER_PAGE_HTTP_200": {
+      "tier": "B",
+      "verdict": "BLOCKED_DEPLOY_INACCESSIBLE",
+      "evidence": [
+        "No deployment of review-v1. Pages expected after deploy: 16 (index + 15 TOC slugs: architectures, brain-computer-interfaces, clinical-applications, cognitive-affective, conclusion, datasets-evaluation, evidence-database, foundation-models, input-representations, interpretability, introduction, methods, provenance, reproducibility, transfer-generalisation)."
+      ]
+    },
+    "NO_FRONTMATTER_LEAK": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "0 text nodes matching ^---$ or YAML keys (title:/subtitle:/authors:/kernelspec:/exports:/numbering:/label:/name:/class:) across 16 page ASTs; 0 thematicBreak nodes at block level; frontmatter title/subtitle parsed into index.json frontmatter."
+      ]
+    },
+    "FIGURE_DROPDOWN_COMPLETE": {
+      "tier": "A",
+      "verdict": "PASS",
+      "adapted_rule": "No figure-index plugin and no provenance/artifact_manifest.json: each of the 38 committed figures/*.png (= 38 entries in figures/_figure_registry.json) must have a container(kind=figure) with an image node and a following \"Figure code\" details dropdown containing a code block.",
+      "evidence": [
+        "38/38 figure containers found; image urlSource covers all 38 PNGs (missing: none; extra: none); 38/38 have a details node with summary \"📓 Figure code\" and a code node. Per page: {\"architectures\": 3, \"brain-computer-interfaces\": 3, \"clinical-applications\": 3, \"cognitive-affective\": 3, \"conclusion\": 3, \"datasets-evaluation\": 3, \"foundation-models\": 3, \"input-representations\": 3, \"interpretability\": 3, \"introduction\": 3, \"methods\": 1, \"reproducibility\": 4, \"transfer-generalisation\": 3}"
+      ]
+    },
+    "FIGURE_ASSETS_RESOLVE": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "40/40 image nodes resolve to files in _build/site/public (38 figures + 2 authorship CRediT charts on index); 16/16 anywidget esm modules present in public/."
+      ]
+    },
+    "INTERNAL_LINK_HEALTH": {
+      "tier": "A",
+      "verdict": "FAIL",
+      "evidence": [
+        "95/95 crossReference nodes resolved=true with identifiers present in myst.xref.json (13 cross-page with valid page URLs).",
+        "204/204 internal {ref} links resolve to existing page slugs and xref identifiers.",
+        "4549 cite nodes all carry an enumerator (0 unresolved citations).",
+        "1 static file link (Methods -> provenance/review_request.md) copied to public/ and resolves.",
+        "BROKEN: 2 relative links on the Methods page are neither internal nor static and point outside the built site: \"../figures/notebooks/\" (Methods.md line ~428, Figure Reproducibility) and \"../skills/\" (Methods.md line ~435, Pipeline Skills). On Pages (BASE_URL=/ComputationalReviewDLEEG, page /ComputationalReviewDLEEG/methods) these resolve to /figures/notebooks/ and /skills/ -> 404."
+      ],
+      "broken": [
+        {
+          "page": "methods",
+          "url": "../figures/notebooks/",
+          "source": "content/Methods.md ~L428"
+        },
+        {
+          "page": "methods",
+          "url": "../skills/",
+          "source": "content/Methods.md ~L435"
+        }
+      ]
+    },
+    "EXTERNAL_LINK_HEALTH": {
+      "tier": "B",
+      "verdict": "BLOCKED_DEPLOY_INACCESSIBLE",
+      "evidence": [
+        "External URLs in AST: 10 body links + 1785 bibliography DOI/URL targets.",
+        "Informational sample only (HEAD, 10 s, no retry, no network-access requests): [[\"http://doi.org\", \"ProxyError: HTTPSConnectionPool(host='www.doi.org', port=443): Max retries exceeded with url\"], [\"http://github.com/NeuroTechX/moabb\", 200], [\"http://github.com/braindecode/OpenEEGBench\", 200], [\"http://github.com/braindecode/braindecode\", 200], [\"http://github.com/hubertjb/dl-eeg-review\", 200], [\"http://github.com/m9h/emeg-fm\", 200], [\"http://github.com/neural-interfaces26/2026-competition\", 200], [\"http://neural-interfaces26.github.io\", \"403 (HEAD)\"], [\"https://github.com/NeuroTechX/ComputationalReviewDLEEG\", 200], [\"https://github.com/m9h/emeg-fm\", 200], [\"https://doi.org/10.1088/1741-2552/aea0ba\", \"403 (HEAD)\"], [\"https://doi.org/10.3389/fnins.2020.610388\", \"ProxyError: HTTPSConnectionPool(host='www.frontiersin.org', port=443): Max retries exceeded \"], [\"https://doi.org/10.48550/arxiv.2602.06997\", 200], [\"https://doi.org/10.48550/arxiv.2506.14120\", 200], [\"https://doi.org/10.1109/tnsre.2021.3098968\", 202], [\"https://doi.org/10.3390/brainsci16080793\", \"403 (HEAD)\"], [\"https://doi.org/10.52202/075280-1144\", \"403 (HEAD)\"], [\"https://doi.org/10.1109/icspcc62635.2024.10770428\", 202], [\"https://doi.org/10.48550/arxiv.2609.31195\", 200], [\"https://doi.org/10.3390/brainsci15080835\", \"403 (HEAD)\"], [\"https://doi.org/10.48550/arxiv.2610.06315\", 200], [\"https://doi.org/10.3390/s24020364\", \"403 (HEAD)\"], [\"https://doi.org/10.1101/2025.11.15.25340316\", \"403 (HEAD)\"], [\"https://doi.org/10.3390/s22082976\", \"403 (HEAD)\"], [\"https://doi.org/10.3390/s26123694\", \"403 (HEAD)\"], [\"https://doi.org/10.1109/lsp.2019.2906824\", 202], [\"https://doi.org/10.48550/arxiv.2609.22105\", 200], [\"https://doi.org/10.1002/advs.76153\", \"ProxyError: HTTPSConnectionPool(host='advanced.onlinelibrary.wiley.com', port=443): Max retr\"], [\"https://doi.org/10.1007/978-3-032-05185-1_33\", \"ProxyError: HTTPSConnectionPool(host='idp.springer.com', port=443): Max retries exceeded wit\"], [\"https://doi.org/10.3217/978-3-99161-014-4-057\", \"ProxyError: HTTPSConnectionPool(host='repository.tugraz.at', port=443): Max retries exceeded\"]]",
+        "Sample summary (computed from the list above): body links 10: 8/8 github.com 200; neural-interfaces26.github.io 403 on HEAD; doi.org blocked by sandbox allowlist. Bibliography DOI sample 20: 200=5, 202=3, 403(HEAD)=8, blocked=4. 403 on HEAD = publisher bot protection, not evidence of breakage. Not a verdict."
+      ]
+    },
+    "PLUGIN_DATA_BOUND": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "evidence-explorer anywidget on evidence-database page: bound sections/findings/conflicts/figure_data = {'sections': 12, 'findings': 3296, 'conflicts': 991, 'figure_data': 273} vs evidence/evidence_section_*.json totals {'sections': 12, 'findings': 3296, 'conflicts': 991, 'figure_data': 273}; equal. All findings objects (0 non-object). Per-section counts equal for all 12 sections.",
+        "authorship-explorer widget bound 2 contributors (Claude, Morgan Hough) from content/authors.yml; authorship-tables rendered 2 CRediT images.",
+        "figure-lightbox widget installed on all 14 pages that contain figures/images."
+      ]
+    },
+    "DIRECTIVE_RENDERED_OK": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "0 text nodes containing \":::{\", \"```{\", \"{role}`\" or \":option:\" lines; 0 mystDirective/mystRole/error nodes remain; build log has no unknown-directive/role warnings."
+      ]
+    },
+    "FORBIDDEN_LEXICON_DEPLOYED": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "Rendered text (paragraph/heading/tableCell/listItem/caption/admonitionTitle/summary text) of 14 non-exempt pages: 0 forbidden-sense hits. 10 whole-token matches are scientific senses (allowed per comprev-myst-validator #9): [{\"page\": \"brain-computer-interfaces\", \"term\": \"batch\", \"context\": \"t al., 2025. Removing both Euclidean alignment and adaptive batch normalisation dropped online test-time adaptation from 74.0\", \"sense\": \"scientific (batch normalisation / test batch / age-prediction regression error) \\u2014 not the forbidden pipeline sense\"}, {\"page\": \"datasets-evaluation\", \"term\": \"prediction error\", \"context\": \", only two variants of one method consistently improved age-prediction error (MAE and R\\u00b2), while the other seven gave significant gains \", \"sense\": \"scientific (batch normalisation / test batch / age-prediction regression error) \\u2014 not the forbidden pipeline sense\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \"th stratified normalisation, against a chance level of 20%; batch normalisation left it higher, at 41% and 59% Fdez et al., 2\", \"sense\": \"scientific (batch normalisation / test batch / age-prediction regression error) \\u2014 not the forbidden pipeline sense\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \"n toolkit shows both sides of that tension. Domain-specific batch normalisation on the SPD manifold was the second largest co\", \"sense\": \"scientific (batch normalisation / test batch / age-prediction regression error) \\u2014 not the forbidden pipeline sense\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \" A related source-free bias adaptation beat domain-specific batch normalisation by about 5% in a patient sleep group Li et al\", \"sense\": \"scientific (batch normalisation / test batch / age-prediction regression error) \\u2014 not the forbidden pipeline sense\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \"s LOSO protocols, while matching an EEGNet with EA and safe batch normalisation Basit et al., 2026. All of these are author-d\", \"sense\": \"scientific (batch normalisation / test batch / age-prediction regression error) \\u2014 not the forbidden pipeline sense\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \"-specific self-supervised stage precedes adaptation, and in batch regime. Status: open. The first result is contested; the se\", \"sense\": \"scientific (batch normalisation / test batch / age-prediction regression error) \\u2014 not the forbidden pipeline sense\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \"rowsiness detection Jang et al., 2025. No paper here varies batch size and label balance under one protocol, so the hypothesi\", \"sense\": \"scientific (batch normalisation / test batch / age-prediction regression error) \\u2014 not the forbidden pipeline sense\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \"et al., 2026. A transductive gain is a property of the test batch as much as of the method.\", \"sense\": \"scientific (batch normalisation / test batch / age-prediction regression error) \\u2014 not the forbidden pipeline sense\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \", by 2.7\\u20134.4 points on average G, 2026. Domain-specific SPD batch normalisation contributed to transfer across sessions as we\", \"sense\": \"scientific (batch normalisation / test batch / age-prediction regression error) \\u2014 not the forbidden pipeline sense\"}]",
+        "Exempt process-disclosure pages (methods incl. Review Request + Pipeline Skills table; provenance): {\"methods:orchestrator\": 5, \"methods:sub-agent\": 1, \"methods:verdict\": 10, \"methods:batch\": 2, \"methods:scaffold\": 2}",
+        "Excluded per scan_prose (fenced code in Figure-code dropdowns): {\"foundation-models:verdict\": 8, \"foundation-models:batch\": 21, \"reproducibility:verdict\": 16} (identifiers such as VERDICT_COLORS, corrected_verdict).",
+        "ADVISORY (outside rendered text nodes; client-side widget data): evidence-explorer renders figure-comparison names/descriptions/metrics containing \"verdict\" (152 renders, comparison-outcome sense) and internal labels \"(frame N)\"/\"frame N additions\" (~50) and \"Phase 2V remediation\" (9) in conflict text."
+      ]
+    },
+    "AUTHOR_IDENTITY_DEPLOYED": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "Rendered authorship widget payload and config contributors: [\"Claude\", \"Morgan Hough\"]; 0 placeholder tokens (Human Supervisor/Anonymous/TBD/[NAME]/<...>/Author N).",
+        "ADVISORY: authors.yml declares people under project.contributors, not project.authors (same as template main). The built config has no `authors`, so the book-theme title byline and the tex/pdf exports carry no author list; identity is shown only by the authorship widgets. Visual confirmation is listed in the manual checklist."
+      ]
+    }
+  },
+  "fix_list": [
+    {
+      "check": "INTERNAL_LINK_HEALTH",
+      "severity": "blocking",
+      "scope": "content/Methods.md (Figure Reproducibility, Pipeline Skills paragraphs)",
+      "missing": [
+        "../figures/notebooks/",
+        "../skills/"
+      ],
+      "remediation": "Replace the relative directory links with absolute repository URLs, e.g. https://github.com/NeuroTechX/ComputationalReviewDLEEG/tree/main/figures/notebooks and .../tree/main/skills (use tree/review-v1 if the branch is published before merge), or drop the link and keep the inline code path. Rebuild and confirm the link nodes carry absolute http(s) URLs."
+    },
+    {
+      "check": "FORBIDDEN_LEXICON_DEPLOYED",
+      "severity": "advisory",
+      "scope": "evidence/evidence_section_*.json figure_data[].comparison_name/what_it_reveals and conflicts[].nature_of_conflict (rendered by evidence-explorer widget)",
+      "remediation": "Optional: strip internal provenance labels \"(frame N)\", \"frame N additions\", \"Phase 2V remediation\" from widget-rendered strings (or move them to non-rendered fields); consider \"outcome\" for \"verdict\" in metric/comparison labels. Non-blocking: not review prose, outside the source-side lexicon glob."
+    },
+    {
+      "check": "AUTHOR_IDENTITY_DEPLOYED",
+      "severity": "advisory",
+      "scope": "content/authors.yml",
+      "remediation": "Optional: also list the human author under project.authors (contributors may stay for the AI tool) so the site byline and PDF title page show an author; inherited from template main, user decision."
+    },
+    {
+      "check": "BUILD_GREEN_AT_HEAD",
+      "severity": "advisory",
+      "scope": ".github/workflows/deploy.yml, myst.yml plugins",
+      "remediation": "Optional: deploy.yml re-executes all 38 notebooks on the deploy path (the skill's canonical deploy.yml skips this) and the authorship plugin is loaded from releases/latest (unpinned). Both currently work locally; pin the plugin release and/or move notebook execution to a non-blocking workflow to reduce deploy fragility."
+    }
+  ],
+  "manual_checklist_artifact_id": "ccecc8b4-eae2-49e5-ad61-57a9479e430f",
+  "notes": [
+    "Verdict would be PASS_WITH_BLOCKED_TIER_B once the 2 Methods relative links are fixed; all other Tier A checks pass.",
+    "Per skill loop discipline the coordinator may open one targeted fix iteration; the fix is a 2-link edit in content/Methods.md on review-v1.",
+    "Read-only on GitHub: no push, PR, settings change or workflow dispatch was made."
+  ],
+  "manual_checklist_version_id": "33834169-8687-4712-b7e8-6d6816824647"
+}

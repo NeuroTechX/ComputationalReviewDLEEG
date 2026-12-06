@@ -418,16 +418,38 @@
   "coordinator_record_correction": "Round-4 message to 19V said the coordinator pre-scan excluded Methods.md and provenance.md; the scan excluded only Methods.md. Its provenance.md hits (phase, gate, ledger) are process-disclosure text on a page the validator scoped as a designated process-disclosure page."
  },
  "phase_20": {
-  "status": "executed_with_this_commit",
-  "gate_artifact_id": null,
-  "child_ids": [],
+  "status": "complete",
+  "gate_artifact_id": "a609b505-4cd7-4652-87fe-e8fff07da59a",
+  "child_ids": [
+   "167e9d09-f01b-403b-b210-fe62a580cf30"
+  ],
   "branch": "review-v1",
-  "base_commit": "d31b516274c64705b8e95c23ef587766fa928ea7"
+  "base_commit": "d31b516274c64705b8e95c23ef587766fa928ea7",
+  "push_gate": "provenance/gates/gate_repository_push.json",
+  "rounds": 2,
+  "commits": [
+   "ad6558d",
+   "ba7a8c8",
+   "cc27a78",
+   "6459f5f"
+  ]
  },
  "phase_21": {
-  "status": "pending",
-  "gate_artifact_id": null,
-  "child_ids": []
+  "status": "tier_a_pass_tier_b_awaiting_user_check",
+  "gate_artifact_id": "4419e561-ef42-4712-b4d3-bc114dd02d25",
+  "child_ids": [
+   "18c2adb9-7615-42f2-9447-e727162834ea",
+   "bc60335d-6f6b-419c-b0ff-ee67888647ad",
+   "2a5eefcf-5e3d-481d-affb-2e85616b896d"
+  ],
+  "verdict": "PASS_WITH_BLOCKED_TIER_B",
+  "attempt_1": "9f873dab-0124-40f4-b145-83f0ed8e6d8c (FAIL_REQUIRES_FIX: 2 relative links)",
+  "fix_iteration": {
+   "actor": "bc60335d-6f6b-419c-b0ff-ee67888647ad",
+   "commit": "a73d4d6"
+  },
+  "input_source": "local_myst_site_build_substitute",
+  "manual_checklist": "provenance/manual_phase21_checklist.md"
  },
  "phase_20a": {
   "status": "complete",
@@ -443,5 +465,11 @@
  },
  "scoped_lexicon_exclusions_global": [
   "scientific 'batch' in test-time adaptation sense (09_transfer_generalisation 568-573)"
- ]
+ ],
+ "post_push_pdf": {
+  "artifact": "41d8125c-b08e-4d88-acf2-9d3067c4ef82",
+  "pages": 393,
+  "built_from": "6459f5f",
+  "frame": "754f53ba-76e4-40b1-af92-ad4c1e33413e"
+ }
 }

@@ -1,0 +1,188 @@
+{
+  "gate": "phase_21_deploy_polish",
+  "attempt": 2,
+  "timestamp_utc": "2026-12-06T23:22:09Z",
+  "repository": "https://github.com/NeuroTechX/ComputationalReviewDLEEG",
+  "branch": "review-v1",
+  "commit": "a73d4d63eaac097e433d7b8599c3c8e0dd3c69d5",
+  "verdict": "PASS_WITH_BLOCKED_TIER_B",
+  "deploy_accessible": false,
+  "input_source": "local_myst_site_build_substitute",
+  "input_situation": "User instructed a push to a new branch only. deploy.yml triggers on push/pull_request to main and uploads/deploys only when github.ref == refs/heads/main, so no Pages build or deployment exists for review-v1. The existing Pages site serves main (unmodified template) and was NOT used. Static HTML export cannot run in this sandbox (MyST site-server stage fails: uv_interface_addresses returned Unknown system error 1). Tier A checks were adapted to the built site data in _build/site (16 content/*.json page ASTs, 61 public/ assets, config.json, myst.xref.json with 203 references).",
+  "toolchain": {
+    "mystmd": "1.13.0",
+    "node": "v22.23.5",
+    "command": "PATH=<node22 env>/bin:$PATH node <myst env>/mystmd_py/myst.cjs build --html"
+  },
+  "prior_gates": {
+    "phase20V": "PASS at 6459f5f (va609b505_gate_repository_push_validation.json)",
+    "phase21_attempt_1": "FAIL_REQUIRES_FIX at 6459f5f (v9f873dab_gate_phase21_deploy_polish.json): INTERNAL_LINK_HEALTH, 2 relative directory links on Methods"
+  },
+  "fix_iteration_verified": {
+    "commit": "a73d4d6",
+    "diff": "content/Methods.md only, 3 insertions / 3 deletions",
+    "result": "Both Methods links now absolute (https://github.com/NeuroTechX/ComputationalReviewDLEEG/tree/review-v1/figures/notebooks and .../tree/review-v1/skills); link nodes in the built AST carry these URLs; both return HTTP 200 on HEAD. The added Methods sentence on the Phase 14 shared_style merge introduces no rendering defect (Methods page rebuilt; all checks pass)."
+  },
+  "tier_a_summary": {
+    "pass": [
+      "DEPLOY_ARTIFACT_AVAILABLE",
+      "NO_FRONTMATTER_LEAK",
+      "FIGURE_DROPDOWN_COMPLETE",
+      "FIGURE_ASSETS_RESOLVE",
+      "INTERNAL_LINK_HEALTH",
+      "PLUGIN_DATA_BOUND",
+      "DIRECTIVE_RENDERED_OK",
+      "FORBIDDEN_LEXICON_DEPLOYED",
+      "AUTHOR_IDENTITY_DEPLOYED"
+    ],
+    "fail": [],
+    "not_applicable": [
+      "BUILD_GREEN_AT_HEAD"
+    ]
+  },
+  "tier_b_blocked": [
+    "PER_PAGE_HTTP_200",
+    "EXTERNAL_LINK_HEALTH"
+  ],
+  "checks": {
+    "BUILD_GREEN_AT_HEAD": {
+      "tier": "A",
+      "verdict": "NOT_APPLICABLE_BRANCH_ONLY",
+      "ci_status": "not_applicable_branch_only",
+      "evidence": [
+        "deploy.yml ('Build and Deploy MyST Site'), plugins.yml, skills.yml trigger on main only; no CI run exists for review-v1 @ a73d4d6.",
+        "Substitute: local myst build --html (mystmd 1.13.0, node 22.23.5): content stage built 16 pages in 18 s; build warnings limited to 12 myst.yml contributors extra-key / no-given-name notices; process then exited 1 at the documented sandbox site-server stage (uv_interface_addresses returned Unknown system error 1).",
+        "Notebook execution (deploy.yml step) was not re-run in this attempt: a73d4d6 changes only content/Methods.md and figures/ is unchanged since 6459f5f, so the attempt-1 result (38/38 notebooks exit 0 under plain Python, PNGs byte-identical) carries over."
+      ],
+      "local_build": {
+        "pages_built": 16,
+        "content_stage": "pass",
+        "site_server_stage": "fail_sandbox_uv_interface_addresses"
+      }
+    },
+    "DEPLOY_ARTIFACT_AVAILABLE": {
+      "tier": "A",
+      "verdict": "PASS_SUBSTITUTE",
+      "evidence": [
+        "No Pages artifact or deployment exists for review-v1; the live Pages URL serves the main template and was NOT used.",
+        "Substitute input: local _build/site (config.json, myst.xref.json 203 references, 16 page ASTs, 61 public/ assets)."
+      ]
+    },
+    "PER_PAGE_HTTP_200": {
+      "tier": "B",
+      "verdict": "BLOCKED_DEPLOY_INACCESSIBLE",
+      "evidence": [
+        "No deployment of review-v1. Expected pages after deploy: 16 = index + architectures, brain-computer-interfaces, clinical-applications, cognitive-affective, conclusion, datasets-evaluation, evidence-database, foundation-models, input-representations, interpretability, introduction, methods, provenance, reproducibility, transfer-generalisation."
+      ]
+    },
+    "NO_FRONTMATTER_LEAK": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "0 of 20078 rendered text nodes match ^---$ or YAML key lines (title/subtitle/authors/kernelspec/exports/numbering/label/name/class/date/keywords/abstract); 0 thematicBreak nodes; index.json frontmatter carries the parsed title and subtitle ('A Reproducible Computational Review')."
+      ]
+    },
+    "FIGURE_DROPDOWN_COMPLETE": {
+      "tier": "A",
+      "verdict": "PASS",
+      "adapted_rule": "No figure-index plugin and no provenance/artifact_manifest.json: each of the 38 committed figures/*.png must have a container(kind=figure) with an image node, followed (within the next 2 siblings) by a details dropdown whose summary is 'Figure code' and which contains a code block.",
+      "evidence": [
+        "38/38 figure containers; image urlSource covers all 38 PNGs (missing: none; extra: none); 38/38 paired with an adjacent details node, summary '📓 Figure code', containing a code node (>50 chars). Per page: {\"architectures\": 3, \"brain-computer-interfaces\": 3, \"clinical-applications\": 3, \"cognitive-affective\": 3, \"conclusion\": 3, \"datasets-evaluation\": 3, \"foundation-models\": 3, \"input-representations\": 3, \"interpretability\": 3, \"introduction\": 3, \"methods\": 1, \"reproducibility\": 4, \"transfer-generalisation\": 3}"
+      ]
+    },
+    "FIGURE_ASSETS_RESOLVE": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "40/40 image nodes resolve to files in _build/site/public (38 figures + 2 CRediT authorship charts on index); 16/16 anywidget esm modules present in public/."
+      ]
+    },
+    "INTERNAL_LINK_HEALTH": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "95/95 crossReference nodes resolved with identifiers present in myst.xref.json.",
+        "204/204 internal page/anchor links resolve to existing page slugs and xref identifiers; 1 static file link (Methods -> provenance/review_request.md) present in public/.",
+        "4549 cite nodes, 0 with error flag.",
+        "0 relative links pointing outside the site (attempt-1 defect cleared): the two Methods directory links are now absolute https URLs (counted under external; HEAD 200)."
+      ]
+    },
+    "EXTERNAL_LINK_HEALTH": {
+      "tier": "B",
+      "verdict": "BLOCKED_DEPLOY_INACCESSIBLE",
+      "evidence": [
+        "External URLs in AST: 13 body links (12 unique, all on methods) + 1785 bibliography DOI/URL targets.",
+        "Informational sample only (HEAD, 10 s, no retry, no network-access requests). Body: [[\"http://doi.org\", \"ProxyError: HTTPSConnectionPool(host='www.doi.org', port=443): Max retries exceeded with url\"], [\"http://github.com/NeuroTechX/moabb\", 200], [\"http://github.com/braindecode/OpenEEGBench\", 200], [\"http://github.com/braindecode/braindecode\", 200], [\"http://github.com/hubertjb/dl-eeg-review\", 200], [\"http://github.com/m9h/emeg-fm\", 200], [\"http://github.com/neural-interfaces26/2026-competition\", 200], [\"http://neural-interfaces26.github.io\", 403], [\"https://github.com/NeuroTechX/ComputationalReviewDLEEG\", 200], [\"https://github.com/NeuroTechX/ComputationalReviewDLEEG/tree/review-v1/figures/notebooks\", 200], [\"https://github.com/NeuroTechX/ComputationalReviewDLEEG/tree/review-v1/skills\", 200], [\"https://github.com/m9h/emeg-fm\", 200]]",
+        "Bibliography sample (20, random seed 21): [[\"https://doi.org/10.1088/1741-2552/aea0ba\", 403], [\"https://doi.org/10.3389/fnins.2020.610388\", \"ProxyError: HTTPSConnectionPool(host='www.frontiersin.org', port=443): Max retries exceede\"], [\"https://doi.org/10.48550/arxiv.2602.06997\", 200], [\"https://doi.org/10.48550/arxiv.2506.14120\", 200], [\"https://doi.org/10.1109/tnsre.2021.3098968\", 202], [\"https://doi.org/10.3390/brainsci16080793\", 403], [\"https://doi.org/10.52202/075280-1144\", 403], [\"https://doi.org/10.1109/icspcc62635.2024.10770428\", 202], [\"https://doi.org/10.48550/arxiv.2609.31195\", 200], [\"https://doi.org/10.3390/brainsci15080835\", 403], [\"https://doi.org/10.48550/arxiv.2610.06315\", 200], [\"https://doi.org/10.3390/s24020364\", 403], [\"https://doi.org/10.1101/2025.11.15.25340316\", 403], [\"https://doi.org/10.3390/s22082976\", 403], [\"https://doi.org/10.3390/s26123694\", 403], [\"https://doi.org/10.1109/lsp.2019.2906824\", 202], [\"https://doi.org/10.48550/arxiv.2609.22105\", 200], [\"https://doi.org/10.1002/advs.76153\", \"ProxyError: HTTPSConnectionPool(host='advanced.onlinelibrary.wiley.com', port=443): Max re\"], [\"https://doi.org/10.1007/978-3-032-05185-1_33\", \"ProxyError: HTTPSConnectionPool(host='idp.springer.com', port=443): Max retries exceeded w\"], [\"https://doi.org/10.3217/978-3-99161-014-4-057\", \"ProxyError: HTTPSConnectionPool(host='repository.tugraz.at', port=443): Max retries exceed\"]]",
+        "Summary: body 12 unique: 10/10 github.com URLs 200 (incl. both new tree/review-v1 links); http://doi.org and http://neural-interfaces26.github.io blocked by the sandbox allowlist. Bibliography sample: {\"403\": 8, \"blocked\": 4, \"200\": 5, \"202\": 3}; 403 on HEAD = publisher bot protection or sandbox proxy, not evidence of breakage. Provisional; not a verdict."
+      ]
+    },
+    "PLUGIN_DATA_BOUND": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "evidence-explorer anywidget on evidence-database: bound {\"sections\": 12, \"findings\": 3296, \"conflicts\": 991, \"figure_data\": 273} vs evidence/evidence_section_*.json totals {\"sections\": 12, \"findings\": 3296, \"conflicts\": 991, \"figure_data\": 273}; equal. Per-section counts equal for all 12 sections x 3 arrays (0 mismatches); 0 non-object findings.",
+        "authorship-widget on index bound 2 primary contributors (Claude, Morgan Hough).",
+        "figure-lightbox widget present on 14 pages (13 figure-bearing content pages + index with authorship charts)."
+      ]
+    },
+    "DIRECTIVE_RENDERED_OK": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "0 of 20078 rendered text nodes contain ':::{', '```{', '{role}`', ':option:' lines or literal {cite/{ref/{numref/{eq/{doc; 0 mystDirective/mystRole/error nodes; 1 include node (methods <- provenance/review_request.md) resolved with content; evidence-explorer payload has 0 directive-like strings."
+      ]
+    },
+    "FORBIDDEN_LEXICON_DEPLOYED": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "Rendered text of 14 non-exempt pages: 0 forbidden-sense hits. 10 whole-token matches are scientific senses: [{\"page\": \"brain-computer-interfaces\", \"term\": \"batch\", \"context\": \"impff  et al. , 2025 . Removing both Euclidean alignment and adaptive batch normalisation dropped online test-time adaptation from 74.0% ± 13.8 t\", \"sense\": \"scientific (batch normalisation / batch size / test batch / batch regime / age-prediction regression error) - allowed per comprev-myst-validator #9\"}, {\"page\": \"datasets-evaluation\", \"term\": \"prediction error\", \"context\": \"evaluation, only two variants of one method consistently improved age-prediction error (MAE and R²), while the other seven gave significant gains in only 17\", \"sense\": \"scientific (batch normalisation / batch size / test batch / batch regime / age-prediction regression error) - allowed per comprev-myst-validator #9\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \" models with stratified normalisation, against a chance level of 20%; batch normalisation left it higher, at 41% and 59%  Fdez  et al. , 2021 . T\", \"sense\": \"scientific (batch normalisation / batch size / test batch / batch regime / age-prediction regression error) - allowed per comprev-myst-validator #9\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \" Riemannian toolkit shows both sides of that tension. Domain-specific batch normalisation on the SPD manifold was the second largest contributor \", \"sense\": \"scientific (batch normalisation / batch size / test batch / batch regime / age-prediction regression error) - allowed per comprev-myst-validator #9\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \". , 2026 . A related source-free bias adaptation beat domain-specific batch normalisation by about 5% in a patient sleep group  Li  et al. , 2024\", \"sense\": \"scientific (batch normalisation / batch size / test batch / batch regime / age-prediction regression error) - allowed per comprev-myst-validator #9\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \"chor across LOSO protocols, while matching an EEGNet with EA and safe batch normalisation  Basit  et al. , 2026 . All of these are author-defined\", \"sense\": \"scientific (batch normalisation / batch size / test batch / batch regime / age-prediction regression error) - allowed per comprev-myst-validator #9\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \"r a domain-specific self-supervised stage precedes adaptation, and in batch regime.  Status:  open. The first result is contested; the second has\", \"sense\": \"scientific (batch normalisation / batch size / test batch / batch regime / age-prediction regression error) - allowed per comprev-myst-validator #9\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \"ject drowsiness detection  Jang  et al. , 2025 . No paper here varies batch size and label balance under one protocol, so the hypothesis remains \", \"sense\": \"scientific (batch normalisation / batch size / test batch / batch regime / age-prediction regression error) - allowed per comprev-myst-validator #9\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \"  Xiao  et al. , 2026 . A transductive gain is a property of the test batch as much as of the method. Source-free adaptation across datasets is l\", \"sense\": \"scientific (batch normalisation / batch size / test batch / batch regime / age-prediction regression error) - allowed per comprev-myst-validator #9\"}, {\"page\": \"transfer-generalisation\", \"term\": \"batch\", \"context\": \"er pairs, by 2.7–4.4 points on average  G, 2026 . Domain-specific SPD batch normalisation contributed to transfer across sessions as well as subj\", \"sense\": \"scientific (batch normalisation / batch size / test batch / batch regime / age-prediction regression error) - allowed per comprev-myst-validator #9\"}]",
+        "Exempt process-disclosure pages (methods incl. verbatim Review Request + Pipeline Skills table; provenance): {\"methods:scaffold\": 1, \"methods:verdict\": 3, \"methods:orchestrator\": 4}",
+        "Excluded per scan_prose (fenced/inline code, e.g. Figure-code dropdowns): {\"foundation-models:verdict\": 2, \"foundation-models:batch\": 13, \"methods:orchestrator\": 1, \"methods:scaffold\": 1, \"reproducibility:verdict\": 12}",
+        "ADVISORY (client-side widget data, outside rendered text nodes): evidence-explorer-rendered fields (comparison_name, what_it_reveals, metric, nature_of_conflict, claim, title) contain 'verdict' 17x (comparison-outcome sense), 'batch' 17x (scientific), 'scaffold' 1x, plus internal labels '(frame N)'/'frame N additions' 39x and 'Phase 2V remediation' 9x. Field-restricted count method differs from attempt 1, so numbers are not directly comparable."
+      ]
+    },
+    "AUTHOR_IDENTITY_DEPLOYED": {
+      "tier": "A",
+      "verdict": "PASS",
+      "evidence": [
+        "Authorship widget payload and config contributors: ['Claude', 'Morgan Hough']; 0 placeholder tokens (Human Supervisor/Anonymous/TBD/[NAME]/<...>/Author N).",
+        "ADVISORY (unchanged from attempt 1): people are listed under project.contributors, not project.authors; the built config has no authors, so the title byline and tex/pdf exports carry no author list."
+      ]
+    }
+  },
+  "fix_list": [
+    {
+      "check": "INTERNAL_LINK_HEALTH",
+      "severity": "advisory",
+      "scope": "content/Methods.md lines 428 and 435",
+      "remediation": "The two links point at tree/review-v1. They resolve now but will 404 if the review-v1 branch is deleted after merge. On merge to main, consider tree/main or a commit-pinned tree/<sha>."
+    },
+    {
+      "check": "FORBIDDEN_LEXICON_DEPLOYED",
+      "severity": "advisory",
+      "scope": "evidence/evidence_section_*.json fields rendered by evidence-explorer (figure_data comparison_name/what_it_reveals/metric; conflicts nature_of_conflict)",
+      "remediation": "Optional (carried from attempt 1): strip internal labels '(frame N)', 'frame N additions', 'Phase 2V remediation' from widget-rendered strings; consider 'outcome' for 'verdict' in metric/comparison labels. Non-blocking."
+    },
+    {
+      "check": "AUTHOR_IDENTITY_DEPLOYED",
+      "severity": "advisory",
+      "scope": "content/authors.yml",
+      "remediation": "Optional (carried): also list the human author under project.authors so the site byline and PDF title page show an author. User decision."
+    },
+    {
+      "check": "BUILD_GREEN_AT_HEAD",
+      "severity": "advisory",
+      "scope": ".github/workflows/deploy.yml, myst.yml plugins",
+      "remediation": "Optional (carried): deploy.yml executes all 38 notebooks on the deploy path and the authorship plugin loads from releases/latest (unpinned). Pin the plugin release and/or move notebook execution to a non-blocking workflow."
+    }
+  ],
+  "notes": [
+    "All Tier A checks pass; Tier B is blocked only because no deployment of review-v1 exists. Per skill verdict semantics the coordinator delivers the manual checklist via ask_user and waits for browser confirmation.",
+    "Read-only on GitHub: no push, PR, settings change or workflow dispatch was made.",
+    "No fixes were applied by this validator."
+  ],
+  "manual_checklist_artifact_id": "ccecc8b4-eae2-49e5-ad61-57a9479e430f",
+  "manual_checklist_version_id": "3f88daf3-1935-46db-806c-25cbe3d83102"
+}

@@ -13,7 +13,7 @@ This page records how the review was produced. Each phase of the production pipe
 | Phase ledger | `provenance/phase_ledger.json` |
 | Run metrics | `provenance/pipeline_metrics.json` |
 | Toolchain versions | `provenance/myst_toolchain_versions.txt` |
-| Phases with a gate record before the repository push | 19 of 21 |
+| Phases with a gate record | 21 of 21 (Phase 21 Tier B awaits a deployment) |
 
 The Methods chapter ({ref}`sec-methods-pipeline`) describes what each phase did and which interventions were made; this page lists the records.
 
@@ -42,10 +42,11 @@ The Methods chapter ({ref}`sec-methods-pipeline`) describes what each phase did 
 | 18 | Fix execution | complete | `3169ab3f-2d25-4cbc-b6f5-6dc2eb666f1e` | `provenance/gates/gate_fix_execution.json` |
 | 19 | Fix application | complete | `a7a2ee3d-481e-45c3-bb2e-b210fbaf3331` | `provenance/gates/gate_fix_application.json` |
 | 19V | Fix application validation | pass | `4288ff13-05eb-472e-b4c5-e9514cdbcd85` | `provenance/gates/gate_fix_application_validation.json` |
-| 20 | Repository push | executed with this commit | recorded at push | `provenance/gates/gate_repository_push.json` |
-| 21 | Deployment checks | runs after the push | recorded after the push | added after the push |
+| 20 | Repository push | complete | push record | `provenance/gates/gate_repository_push.json` |
+| 20V | Repository push validation | pass (round 2) | `a609b505-4cd7-4652-87fe-e8fff07da59a` | `provenance/gates/gate_repository_push_validation.json` |
+| 21 | Deployment checks | Tier A pass; Tier B awaits a deployment | `4419e561-ef42-4712-b4d3-bc114dd02d25` | `provenance/gates/gate_phase21_deploy_polish_attempt_2.json` (attempt 1: `gate_phase21_deploy_polish.json`) |
 
-The Phase 20 gate record is written when this commit is pushed; Phase 21 runs on the pushed branch.
+Phase 21 checks that need a live deployment are listed in `provenance/manual_phase21_checklist.md`.
 
 ## Figure Regeneration
 

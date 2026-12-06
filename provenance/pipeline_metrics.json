@@ -3986,11 +3986,13 @@
    "agent": "DATAML",
    "kind": "actor",
    "validator": "20V",
-   "status": "this_commit",
-   "gate_artifact": null,
+   "status": "complete",
+   "gate_artifact": "a609b505-4cd7-4652-87fe-e8fff07da59a",
    "child_frames_in_ledger": null,
    "metrics": {
-    "branch": "review-v1"
+    "branch": "review-v1",
+    "validator_rounds": 2,
+    "validator_result": "pass"
    },
    "plan_content_name": "Phase 20: Repository Push"
   },
@@ -4000,10 +4002,14 @@
    "agent": "DATAML",
    "kind": "validator",
    "validator": null,
-   "status": "pending",
-   "gate_artifact": null,
+   "status": "tier_a_pass_tier_b_awaiting_user_check",
+   "gate_artifact": "4419e561-ef42-4712-b4d3-bc114dd02d25",
    "child_frames_in_ledger": null,
-   "metrics": null,
+   "metrics": {
+    "attempts": 2,
+    "tier_a": "all pass (local build substitute)",
+    "tier_b": "blocked: branch not deployed"
+   },
    "plan_content_name": "Phase 21: Deploy Polish"
   }
  ],
