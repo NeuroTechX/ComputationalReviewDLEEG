@@ -1,0 +1,135 @@
+{
+ "phase": 16,
+ "gate": "pass",
+ "all_triples_verified": true,
+ "no_metadata_only_depth": true,
+ "every_triple_has_category": true,
+ "verified_fulltext_have_passage": 0,
+ "summary": {
+  "n_triples": 4555,
+  "by_category": {
+   "VERIFIED": 4154,
+   "MINOR": 282,
+   "MISATTRIBUTED": 119
+  },
+  "by_depth": {
+   "fulltext": 4147,
+   "abstract_only": 408
+  },
+  "by_section": {
+   "01_introduction.md": {
+    "VERIFIED": 145,
+    "MINOR": 10,
+    "MISATTRIBUTED": 3
+   },
+   "02_datasets_evaluation.md": {
+    "VERIFIED": 392,
+    "MINOR": 28,
+    "MISATTRIBUTED": 12
+   },
+   "03_input_representations.md": {
+    "VERIFIED": 365,
+    "MINOR": 43,
+    "MISATTRIBUTED": 20
+   },
+   "04_architectures.md": {
+    "VERIFIED": 328,
+    "MINOR": 29,
+    "MISATTRIBUTED": 6
+   },
+   "05_foundation_models.md": {
+    "VERIFIED": 403,
+    "MINOR": 37,
+    "MISATTRIBUTED": 16
+   },
+   "06_clinical_applications.md": {
+    "VERIFIED": 397,
+    "MINOR": 33,
+    "MISATTRIBUTED": 10
+   },
+   "07_brain_computer_interfaces.md": {
+    "VERIFIED": 336,
+    "MISATTRIBUTED": 6,
+    "MINOR": 16
+   },
+   "08_cognitive_affective.md": {
+    "VERIFIED": 447,
+    "MINOR": 14,
+    "MISATTRIBUTED": 7
+   },
+   "09_transfer_generalisation.md": {
+    "VERIFIED": 476,
+    "MINOR": 30,
+    "MISATTRIBUTED": 19
+   },
+   "10_interpretability.md": {
+    "MINOR": 13,
+    "MISATTRIBUTED": 14,
+    "VERIFIED": 305
+   },
+   "11_reproducibility.md": {
+    "VERIFIED": 345,
+    "MINOR": 14,
+    "MISATTRIBUTED": 3
+   },
+   "12_conclusion.md": {
+    "VERIFIED": 206,
+    "MINOR": 15,
+    "MISATTRIBUTED": 3
+   },
+   "Methods.md": {
+    "VERIFIED": 9
+   }
+  },
+  "non_verified_abstract_only_manual_review": 52,
+  "judged_by": {
+   "model": 4341,
+   "agent": 214
+  },
+  "groups": {
+   "G1": "af2aa976-221d-4abb-9d7e-9dd27be18d6c",
+   "G2": "99c979fe-fe40-472e-bf2b-6a67931755fa",
+   "G3": "6a9df061-772c-499d-84d1-7c2eeac66ea9",
+   "G4": "e385fbfb-b52f-4885-8404-5e4e4f983e5c",
+   "G5": "c2f3c5f7-8ddc-4bef-943f-612289bd9878",
+   "G6": "8d4ff0ec-8f88-411d-9ae1-b986228e7a26",
+   "G7": "ebbca3c8-2617-461e-b84c-58d53cf9dfe6",
+   "G8": "3b44ea8f-8551-4df4-85cc-c49dd127abd8",
+   "G9": "061f3ab8-35d5-4933-88dc-0cf84893f20d"
+  },
+  "consistency_adjudication": "18eda07d-71b8-442c-b892-ad5a1fbaabc0",
+  "coordinator_overrides": [
+   {
+    "triple_id": "T00872",
+    "from": "VERIFIED",
+    "to": "MISATTRIBUTED",
+    "by": "coordinator cross-group consistency",
+    "reason": "Del Pup et al. Table VI: 11.4 (unbalanced accuracy) and 8.8 (balanced accuracy) are Friedman chi-square_F statistics for DeepConvNet in the preprocessing-pipeline comparison, not accuracy points gained under sample splitting (G3 T01015 adjudication confirmed in cached full text).",
+    "supporting_passage": "TABLE VI FRIEDMAN’S TEST χ2 F VALUES FOR DIFFERENT METRICS. Metric EEGNet ShallowNet DeepConvNet FBCNet Unbalanced accuracy 3.0 3.8 11.4 (∗) 4.2 Balanced accuracy 1.8 4.2 8.8 (∗) 3.8"
+   }
+  ],
+  "figure_verification": "44f23f2d-53f5-42b7-ae4f-f1fd501c7fe9",
+  "steps1_4": "1abcac2f-ce75-46d5-b24c-3f89470e809a",
+  "bhatt_scan": "0 fabricated (Ansari2024resting Bhatt, Aomesh legitimate)"
+ },
+ "child_frames": {
+  "G1": "1ce69a7a",
+  "G2": "9e473639",
+  "G3": "fbaa25f2",
+  "G4": "412804b2",
+  "G5": "a9313f5a",
+  "G6": "b7eaf1bb",
+  "G7": "44a9d7ed",
+  "G8": "cb400169",
+  "G9": "340b982f",
+  "figures": "968ca9a0",
+  "consistency": "1ee02bfc"
+ },
+ "deviations": [
+  "Model-assisted Step-5 judgments (reasoning model via host.llm) with agent adjudication of every non-VERIFIED verdict, guard failure and a >=10% seeded sample of VERIFIED; remaining VERIFIED rest on model verdict + mechanical guards (substring, numbers)",
+  "408 triples abstract_only (publisher full text blocked/closed)",
+  "preprint or alternate versions used as text for some published DOIs (recorded per triple)",
+  "Elsevier/Springer APIs not used (no keys)",
+  "groups bundled 2-5 keys per model request to respect token ceiling"
+ ]
+}

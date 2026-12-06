@@ -37,6 +37,17 @@ project:
   toc:
     - file: content/00_frontmatter.md
     - file: content/01_introduction.md
+    - file: content/02_datasets_evaluation.md
+    - file: content/03_input_representations.md
+    - file: content/04_architectures.md
+    - file: content/05_foundation_models.md
+    - file: content/06_clinical_applications.md
+    - file: content/07_brain_computer_interfaces.md
+    - file: content/08_cognitive_affective.md
+    - file: content/09_transfer_generalisation.md
+    - file: content/10_interpretability.md
+    - file: content/11_reproducibility.md
+    - file: content/12_conclusion.md
     - file: content/Methods.md
       title: Methods
     - file: content/evidence_database.md

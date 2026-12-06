@@ -1,0 +1,28 @@
+## env myst
+$ which node npm myst
+/home/mhough/.claude-science/conda/envs/myst/bin/node
+/home/mhough/.claude-science/conda/envs/myst/bin/npm
+/home/mhough/.claude-science/conda/envs/myst/bin/myst
+$ node --version
+v26.13.1
+$ npm --version
+11.20.0
+$ myst --version
+v1.13.0
+$ conda list (nodejs|mystmd)
+Name: mystmd
+Version: 1.13.0
+myst.cjs: /home/mhough/.claude-science/conda/envs/myst/lib/python3.12/site-packages/mystmd_py/myst.cjs
+
+## env node22 (used for all myst builds in this run)
+$ which node npm
+/home/mhough/.claude-science/conda/envs/node22/bin/node
+/home/mhough/.claude-science/conda/envs/node22/bin/npm
+$ node --version
+v22.23.5
+$ npm --version
+10.9.9
+$ node <myst env>/mystmd_py/myst.cjs --version
+v1.13.0
+$ python --version
+Python 3.11.18

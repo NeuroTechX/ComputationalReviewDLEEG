@@ -1,0 +1,409 @@
+{
+  "scaffold_artifact_id": "9de432c2-dd13-4980-8d1e-fd858ec41072",
+  "sections_with_connections": true,
+  "cross_refs_specific": true,
+  "conflicts_represented": true,
+  "figures_per_section_met": true,
+  "phase": 4,
+  "gate_artifact": "gate_scaffold_approved.json",
+  "scaffold_artifact": {
+    "artifact_id": "4a3809b5-a422-4f57-a0fd-987c7d75604e",
+    "version_id": "9de432c2-dd13-4980-8d1e-fd858ec41072",
+    "sha256": "da46d0bc28e7d30c3584358adddbd30545d032c4bedb72a7bcc80b2fe687cecf"
+  },
+  "checks": {
+    "argument_arc_clear": {
+      "pass": true,
+      "acts": {
+        "Act 1": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "Act 2": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "Act 3": [
+          11,
+          12
+        ]
+      }
+    },
+    "toc_headings_verbatim": true,
+    "canonical_labels_defined": {
+      "1": "sec-intro-baseline-to-foundation-models",
+      "2": "sec-datasets-benchmarks-evaluation",
+      "3": "sec-input-representations-preprocessing",
+      "4": "sec-supervised-architectures",
+      "5": "sec-self-supervised-foundation-models",
+      "6": "sec-clinical-applications",
+      "7": "sec-brain-computer-interfaces",
+      "8": "sec-cognitive-affective-monitoring",
+      "9": "sec-transfer-generalisation",
+      "10": "sec-interpretability-validity",
+      "11": "sec-reproducibility-reporting",
+      "12": "sec-conclusion-recommendations"
+    },
+    "anchor_dimensions_and_change_since_2018_per_section": {
+      "sec-intro-baseline-to-foundation-models": {
+        "dimensions": [
+          "application domain",
+          "data and preprocessing",
+          "input representation",
+          "architecture",
+          "training procedure",
+          "evaluation and baselines",
+          "reproducibility"
+        ],
+        "change_rows": 7
+      },
+      "sec-datasets-benchmarks-evaluation": {
+        "dimensions": [
+          "evaluation and baselines",
+          "data and preprocessing",
+          "reproducibility"
+        ],
+        "change_rows": 3
+      },
+      "sec-input-representations-preprocessing": {
+        "dimensions": [
+          "data and preprocessing",
+          "input representation"
+        ],
+        "change_rows": 2
+      },
+      "sec-supervised-architectures": {
+        "dimensions": [
+          "architecture",
+          "training procedure"
+        ],
+        "change_rows": 2
+      },
+      "sec-self-supervised-foundation-models": {
+        "dimensions": [
+          "training procedure",
+          "architecture",
+          "evaluation and baselines",
+          "reproducibility"
+        ],
+        "change_rows": 3
+      },
+      "sec-clinical-applications": {
+        "dimensions": [
+          "application domain",
+          "evaluation and baselines"
+        ],
+        "change_rows": 2
+      },
+      "sec-brain-computer-interfaces": {
+        "dimensions": [
+          "application domain",
+          "evaluation and baselines"
+        ],
+        "change_rows": 2
+      },
+      "sec-cognitive-affective-monitoring": {
+        "dimensions": [
+          "application domain",
+          "evaluation and baselines"
+        ],
+        "change_rows": 2
+      },
+      "sec-transfer-generalisation": {
+        "dimensions": [
+          "training procedure",
+          "evaluation and baselines"
+        ],
+        "change_rows": 2
+      },
+      "sec-interpretability-validity": {
+        "dimensions": [
+          "evaluation and baselines",
+          "architecture"
+        ],
+        "change_rows": 2
+      },
+      "sec-reproducibility-reporting": {
+        "dimensions": [
+          "reproducibility"
+        ],
+        "change_rows": 1
+      },
+      "sec-conclusion-recommendations": {
+        "dimensions": [
+          "application domain",
+          "data and preprocessing",
+          "input representation",
+          "architecture",
+          "training procedure",
+          "evaluation and baselines",
+          "reproducibility"
+        ],
+        "change_rows": 7
+      }
+    },
+    "required_coverage_listed_per_section": {
+      "sec-intro-baseline-to-foundation-models": 2,
+      "sec-datasets-benchmarks-evaluation": 12,
+      "sec-input-representations-preprocessing": 1,
+      "sec-supervised-architectures": 1,
+      "sec-self-supervised-foundation-models": 19,
+      "sec-clinical-applications": 1,
+      "sec-brain-computer-interfaces": 1,
+      "sec-cognitive-affective-monitoring": 1,
+      "sec-transfer-generalisation": 3,
+      "sec-interpretability-validity": 1,
+      "sec-reproducibility-reporting": 1,
+      "sec-conclusion-recommendations": 2
+    },
+    "cross_reference_count": 45,
+    "conflicts_per_section": {
+      "sec-intro-baseline-to-foundation-models": [
+        "cluster_01.conflicts[33]",
+        "cluster_01.conflicts[1]",
+        "cluster_01.conflicts[5]",
+        "cluster_01.conflicts[32]"
+      ],
+      "sec-datasets-benchmarks-evaluation": [
+        "cluster_02.conflicts[0]",
+        "cluster_02.conflicts[3]",
+        "cluster_02.conflicts[4]",
+        "cluster_02.conflicts[8]",
+        "cluster_02.conflicts[12]"
+      ],
+      "sec-input-representations-preprocessing": [
+        "cluster_03.conflicts[1]",
+        "cluster_03.conflicts[2]",
+        "cluster_03.conflicts[13]",
+        "cluster_03.conflicts[18]",
+        "cluster_03.conflicts[3]"
+      ],
+      "sec-supervised-architectures": [
+        "cluster_04.conflicts[1]",
+        "cluster_04.conflicts[4]",
+        "cluster_04.conflicts[8]",
+        "cluster_04.conflicts[19]",
+        "cluster_04.conflicts[5]"
+      ],
+      "sec-self-supervised-foundation-models": [
+        "cluster_05.conflicts[6]",
+        "cluster_05.conflicts[9]",
+        "cluster_05.conflicts[17]",
+        "cluster_05.conflicts[13]",
+        "cluster_05.conflicts[1]",
+        "cluster_05.conflicts[22]"
+      ],
+      "sec-clinical-applications": [
+        "cluster_06.conflicts[1]",
+        "cluster_06.conflicts[5]",
+        "cluster_06.conflicts[3]",
+        "cluster_06.conflicts[12]",
+        "cluster_06.conflicts[15]"
+      ],
+      "sec-brain-computer-interfaces": [
+        "cluster_07.conflicts[3]",
+        "cluster_07.conflicts[9]",
+        "cluster_07.conflicts[7]",
+        "cluster_07.conflicts[4]",
+        "cluster_07.conflicts[17]"
+      ],
+      "sec-cognitive-affective-monitoring": [
+        "cluster_08.conflicts[2]",
+        "cluster_08.conflicts[8]",
+        "cluster_08.conflicts[17]",
+        "cluster_08.conflicts[11]",
+        "cluster_08.conflicts[15]"
+      ],
+      "sec-transfer-generalisation": [
+        "cluster_01.conflicts[28]",
+        "cluster_09.conflicts[16]",
+        "cluster_09.conflicts[22]",
+        "cluster_09.conflicts[1]",
+        "cluster_09.conflicts[6]",
+        "cluster_09.conflicts[20]"
+      ],
+      "sec-interpretability-validity": [
+        "cluster_10.conflicts[0]",
+        "cluster_10.conflicts[6]",
+        "cluster_10.conflicts[8]",
+        "cluster_10.conflicts[11]",
+        "cluster_10.conflicts[1]"
+      ],
+      "sec-reproducibility-reporting": [
+        "cluster_11.conflicts[19]",
+        "cluster_11.conflicts[20]",
+        "cluster_11.conflicts[22]",
+        "cluster_11.conflicts[23]",
+        "cluster_11.conflicts[6]",
+        "cluster_11.conflicts[0]"
+      ],
+      "sec-conclusion-recommendations": [
+        "cluster_01.conflicts[18]",
+        "cluster_11.conflicts[3]",
+        "cluster_01.conflicts[21]",
+        "cluster_11.conflicts[5]"
+      ]
+    },
+    "figures_per_section": {
+      "sec-intro-baseline-to-foundation-models": {
+        "total": 3,
+        "cross_study_from_figure_data": [
+          "fig:sec1-paired-split-protocol-inflation"
+        ]
+      },
+      "sec-datasets-benchmarks-evaluation": {
+        "total": 3,
+        "cross_study_from_figure_data": [
+          "fig:sec2-bciciv2a-accuracy-by-split"
+        ]
+      },
+      "sec-input-representations-preprocessing": {
+        "total": 3,
+        "cross_study_from_figure_data": [
+          "fig:sec3-input-representation-head-to-head",
+          "fig:sec3-augmentation-gain-by-split"
+        ]
+      },
+      "sec-supervised-architectures": {
+        "total": 3,
+        "cross_study_from_figure_data": [
+          "fig:sec4-eegnet-baseline-protocol-matching",
+          "fig:sec4-architecture-gain-vs-protocol-gain"
+        ]
+      },
+      "sec-self-supervised-foundation-models": {
+        "total": 3,
+        "cross_study_from_figure_data": [
+          "fig:sec5-fm-scrutiny-checklist-heatmap",
+          "fig:sec5-pretrained-vs-random-init",
+          "fig:sec5-tuab-headline-by-protocol"
+        ]
+      },
+      "sec-clinical-applications": {
+        "total": 3,
+        "cross_study_from_figure_data": [
+          "fig:sec6-seizure-detection-by-scoring-protocol",
+          "fig:sec6-sleep-staging-vs-expert-agreement",
+          "fig:sec6-clinical-pretraining-vs-control"
+        ]
+      },
+      "sec-brain-computer-interfaces": {
+        "total": 3,
+        "cross_study_from_figure_data": [
+          "fig:sec7-mi-numbers-moabb-vs-author-defined",
+          "fig:sec7-things-eeg-within-vs-cross-subject",
+          "fig:sec7-offline-vs-online"
+        ]
+      },
+      "sec-cognitive-affective-monitoring": {
+        "total": 3,
+        "cross_study_from_figure_data": [
+          "fig:sec8-headline-numbers-by-split",
+          "fig:sec8-same-paper-leakage-gap",
+          "fig:sec8-adhd-same-dataset-by-split"
+        ]
+      },
+      "sec-transfer-generalisation": {
+        "total": 3,
+        "cross_study_from_figure_data": [
+          "fig:sec9-leaky-vs-strict-same-paper",
+          "fig:sec9-eegmat-fm-vs-baseline",
+          "fig:sec9-alignment-gain-by-protocol"
+        ]
+      },
+      "sec-interpretability-validity": {
+        "total": 3,
+        "cross_study_from_figure_data": [
+          "fig:sec10-confound-inflation",
+          "fig:sec10-spectral-correspondence-heatmap"
+        ]
+      },
+      "sec-reproducibility-reporting": {
+        "total": 4,
+        "cross_study_from_figure_data": [
+          "fig:sec11-literature-audit-rates",
+          "fig:sec11-independent-rerun-vs-published"
+        ]
+      },
+      "sec-conclusion-recommendations": {
+        "total": 3,
+        "cross_study_from_figure_data": [
+          "fig:sec12-pretrained-vs-no-pretraining-reference",
+          "fig:sec12-named-protocol-results"
+        ]
+      }
+    },
+    "every_figure_names_data_source": true,
+    "no_cross_protocol_pooling_without_split_or_caveat": true,
+    "protocol_handling_policy_counts": {
+      "CAVEAT": 10,
+      "PAIRED_WITHIN_PAPER": 9,
+      "SPLIT": 15,
+      "NOT_POOLED_VERDICTS": 3
+    },
+    "all_referenced_papers_traceable_to_phase2": {
+      "pass": true,
+      "rule": "every cite key in key_evidence and every conflict side maps (citation_key_map v2) to a DOI with at least one non-quarantined Phase 2 finding; checked programmatically",
+      "keys_checked": 123
+    },
+    "quarantine_enforcement": {
+      "quarantined_findings_planned": 0,
+      "rule2_excluded_conflicts_planned": 0,
+      "rule2_excluded_figure_rows_planned": 0,
+      "review_level_values_in_planned_figures": 0,
+      "figure_rows_excluded": 22,
+      "figure_rows_retained_by_exception": 7,
+      "conflicts_excluded": 12,
+      "conflicts_retained_by_exception": 6
+    },
+    "fm_scrutiny_plans": {
+      "sec-intro-baseline-to-foundation-models": "inline",
+      "sec-datasets-benchmarks-evaluation": "inline",
+      "sec-input-representations-preprocessing": "inline",
+      "sec-supervised-architectures": "inline",
+      "sec-self-supervised-foundation-models": "per_claim_table",
+      "sec-clinical-applications": "inline",
+      "sec-brain-computer-interfaces": "inline",
+      "sec-cognitive-affective-monitoring": "inline",
+      "sec-transfer-generalisation": "per_claim_table",
+      "sec-interpretability-validity": "inline",
+      "sec-reproducibility-reporting": "field_level_audit",
+      "sec-conclusion-recommendations": "recommendation"
+    },
+    "flags_carried": {
+      "EEGDINO_found_but_closed_access": "sec-self-supervised-foundation-models",
+      "Derakhshesh2026cueless_notice_of_removal": [
+        "sec-intro-baseline-to-foundation-models",
+        "sec-datasets-benchmarks-evaluation",
+        "sec-brain-computer-interfaces",
+        "sec-transfer-generalisation",
+        "sec-reproducibility-reporting"
+      ],
+      "EEG_FM_Atlas_url_only": [
+        "sec-intro-baseline-to-foundation-models",
+        "sec-self-supervised-foundation-models",
+        "sec-reproducibility-reporting",
+        "sec-conclusion-recommendations"
+      ]
+    },
+    "style_guide_and_terminology_fixed": true
+  },
+  "deviations": [
+    "Input: the scaffold skill names a condensed Phase 3 scaffold input; per the coordinator task, this scaffold was built from the eleven canonical cluster evidence files, gate_scope, the Phase 2 gate, citation_key_map v2, anchor_bibliometrics and data_items.csv.",
+    "Quarantine rule 2 was applied globally: a DOI on quarantined_dois is excluded from figure_data rows and conflict sides in every cluster, not only the cluster that listed it. Result: 22 figure_data rows excluded, 7 retained by the verbatim-sentence exception; 12 conflicts excluded, 6 retained (cluster_01[28],[31], cluster_04[5],[12], cluster_05[21],[22]) because their claim text equals a verbatim sentence of a non-quarantined finding for the quarantined DOI.",
+    "cluster_07.conflicts[22] replaced by cluster_07.conflicts[17]: its side DOI 10.3390/s26175617 (Mokienko2026eeg) has no finding or paper record in any cluster.",
+    "Review-level exclusion: cluster_01 paper_coding contains 80 review-level: values on 29 records (the gate figure of 14 values came from its 189-value validation sample); all are excluded from every planned count and figure. No planned figure_data row carries a review-level value.",
+    "Directional figure arguments were checked against the Phase 2 what_it_reveals text and spot-checked against values for five entries; four arguments were revised. Phase 5 must re-confirm from values.",
+    "Paper-level then-versus-now tallies (code_public, weights_public, split protocol) were computed only to check feasibility, are provisional (cluster coding conventions differ) and are not stated as findings; every baseline value quoted in the scaffold is copied from cluster_01/08/10 anchor_baseline fields, anchor_bibliometrics or data_items.csv.",
+    "Coverage gaps carried rather than filled: MOABB Zenodo release (no verified DOI, no key); EEG/EMG Foundation Challenge 2026 results (not in evidence; only the PROTEUS dataset record, abstract_only); EEGDINO (closed access, no key).",
+    "advance_phase() is a coordinator function and was not called by this actor."
+  ],
+  "verified_by": "LITREVIEW actor self-check (programmatic); coordinator verification pending",
+  "written_utc": "2026-12-04T18:30:49Z"
+}

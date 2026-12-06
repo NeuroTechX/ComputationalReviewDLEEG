@@ -1,0 +1,166 @@
+{
+ "phase": 17,
+ "gate": "pass",
+ "round": 2,
+ "validated": {
+  "fix_requests": "4a3d4f00-6ebf-451c-a0cc-3263ca0928a4",
+  "previous_round": {
+   "fix_requests": "e38cd871-6723-4e0b-be8d-42ce86f3683a",
+   "gate": "c965283b-7108-4fe4-bca2-dd934c2e08f2 (fail: TRACK_PARTITION F0435/F0439/F0441)"
+  },
+  "v2_to_v3_diff": {
+   "phase18_track_changed": [
+    "F0435",
+    "F0439",
+    "F0441"
+   ],
+   "context_widened": [
+    "F0074",
+    "F0075",
+    "F0076",
+    "F0077",
+    "F0078",
+    "F0079",
+    "F0080",
+    "F0081",
+    "F0082",
+    "F0083",
+    "F0084",
+    "F0160",
+    "F0161",
+    "F0162",
+    "F0305",
+    "F0306",
+    "F0307",
+    "F0308",
+    "F0309",
+    "F0310",
+    "F0311",
+    "F0312",
+    "F0313",
+    "F0314",
+    "F0315",
+    "F0316"
+   ],
+   "other_changes": "none (verified by full per-field diff)"
+  },
+  "verification_results_final": "ec1aaba7-406d-48f5-8ee6-d3ad8b5d7a2c",
+  "figure_verification": "44f23f2d-53f5-42b7-ae4f-f1fd501c7fe9",
+  "residual_critic_fix_requests": "c255226e-6dc3-4400-a957-30f49d5f05ba",
+  "source_texts": {
+   "00_frontmatter.md": "cb062bb7-7e56-45a3-bc19-f21d238bfada",
+   "01_introduction.md": "cdb689c0-6098-4ac6-80be-921847632742",
+   "02_datasets_evaluation.md": "f1869d76-d474-41c0-8ca0-aedfaf64d1c6",
+   "03_input_representations.md": "6da04ed8-abda-4da6-a505-1274bca3602a",
+   "04_architectures.md": "b2685a77-202a-446f-b409-354e1ffae3aa",
+   "05_foundation_models.md": "d45e3a98-0218-4f52-adcd-c1cd7b626e59",
+   "06_clinical_applications.md": "3e49fb88-672b-4712-8339-8705b068bfee",
+   "07_brain_computer_interfaces.md": "505599de-346b-4f34-88a9-a08e3353d0c0",
+   "08_cognitive_affective.md": "a3f8e6d4-fd09-47c7-aa6d-70c11ff57cbf",
+   "09_transfer_generalisation.md": "87d5882c-1822-46f3-8b36-d17677a74fa2",
+   "10_interpretability.md": "e279d503-2ce7-4579-b843-ea88be014427",
+   "11_reproducibility.md": "c5b9e442-6135-4eb3-a1d3-72211afa7b75",
+   "12_conclusion.md": "6dccee32-d19f-4619-8a7b-3f92f63a99ff",
+   "Methods.md": "e3c937d8-7b5d-4f50-9f45-4b584eab46e9"
+  },
+  "skill": "comprev-triples-validator.md 29406535"
+ },
+ "checks": {
+  "FULL_COVERAGE": {
+   "result": "pass",
+   "non_verified_triples": 401,
+   "covered": 401,
+   "missing": [],
+   "duplicates": [],
+   "fixes_for_verified_or_unknown_triples": [],
+   "category_mismatches": [],
+   "source_file_mismatches": [],
+   "figures_requiring_fix": 25,
+   "figure_fixes": 25,
+   "figures_missing": [],
+   "figure_type_mismatches": [],
+   "missing_caveats_mismatches": [],
+   "residual_fix_requests": 17,
+   "residual_carried": 17,
+   "residual_missing": [],
+   "residual_duplicates": [],
+   "residual_content_diffs": [],
+   "notes": [
+    "F0401 (METADATA_ERROR, T01656) has null source_file (bib-entry fix); triple coverage counted",
+    "F0444 CROSS_SECTION_INCONSISTENCY is an additional fix beyond the required set"
+   ]
+  },
+  "CONTEXT_EXISTS": {
+   "result": "pass",
+   "fixes_checked": 443,
+   "context_exact_substring": 443,
+   "claim_sentences_checked": 400,
+   "claim_sentence_failures": [],
+   "context_failures": [],
+   "context_line_ranges_consistent": true,
+   "source_line_within_claim_span": true,
+   "unique_occurrence": true,
+   "claim_sentence_inside_own_context": "400/400",
+   "widened_26": {
+    "all_contain_claim_sentence": true,
+    "all_cover_sentence_span": true
+   },
+   "not_applicable": {
+    "F0401": "targets references.bib (context and source_file null)"
+   },
+   "source_texts_latest_versions": "confirmed round 1; source_texts map unchanged in v3"
+  },
+  "CORRECT_METADATA": {
+   "result": "pass",
+   "metadata_fixes": 1,
+   "fix_id": "F0401",
+   "doi": "10.17605/osf.io/2ca9w",
+   "registry": "DataCite REST, fetched fresh this round",
+   "registry_values": {
+    "creator": "Kartic",
+    "publisher": "OSF Registries",
+    "publicationYear": 2030,
+    "Created": [
+     "2026-06-29"
+    ],
+    "Available": [
+     "2030-06-28"
+    ]
+   },
+   "comparison": {
+    "doi": true,
+    "title": true,
+    "publisher": true,
+    "author": true,
+    "year_eq_Created_year(policy)": true,
+    "embargo_date_in_note": true
+   },
+   "placeholders": [],
+   "policy": "Coordinator-confirmed: embargoed preregistration year = registration Created year (2026); embargo date (2030-06-28) recorded in note. publicationYear 2030 = embargo Available date."
+  },
+  "TRACK_PARTITION": {
+   "result": "pass",
+   "tracks": {
+    "TextA": 105,
+    "Figures": 68,
+    "TextB": 128,
+    "TextC": 143
+   },
+   "header_by_track_matches": true,
+   "invalid_tracks": [],
+   "definition": "conflict = overlap of edit-target line spans (claim_sentence span for triple fixes; context span for residual/figure/cross-section fixes) between different tracks in the same file; context-window-only overlaps ignored",
+   "cross_track_edit_overlaps": [],
+   "text_track_fixes_inside_flagged_figure_blocks": [],
+   "context_window_only_overlaps_ignored": 92
+  },
+  "SENTENCE_GROUP_CONSISTENT": {
+   "result": "pass",
+   "groups": 342,
+   "inconsistent_groups": [],
+   "groups_spanning_tracks": [],
+   "same_sentence_split_across_groups": 0,
+   "advisory": "header n_sentence_groups=343 but 342 distinct sentence_group values present (metadata only; not a gate condition)"
+  }
+ },
+ "failures": []
+}

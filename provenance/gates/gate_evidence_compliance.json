@@ -1,0 +1,559 @@
+{
+  "phase": 2,
+  "gate_artifact": "gate_evidence_compliance.json",
+  "verdict": "FAIL_REQUIRES_USER_SIGNOFF",
+  "user_signoff_required": true,
+  "user_signoff": {
+    "decision": "proceed",
+    "option": "Quarantine 29 flagged findings, run a targeted anchor-dimension coding pass for cluster_01's 159 uncoded papers, then advance to Phase 3",
+    "accepted_documented_exits": [
+      "SATURATION_LOGGED",
+      "REPLICATION_UNKNOWN_CEILING",
+      "DOI_TITLE_CROSSCHECK (CrossRef-only literal fail for DataCite DOIs; 0 mismatches)",
+      "FULLTEXT_HONEST_bioRxiv (4 findings, unreachable host)"
+    ],
+    "conditions": [
+      "The 29 quarantine_findings are excluded from every Phase 5 section evidence package and from figure_data.",
+      "Phase 3 starts only after the cluster_01 coding pass completes and its output is validated."
+    ],
+    "recorded_utc": "2026-12-04T14:56:36Z"
+  },
+  "validation_rounds": 4,
+  "round_reports": {
+    "round1": {
+      "A": "90667ce9-3c90-45b5-9e36-6cd5449cc7d4",
+      "B": "b70f0ba8-ecb2-4959-8a30-4db2ed54eeb2",
+      "C": "44b0e868-82c5-4d1e-a7aa-c38321a50a0e",
+      "D": "9a3fa493-dcd3-4bee-ba32-dfcf664361e1"
+    },
+    "round2": {
+      "A": "68804a05-b247-4767-b15f-827ce59a0ee5",
+      "B": "1e98a819-ec14-4749-ae0b-403c1c3707e6",
+      "C": "5eaa166b-345a-4377-a43d-3dc82601c11f",
+      "D": "1c76c7b5-672b-4146-a5a4-1d14923dc7f4"
+    },
+    "round3": {
+      "A": "d57f1886-f0b5-4b4b-bb48-7e71c5d7e7f2",
+      "B": "88aa29b6-69ce-4e97-87b5-1e01b9937773",
+      "C": "ca92ded3-5634-4a79-8cbf-a5246eb6dab2",
+      "D": "b8845a96-5af3-43b4-ae6d-c6c543fc9dc7"
+    },
+    "round4": {
+      "A": "292963a1-9bdc-47e9-b736-86c251db726b",
+      "B": "fa670ce4-31c5-4285-85ae-708f416c9507",
+      "C": "2901ba89-4893-4a25-bf46-b45275236743",
+      "D": "2c550555-7598-4776-a17d-edb42c0cba63"
+    }
+  },
+  "evidence_manifest_version_id": "36c8c6bf-3096-4ab9-b174-61f538514fc3",
+  "criterion_amendments_version_id": "8ace7682-005d-4f27-9d5b-46e1ea5b84f9",
+  "passing": {
+    "BIBLIOGRAPHY_FLOOR_HARD": {
+      "unique_dois": 2040,
+      "target": 1000
+    },
+    "FULLTEXT_RATE_OVERALL": {
+      "findings_rate": 0.7149,
+      "unique_paper_rate": 0.6902
+    },
+    "DOI_RESOLVES": "pass in all 11 clusters (amended criterion)",
+    "schema_compliance": "pass in all 11 clusters"
+  },
+  "documented_exits_requiring_signoff": {
+    "SATURATION_LOGGED": "criterion fired only in cluster_10; clusters 01-09 and 11 terminated on the orchestrator sanity cap (6 frames or 2x floor), each with >=200 papers",
+    "REPLICATION_UNKNOWN_CEILING": {
+      "cluster_02": 0.823,
+      "cluster_04": 0.8548,
+      "cluster_05": 0.7671,
+      "cluster_07": 0.9333,
+      "cluster_10": 0.815,
+      "cluster_11": 0.7818,
+      "note": "'single-study' counted as unknown; most papers are recent work without independent re-evaluation; no verdict was upgraded without verbatim evidence"
+    },
+    "DOI_TITLE_CROSSCHECK": "literal CrossRef-only check fails for DataCite-registered arXiv/Zenodo DOIs in clusters 07-09; 0 title mismatches against CrossRef or DataCite",
+    "FULLTEXT_HONEST_bioRxiv": "4 findings (cluster_05 idx 42, 244, 245; cluster_06 idx 105) not re-verifiable: bioRxiv HTTP 429/503 on every validator attempt"
+  },
+  "quarantine_findings": [
+    {
+      "cluster": "cluster_01",
+      "finding_index": 155,
+      "doi": "10.1109/thms.2026.3681097",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_01",
+      "finding_index": 267,
+      "doi": "10.48550/arxiv.2610.23620",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_02",
+      "finding_index": 26,
+      "doi": "10.1093/nsr/nwag466",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_03",
+      "finding_index": 276,
+      "doi": "10.48550/arxiv.2605.18483",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_03",
+      "finding_index": 279,
+      "doi": "10.48550/arxiv.2407.03878",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_03",
+      "finding_index": 292,
+      "doi": "10.3390/s26113363",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_03",
+      "finding_index": 294,
+      "doi": "10.3390/s20164485",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_03",
+      "finding_index": 306,
+      "doi": "10.3390/s21165456",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_04",
+      "finding_index": 124,
+      "doi": "10.1109/sips66314.2025.11261233",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_05",
+      "finding_index": 0,
+      "doi": "10.48550/arXiv.2606.06647",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_05",
+      "finding_index": 61,
+      "doi": "10.48550/arXiv.2605.11410",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_05",
+      "finding_index": 70,
+      "doi": "10.48550/arXiv.2607.06629",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_05",
+      "finding_index": 81,
+      "doi": "10.48550/arXiv.2611.17031",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_05",
+      "finding_index": 185,
+      "doi": "10.48550/arXiv.2211.02625",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_05",
+      "finding_index": 42,
+      "doi": "10.1101/2024.01.18.576245",
+      "check": "FULLTEXT_HONEST"
+    },
+    {
+      "cluster": "cluster_05",
+      "finding_index": 244,
+      "doi": "10.64898/2026.08.19.745052",
+      "check": "FULLTEXT_HONEST"
+    },
+    {
+      "cluster": "cluster_05",
+      "finding_index": 245,
+      "doi": "10.64898/2026.11.05.764629",
+      "check": "FULLTEXT_HONEST"
+    },
+    {
+      "cluster": "cluster_05",
+      "finding_index": 42,
+      "doi": "10.1101/2024.01.18.576245",
+      "check": "FULLTEXT_HONEST_v2"
+    },
+    {
+      "cluster": "cluster_05",
+      "finding_index": 244,
+      "doi": "10.64898/2026.08.19.745052",
+      "check": "FULLTEXT_HONEST_v2"
+    },
+    {
+      "cluster": "cluster_05",
+      "finding_index": 245,
+      "doi": "10.64898/2026.11.05.764629",
+      "check": "FULLTEXT_HONEST_v2"
+    },
+    {
+      "cluster": "cluster_06",
+      "finding_index": 105,
+      "doi": "10.64898/2026.10.31.763362",
+      "check": "FULLTEXT_HONEST"
+    },
+    {
+      "cluster": "cluster_06",
+      "finding_index": 105,
+      "doi": "10.64898/2026.10.31.763362",
+      "check": "FULLTEXT_HONEST_v2"
+    },
+    {
+      "cluster": "cluster_10",
+      "finding_index": 74,
+      "doi": "10.64898/2026.01.29.702285",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_10",
+      "finding_index": 91,
+      "doi": "10.1088/1741-2552/ad2214",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_10",
+      "finding_index": 117,
+      "doi": "10.48550/arxiv.2607.24874",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_11",
+      "finding_index": 16,
+      "doi": "10.3389/fnins.2024.1509358",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_11",
+      "finding_index": 17,
+      "doi": "10.3389/fnins.2024.1509358",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_11",
+      "finding_index": 18,
+      "doi": "10.3389/fnins.2024.1509358",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_11",
+      "finding_index": 305,
+      "doi": "10.48550/arxiv.2607.22778",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_11",
+      "finding_index": 574,
+      "doi": "10.48550/arxiv.2601.21215",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_07",
+      "finding_index": 70,
+      "doi": "10.48550/arxiv.2611.23991",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_08",
+      "finding_index": 212,
+      "doi": "10.48550/arxiv.2607.06629",
+      "check": "SOURCE_PROVENANCE"
+    },
+    {
+      "cluster": "cluster_09",
+      "finding_index": 202,
+      "doi": "10.48550/arxiv.2511.02848",
+      "check": "CLAIM_DIFFERS_FROM_SOURCE"
+    }
+  ],
+  "quarantine_count_unique_findings": 29,
+  "anchor_coding_gap": {
+    "cluster_01": {
+      "papers": 310,
+      "papers_lacking_any_anchor_dimension": 159
+    },
+    "other_clusters": 0
+  },
+  "required_coverage": {
+    "covered": 31,
+    "covered_partial": 4,
+    "missing": 1,
+    "missing_items": [
+      "EEGDINO"
+    ],
+    "partial_items": [
+      "Roy et al. 2019 anchor and dl-eeg-review supplementary tables",
+      "NeurIPS 2026 Neural Interfaces competition (EEG/EMG Foundation Challenge 2026)",
+      "MOABB (Jayaram & Barachant 2018; Aristimunha et al. Zenodo 10.5281/zenodo.10034223)",
+      "braindecode and its pretrained foundation-model wrappers"
+    ]
+  },
+  "dblp_status": "unavailable: HTTP 202 bot-challenge in every frame; not circumvented; venues covered via OpenAlex/Semantic Scholar venue filters",
+  "written_utc": "2026-12-04T05:45:24Z",
+  "verdict_note": "verdict stays FAIL_REQUIRES_USER_SIGNOFF (structural); the proceed decision is recorded in user_signoff, not by flipping the verdict",
+  "cluster_01_anchor_coding": {
+    "status": "pass_under_coordinator_ruling",
+    "validator_report_version_id": "aa13b279-d77f-46e1-a535-4cb477263907",
+    "evidence_version_id": "40127443-f0b7-483a-899d-4ebeeb6d77f2",
+    "papers_complete": "310/310",
+    "semantic_fit_primary_fail_rate": "3/189 = 1.59% (95% CP upper 4.57%)",
+    "review_level_synthesis_values": "14/189 = 7.4%; strict rate including these 8.99%",
+    "first_attempt": "failed: vocabulary-matched coding, 26.7% sampled semantic fail rate (report 3705519f); recoded by reading in context",
+    "known_gap": "153 earlier-frame paper_coding records carry 241 split/evaluation-protocol values without stored sentences",
+    "gate_sensitivity": {
+      "primary_reading": "1.59% (3/189) pass",
+      "strict_reading": "8.99% (17/189) fail",
+      "affected": "14 'review-level:' values on 8 review papers",
+      "coordinator_ruling": "Primary reading applied. The send-back that produced the recoding explicitly allowed review papers' dimensions to be coded 'as review-level properties, stated explicitly as such', and these 14 values are so labelled. Because they describe reviewed corpora, not the paper's own pipeline, ALL 'review-level:' values are excluded from every cross-study pooling, count and figure_data aggregation. Under that exclusion the strict-reading concern does not reach any pooled number. Methods discloses the 8.99% strict rate."
+    }
+  },
+  "phase2_closed_utc": "2026-12-04T17:21:21Z",
+  "advance_to_phase_3": true,
+  "quarantine_enforcement": {
+    "machine_readable": true,
+    "quarantined_findings": [
+      {
+        "cluster": "cluster_01",
+        "finding_index": 155
+      },
+      {
+        "cluster": "cluster_01",
+        "finding_index": 267
+      },
+      {
+        "cluster": "cluster_02",
+        "finding_index": 26
+      },
+      {
+        "cluster": "cluster_03",
+        "finding_index": 276
+      },
+      {
+        "cluster": "cluster_03",
+        "finding_index": 279
+      },
+      {
+        "cluster": "cluster_03",
+        "finding_index": 292
+      },
+      {
+        "cluster": "cluster_03",
+        "finding_index": 294
+      },
+      {
+        "cluster": "cluster_03",
+        "finding_index": 306
+      },
+      {
+        "cluster": "cluster_04",
+        "finding_index": 124
+      },
+      {
+        "cluster": "cluster_05",
+        "finding_index": 0
+      },
+      {
+        "cluster": "cluster_05",
+        "finding_index": 42
+      },
+      {
+        "cluster": "cluster_05",
+        "finding_index": 61
+      },
+      {
+        "cluster": "cluster_05",
+        "finding_index": 70
+      },
+      {
+        "cluster": "cluster_05",
+        "finding_index": 81
+      },
+      {
+        "cluster": "cluster_05",
+        "finding_index": 185
+      },
+      {
+        "cluster": "cluster_05",
+        "finding_index": 244
+      },
+      {
+        "cluster": "cluster_05",
+        "finding_index": 245
+      },
+      {
+        "cluster": "cluster_06",
+        "finding_index": 105
+      },
+      {
+        "cluster": "cluster_07",
+        "finding_index": 70
+      },
+      {
+        "cluster": "cluster_08",
+        "finding_index": 212
+      },
+      {
+        "cluster": "cluster_09",
+        "finding_index": 202
+      },
+      {
+        "cluster": "cluster_10",
+        "finding_index": 74
+      },
+      {
+        "cluster": "cluster_10",
+        "finding_index": 91
+      },
+      {
+        "cluster": "cluster_10",
+        "finding_index": 117
+      },
+      {
+        "cluster": "cluster_11",
+        "finding_index": 16
+      },
+      {
+        "cluster": "cluster_11",
+        "finding_index": 17
+      },
+      {
+        "cluster": "cluster_11",
+        "finding_index": 18
+      },
+      {
+        "cluster": "cluster_11",
+        "finding_index": 305
+      },
+      {
+        "cluster": "cluster_11",
+        "finding_index": 574
+      }
+    ],
+    "quarantined_dois": [
+      {
+        "cluster": "cluster_01",
+        "doi": "10.1109/thms.2026.3681097"
+      },
+      {
+        "cluster": "cluster_01",
+        "doi": "10.48550/arxiv.2610.23620"
+      },
+      {
+        "cluster": "cluster_02",
+        "doi": "10.1093/nsr/nwag466"
+      },
+      {
+        "cluster": "cluster_03",
+        "doi": "10.3390/s20164485"
+      },
+      {
+        "cluster": "cluster_03",
+        "doi": "10.3390/s21165456"
+      },
+      {
+        "cluster": "cluster_03",
+        "doi": "10.3390/s26113363"
+      },
+      {
+        "cluster": "cluster_03",
+        "doi": "10.48550/arxiv.2407.03878"
+      },
+      {
+        "cluster": "cluster_03",
+        "doi": "10.48550/arxiv.2605.18483"
+      },
+      {
+        "cluster": "cluster_04",
+        "doi": "10.1109/sips66314.2025.11261233"
+      },
+      {
+        "cluster": "cluster_05",
+        "doi": "10.1101/2024.01.18.576245"
+      },
+      {
+        "cluster": "cluster_05",
+        "doi": "10.48550/arxiv.2211.02625"
+      },
+      {
+        "cluster": "cluster_05",
+        "doi": "10.48550/arxiv.2605.11410"
+      },
+      {
+        "cluster": "cluster_05",
+        "doi": "10.48550/arxiv.2606.06647"
+      },
+      {
+        "cluster": "cluster_05",
+        "doi": "10.48550/arxiv.2607.06629"
+      },
+      {
+        "cluster": "cluster_05",
+        "doi": "10.48550/arxiv.2611.17031"
+      },
+      {
+        "cluster": "cluster_05",
+        "doi": "10.64898/2026.08.19.745052"
+      },
+      {
+        "cluster": "cluster_05",
+        "doi": "10.64898/2026.11.05.764629"
+      },
+      {
+        "cluster": "cluster_06",
+        "doi": "10.64898/2026.10.31.763362"
+      },
+      {
+        "cluster": "cluster_07",
+        "doi": "10.48550/arxiv.2611.23991"
+      },
+      {
+        "cluster": "cluster_08",
+        "doi": "10.48550/arxiv.2607.06629"
+      },
+      {
+        "cluster": "cluster_09",
+        "doi": "10.48550/arxiv.2511.02848"
+      },
+      {
+        "cluster": "cluster_10",
+        "doi": "10.1088/1741-2552/ad2214"
+      },
+      {
+        "cluster": "cluster_10",
+        "doi": "10.48550/arxiv.2607.24874"
+      },
+      {
+        "cluster": "cluster_10",
+        "doi": "10.64898/2026.01.29.702285"
+      },
+      {
+        "cluster": "cluster_11",
+        "doi": "10.3389/fnins.2024.1509358"
+      },
+      {
+        "cluster": "cluster_11",
+        "doi": "10.48550/arxiv.2601.21215"
+      },
+      {
+        "cluster": "cluster_11",
+        "doi": "10.48550/arxiv.2607.22778"
+      }
+    ],
+    "rule": "1) Every finding listed in quarantined_findings is excluded from all section evidence packages, citation triples and prose. 2) Every figure_data row and every conflicts[] side whose DOI is in quarantined_dois is excluded, UNLESS a non-quarantined finding for the same DOI carries the same verbatim source sentence. Re-sourced or near-duplicate sentences of a quarantined finding do not qualify. 3) A quarantined DOI may still be cited only through a different, non-quarantined finding.",
+    "known_violation_in_evidence": "cluster_01 figure_data[17] ('frame7-fm-claims-scrutiny') includes 10.48550/arxiv.2610.23620 with a near-duplicate of quarantined finding 267's sentence; excluded by rule 2. Also the cluster_01 evidence (40127443) no longer carries its own quarantine block; this gate block is the authoritative exclusion list.",
+    "enforced_at": [
+      "Phase 3 citation_key_map (no key from quarantined-only DOIs)",
+      "Phase 5 curation (packages and figure_data)",
+      "Phase 5V curation validator (must check)"
+    ],
+    "recorded_utc": "2026-12-04T17:27:49Z"
+  },
+  "advance_note": "Advance stands, conditional on quarantine_enforcement rules 1-3 and the review-level pooling exclusion being enforced downstream."
+}

@@ -1,0 +1,10 @@
+cite_key,panel,label,arm,value,value_str,unit,derived_from,note,split_protocol_class,evaluation_protocol_class,text_access,audit_row_status
+Wu2025adabrain,EEGMAT,"CBraMod, full fine-tuning",FM,88.89,88.89,% balanced accuracy,,may be a value claimed in the original model paper,cross-subject,author-defined/none,fulltext,flag_only
+Wu2025adabrain,EEGMAT,Best traditional model,baseline,73.89,73.89,% accuracy,,comparator in same sentence,cross-subject,author-defined/none,fulltext,flag_only
+Deng2026deft,EEGMAT,CBraMod + DEFT adapter,FM,72.92,,% balanced accuracy,0.7292 x 100,0.7292 rescaled to %,cross-subject,author-defined/none,fulltext,flag_only
+Deng2026deft,EEGMAT,CBraMod + attention-control adapter,FM,60.17,,% balanced accuracy,0.6017 x 100,0.6017 rescaled to %,cross-subject,author-defined/none,fulltext,flag_only
+Sibisanu2026high,EEGMAT,"MLP on 57 time-domain features (leave-one-subject-out, range over models)",baseline,58,58–67,% balanced accuracy,,range over models; drawn as an interval,cross-subject,author-defined/none,fulltext,clean
+Gong2026foundation,BCIC4class_cross,"FUSED (full model, transductive: unlabelled target data; ablation sentence)",FM,68.77,68.77,% accuracy,,,cross-subject,author-defined/none,fulltext,flag_only
+Deng2026deft,BCIC4class_cross,CBraMod + DEFT adapter,FM,55.79,,% balanced accuracy,0.5579 x 100,0.5579 rescaled to %,cross-subject,author-defined/none,fulltext,flag_only
+Li2026multi,BCIC4class_within,MRieHy online TTA (Day 1 to Day 2),other,71.2,71.2,% accuracy,,,within-subject,author-defined/none,fulltext,clean
+Wu2025brain,BCIC_binary,"EEGNet + both alignment terms, no source selection (ablation sentence)",FM-guided,85.12,85.12,% accuracy,,ablation variant; the full model with source selection reaches 86.16%,cross-subject,author-defined/none,fulltext,flag_only

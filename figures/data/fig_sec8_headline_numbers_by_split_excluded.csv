@@ -1,0 +1,45 @@
+row_index,cite_key,metric,value,split_protocol_class,exclusion_reason
+0,Racz2026information,accuracy,86.33 ± 1.53%,pooled,drawn as same-paper leaky -> leakage-free arrow
+1,Aggul2026window,balanced accuracy,95.59% ± 0.44%,pooled,drawn as same-paper leaky -> leakage-free arrow
+22,Longo2022modeling,MAPE,0.111 (Std 0.073) single CNN; 10.75 (Std 0.070) CNN+LSTM,within-subject,integrity flag: duplicate
+31,Sun2021hybrid,Testing accuracy (%) SVM baseline FuzzyEn,93.01,unclear,integrity flag: arm_choice
+43,Bexten2026clever,Balanced Accuracy,~75%,cross-subject,"range, up-to or approximate value"
+56,Wu2022few,accuracy,"DAN higher than DANN and DeepCoral (qualitative, see Figure 8)",within-subject,non-recoverable value or duplicate record
+60,Gordillo2022eeg,AUC (test set range),0.523-0.715,unclear,integrity flag: range_point
+69,Zeng2025commuting,F1 / Top2 / Ac / vd / delta_d,"LVL G0: F1 70.74±8.98, Top2 87.52±5.43, Ac 2.16±0.41, vd 0.14±0.03, delta_d 0.33±0.06",within-subject,non-recoverable value or duplicate record
+71,Friedman2019eeg,r^2 (Pearson correlation squared),0.67,pooled,"metric not accuracy, balanced accuracy, F1 or AUROC"
+80,Ma2019driving,AUC,significantly higher for PCANet-based methods vs PSD/WPD (p<0.005),within-subject,non-recoverable value or duplicate record
+83,Longo2022modeling,"MAPE (mean, Std)",0.111 (Std: 0.073) for CNN; 10.75 (Std: 0.070) for CNN+LSTM,within-subject,non-recoverable value or duplicate record
+89,Leng2026edugage,MAE / Within-1 Acc / Binary Acc / Binary Macro-F1,"MAE 0.80, 83.18% within-1 accuracy, 70.96% binary accuracy, 62.90% binary Macro-F1",cross-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+96,Wang2025neurottt,"AUROC (CBraMod, TTT with Tent)",0.8256,cross-subject,value not found in its source sentence
+97,Shen2026benchmark,AUROC gain (points),3.26,cross-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+102,Hussein2026single,Accuracy,up to 78.5% (window size 50 samples),within-subject,value not found in its source sentence
+103,Gkikas2026one,mean score (Accuracy/Precision/F1 average),68.37,cross-subject,value not found in its source sentence
+112,Liu2020eeg,accuracy,89.49%,pooled,integrity flag: sentence_mismatch
+119,Zakeri2023multimodal,adjusted R-squared,0.654146,cross-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+126,Jiang2024large,AUROC,0.9022 ± 0.0009,cross-subject,"task not cognitive, affective or mental-state"
+127,Gui2024eegmamba,ACC,0.9897,cross-subject,"task not cognitive, affective or mental-state"
+129,Jeon2026controlled,macro-F1,0.168-0.220 (band power) vs models,cross-subject,integrity flag: range_point
+130,Yuce2026temporal,Balanced Accuracy,"0.582 ± 0.016 (Linear, fine-tuning)",cross-subject,"task not cognitive, affective or mental-state"
+132,Wu2024driving,accuracy,77.69,unclear,value not found in its source sentence
+133,Wang2025researchb,RMSE/MAE,"RMSE = 0.0266, MAE = 0.0215",cross-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+145,Raufi2025fine,Accuracy,24 times better after fine-tuning (exact pre/post percentages given as blank placeholders in source text),pooled,non-recoverable value or duplicate record
+147,Luo2026novel,MAE,0.32 ± 0.07,unclear,"metric not accuracy, balanced accuracy, F1 or AUROC"
+164,Lee2024emotion,accuracy/F1,"highest accuracy and F1 scores across all datasets and classification levels (exact values in Table 3, not reproduced in text)",unclear,non-recoverable value or duplicate record
+170,Shen2024contrastive,ISC (Pearson correlation),"0.341±0.001, 0.328±0.000, 0.505±0.003, 0.521±0.010 (four frequency ranges)",cross-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+174,Zhang2025tmu,RMSE,0.150599,cross-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+179,Shama2026cognitive,Average Pearson correlation,"0.281 (LaBraM, Linear)",cross-subject,value not found in its source sentence
+180,Gkikas2026unified,Average (Accuracy/Precision/F1 mean),73.02,cross-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+185,Ahmad2025robust,AdapAcc/GenAcc/ForAcc,Table 1 (values not rendered as text in provided body),cross-subject,non-recoverable value or duplicate record
+186,ElOuahidi2025reve,Balanced accuracy (average),0.7150 ± 0.0057,cross-subject,integrity flag: sentence_mismatch
+187,Yu2026neural,macro balanced accuracy (BAC),63.94,pooled,integrity flag: wrong_n
+188,Zhou2025csbrain,Macro-average score,0.7095,cross-subject,value not found in its source sentence
+189,Yuan2025spatio,Correlation Coefficient (CC),0.6724 ±0.02,pooled,"metric not accuracy, balanced accuracy, F1 or AUROC"
+197,Xu2026much,balanced accuracy drop (corrected LOPMO),+26.12,cross-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+198,Suo2026checkpoint,"window accuracy percentage-point change (5 to 80 candidates), selection pool vs cross-scored",DGCNN selection-pool +6.24 pp; cross-scored -1.24 pp,within-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+202,Zhu2026physiological,Average Accuracy Gain over baseline across seven backbones,+2.76,cross-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+207,Kommineni2026multi,Balanced Accuracy,74.58\pm 0.85,cross-subject,"task not cognitive, affective or mental-state"
+209,Adith2026phymind,mean R^2,0.67/0.77/0.77 (PhyMind-base v2) vs 0.24/0.50/0.50 (MAE) vs 0.48/0.67/0.66 (MANAS-2 objective),cross-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+212,Ozdenizci2019adversarial,AUC,78.6%±20.7% (lambda=0) vs 80.7%±20.9% (lambda=0.01),within-subject,"task not cognitive, affective or mental-state"
+213,Li2025temporal,Accuracy difference vs baselines,17% and 13% lower than our model,within-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"
+231,Cui2018eeg,RMSE,0.2347,cross-subject,"metric not accuracy, balanced accuracy, F1 or AUROC"

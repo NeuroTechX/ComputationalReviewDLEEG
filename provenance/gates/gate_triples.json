@@ -1,0 +1,189 @@
+{
+ "phase": 15,
+ "round": 2,
+ "gate": "pass",
+ "inputs": {
+  "triples_vid": "fa32b8f1-981d-449f-b033-7be308ddf66c",
+  "triples_path": "/home/mhough/.claude-science/orgs/4bcf0d3e-6fdd-4cbe-ab24-cc07fb74d377/artifacts/proj_a0776a26bfc0/7ecc4421-9082-440a-98c1-add48f4fe8ef/vfa32b8f1_citation_triples.json",
+  "bibliography_vid": "d7039993-6f61-4a8a-ac50-f5f0721f0bf9",
+  "section_md_vids": {
+   "00_frontmatter.md": "cb062bb7-7e56-45a3-bc19-f21d238bfada",
+   "01_introduction.md": "cdb689c0-6098-4ac6-80be-921847632742",
+   "02_datasets_evaluation.md": "f1869d76-d474-41c0-8ca0-aedfaf64d1c6",
+   "03_input_representations.md": "6da04ed8-abda-4da6-a505-1274bca3602a",
+   "04_architectures.md": "b2685a77-202a-446f-b409-354e1ffae3aa",
+   "05_foundation_models.md": "d45e3a98-0218-4f52-adcd-c1cd7b626e59",
+   "06_clinical_applications.md": "3e49fb88-672b-4712-8339-8705b068bfee",
+   "07_brain_computer_interfaces.md": "505599de-346b-4f34-88a9-a08e3353d0c0",
+   "08_cognitive_affective.md": "a3f8e6d4-fd09-47c7-aa6d-70c11ff57cbf",
+   "09_transfer_generalisation.md": "87d5882c-1822-46f3-8b36-d17677a74fa2",
+   "10_interpretability.md": "e279d503-2ce7-4579-b843-ea88be014427",
+   "11_reproducibility.md": "c5b9e442-6135-4eb3-a1d3-72211afa7b75",
+   "12_conclusion.md": "6dccee32-d19f-4619-8a7b-3f92f63a99ff",
+   "Methods.md": "e3c937d8-7b5d-4f50-9f45-4b584eab46e9",
+   "evidence_database.md": "5e7313ac-688b-4847-ae7e-b1656a4bc9c8",
+   "provenance.md": "dc2e4862-72dc-408b-8519-aad6cd3d8cae"
+  },
+  "section_md_vids_source": "triples file key 'section_md_vids'",
+  "supersedes_gate_vid": "40630fed-50b4-4abd-b4c5-8a96d68b90e4"
+ },
+ "checks": {
+  "EXHAUSTIVE_COUNT": {
+   "status": "pass",
+   "directive_keys_total": 4555,
+   "triples_total": 4555,
+   "diff_triples_minus_directive_keys": 0,
+   "rule": "triples >= directive keys per file and in total",
+   "excluded_fences": "code fences only (```python, ```text); MyST directive fences (```{list-table}, ```{include}) and ::: colon fences counted as content",
+   "alt_count_if_all_backtick_fences_excluded": 4542,
+   "raw_count_including_code_fences": 4555,
+   "line_key_multiset": {
+    "unmatched_directive_positions": 3,
+    "note": "3 triples (T00141, T02664, T04440) record source_line = start line of a multi-line sentence; the key lies within the sentence span (01_introduction 396→397, 08 15→19, 12_conclusion 194→195). Valid under SOURCE_LINE_VALID."
+   },
+   "roles_found": {
+    "p": 3724,
+    "t": 831,
+    "other": 0
+   }
+  },
+  "NON_EMPTY_SENTENCES": {
+   "status": "pass",
+   "empty": 0,
+   "n": 4555,
+   "claimed_finding_empty": 0
+  },
+  "KEY_IN_BIB": {
+   "status": "pass",
+   "missing": 0,
+   "n": 4555,
+   "bib_entries": 1981,
+   "bib_duplicate_keys": 0,
+   "unique_keys_triples": 1787,
+   "unique_keys_directives": 1787,
+   "claimed_unique_keys": 1787
+  },
+  "SENTENCE_IN_FILE": {
+   "status": "pass",
+   "not_substring": 0,
+   "n": 4555
+  },
+  "BATCH_SIZE": {
+   "status": "pass",
+   "limit": 18,
+   "max": 18,
+   "min": 2,
+   "n_batches": 259,
+   "claimed_n_batches": 259,
+   "cross_file_batches": 0
+  },
+  "SOURCE_LINE_VALID": {
+   "status": "pass",
+   "invalid": 0,
+   "n": 4555
+  },
+  "BIB_ENTRY_MATCH": {
+   "status": "pass",
+   "mismatched_triples": 0,
+   "n": 4555,
+   "normalisation": "same as round 1: braces stripped, whitespace collapsed; '' equals absent; triple 'journal' vs bib journal, else booktitle, else howpublished",
+   "author_verbatim_vs_raw_bib": {
+    "mismatches": 0
+   },
+   "raw_unnormalised_mismatches": 4555,
+   "raw_note": "raw string equality still differs for every triple (double-braced bib titles, fixed 7-field schema); informational only, as in round 1"
+  },
+  "TRIPLE_ID_UNIQUE": {
+   "status": "pass",
+   "duplicates": 0,
+   "sequential_T00001_to_end": true,
+   "document_order": true
+  },
+  "ROLE_IN_SENTENCE": {
+   "status": "pass",
+   "mismatches": 0
+  },
+  "LIST_TABLE_TRIPLES": {
+   "status": "pass",
+   "n": 13,
+   "claimed_finding_equals_header_cell_mapping": true,
+   "sentence_is_verbatim_row_block": true,
+   "header": [
+    "Paper",
+    "Random-init control",
+    "Subject-identity confound",
+    "Split-protocol match",
+    "Baseline code/weights",
+    "Weights/code/licence release"
+   ]
+  }
+ },
+ "failures": [],
+ "per_file_counts": {
+  "00_frontmatter.md": [
+   0,
+   0
+  ],
+  "01_introduction.md": [
+   158,
+   158
+  ],
+  "02_datasets_evaluation.md": [
+   432,
+   432
+  ],
+  "03_input_representations.md": [
+   428,
+   428
+  ],
+  "04_architectures.md": [
+   363,
+   363
+  ],
+  "05_foundation_models.md": [
+   456,
+   456
+  ],
+  "06_clinical_applications.md": [
+   440,
+   440
+  ],
+  "07_brain_computer_interfaces.md": [
+   358,
+   358
+  ],
+  "08_cognitive_affective.md": [
+   468,
+   468
+  ],
+  "09_transfer_generalisation.md": [
+   525,
+   525
+  ],
+  "10_interpretability.md": [
+   332,
+   332
+  ],
+  "11_reproducibility.md": [
+   362,
+   362
+  ],
+  "12_conclusion.md": [
+   224,
+   224
+  ],
+  "Methods.md": [
+   9,
+   9
+  ],
+  "evidence_database.md": [
+   0,
+   0
+  ],
+  "provenance.md": [
+   0,
+   0
+  ]
+ },
+ "per_file_counts_format": "[directive_keys, triples]"
+}

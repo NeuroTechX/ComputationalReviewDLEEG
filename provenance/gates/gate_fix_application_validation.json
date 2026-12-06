@@ -1,0 +1,634 @@
+{
+ "phase": 19,
+ "round": 4,
+ "gate": "pass",
+ "gate_passed": true,
+ "validator": "19V fix-application validator (binary)",
+ "inputs": {
+  "post_repo": "afa50cc2 (vafa50cc2_ComputationalReviewDLEEG_phase19.tar.gz)",
+  "pre_repo": "3cc7091b-6aa1-44a1-9858-7ab604837953",
+  "round1_post_repo": "1fb0e336-7601-422f-b71e-4835e1d54cb0",
+  "round1_gate": "c72e1eea-d8d2-4cc8-bc64-e885e8c7fd07",
+  "difflog": "bf162c6d-b814-4e11-a843-606a49a1df67",
+  "fixreq": "4a3d4f00-6ebf-451c-a0cc-3263ca0928a4",
+  "textA": "3bd4edc4-849d-495f-866c-461efbb00c5b",
+  "textB": "a0f6d03c-5c62-4a66-9336-13e8bb31e71a",
+  "textC": "d361df8f-1391-4bfe-bf83-12b6aea68f06",
+  "figs": "48a644f8-300a-4b10-b6fe-3774c06706c9",
+  "aggs": "716487e5-1dad-4a13-b84b-5c3e8025231e",
+  "rulings": "ac4ff5ce-acad-4627-84d0-ab2ec9bfaf5e",
+  "coordgate": "99c318d0-ee65-4b61-ae6f-e89899a0dc98",
+  "skill": "315b9c3f-e11a-490b-9f6b-9b70e0bb738d",
+  "phase_ledger": "7b5b4c25-853c-4236-8092-4f17f8eba2fb",
+  "round3_gate": "6275c6f2-dad7-4b32-8378-f39df1c16467"
+ },
+ "deferred_checks": [],
+ "tool_probe": {
+  "node": "/home/mhough/.claude-science/conda/envs/node22/bin/node v22.23.5",
+  "npm": "10.9.9",
+  "myst": "1.13.0 (myst.cjs in env 'myst')",
+  "python_for_notebooks": "matplotlib 3.11.2, pandas 2.3.3, numpy 2.4.6"
+ },
+ "checks": {
+  "1_DIFFS_APPLIED": {
+   "result": "pass",
+   "scope": "content/*.md with dropdown code blocks masked (dropdown code governed by FIGURE_DROPDOWN_MATCH, per coordinator instruction)",
+   "n_logged_text_diffs": 412,
+   "replay_unapplied": 0,
+   "residual_changes_after_replay": [
+    {
+     "file": "content/03_input_representations.md",
+     "change": "leading space removed",
+     "explained_by": "whitespace left by coordinator deletion C003"
+    }
+   ],
+   "new_text_not_literal": {
+    "FIG-D054": "chained; later edited by applied diffs AGG-D011/AGG-D014",
+    "AGG-D033/AGG-D034/AGG-D035": "dropdown code diffs; superseded by re-embedded notebook code (see check 6)"
+   },
+   "unexplained_prose_changes": 0,
+   "non_dropdown_text_identical_to_round1": true,
+   "files_changed_outside_content_and_figures": 0
+  },
+  "2_FIX_COVERAGE": {
+   "result": "pass",
+   "n_fix_ids": 444,
+   "uncovered": [],
+   "covered_by_rulings": [
+    "F0062",
+    "F0077",
+    "F0110",
+    "F0283",
+    "F0368",
+    "F0380"
+   ],
+   "covered_by_bib_diff": [
+    "F0401"
+   ],
+   "log_vs_track_text_mismatches": 0,
+   "extra_ids_in_log": [
+    "F0427-companion",
+    "F0444-followup"
+   ]
+  },
+  "3_BIB": {
+   "result": "pass",
+   "references_bib_unchanged_since_round1": true,
+   "Kartic2026interpretability": {
+    "result": "pass",
+    "equals_B115_new_bib_entry": true,
+    "all_F0401_correct_metadata_fields_present": true,
+    "datacite_live_check": "creator Kartic; Created 2026-06-29; Available 2030-06-28; publicationYear 2030 (embargo date); publisher OSF Registries"
+   },
+   "bib_entries": 1981,
+   "entries_changed_vs_pre": [
+    "Kartic2026interpretability"
+   ],
+   "cite_occurrences": 4549,
+   "unique_cited_keys": 1785,
+   "unresolved_cite_keys": 0,
+   "empty_cite_roles": 0,
+   "orphans_under_convention": 0,
+   "uncited_but_in_evidence_json": 196,
+   "keys_dropped_from_prose": [
+    "Awais2024graphical",
+    "Song2022eeg"
+   ],
+   "author_name_table_parity": {
+    "result": "pass",
+    "rows": 1981,
+    "key_set_equal": true
+   },
+   "doi_spot_check_10pct": {
+    "result": "pass",
+    "sampled": 198,
+    "seed": 19,
+    "resolved": 198,
+    "via": {
+     "crossref": 112,
+     "datacite": 86
+    },
+    "note": "Li2026dsp timed out on first pass, resolved on retry"
+   }
+  },
+  "4_CLEANUP_AUDIT": {
+   "result": "pass",
+   "introduced": {
+    "double_comma": 0,
+    "empty_parens": 0,
+    "empty_brackets": 0,
+    "empty_cite_role": 0,
+    "orphan_predicate": 0,
+    "lowercase_start": 0
+   }
+  },
+  "5_MYST_BUILD": {
+   "result": "pass",
+   "round": 4,
+   "pages_built": 16,
+   "stop_sign_lines": 0,
+   "citation_warnings": 0,
+   "xref_warnings": 0,
+   "image_warnings": 0,
+   "directive_warnings": 0,
+   "other_warnings": "12 myst.yml contributor-schema warnings only",
+   "post_content_error": "uv_interface_addresses (environmental, site-server stage)"
+  },
+  "6_FIGURES": {
+   "result": "pass",
+   "round": 4,
+   "FIGURE_DROPDOWN_MATCH": {
+    "result": "pass",
+    "figure_dropdown_count_per_file": "equal (38/38)",
+    "dropdown_code_equals_ipynb_code": "38/38 exact",
+    "sec7_dropdowns_rerun": "3/3 execute; PNGs byte-identical to installed and to registry"
+   },
+   "FIGURE_NOTEBOOK_MATCH": {
+    "result": "pass",
+    "registry_sha_matches": "38/38 (registry and PNGs byte-identical to round 3, where all 38 were reproduced)"
+   }
+  },
+  "7_PROCESS_LANGUAGE": {
+   "result": "pass",
+   "round": 4,
+   "blocking_rule": "terms named in the task (phase numbers, fix ids, coordinator, verifier, sub-agent) plus the skill's NO_PROCESS_LANGUAGE terms (scaffold, evidence package, orchestrator), applied to body-section prose, captions and embedded code",
+   "round2_items_resolved": {
+    "phase_tokens_remaining_in_claimed_scopes": 0,
+    "phase-6 print labels": "now 'audit row status:' / 'audit status:'",
+    "phase6_* identifiers": "renamed audit_* / value_audited"
+   },
+   "hits_phase_numbers": 0,
+   "hits_fix_ids": 0,
+   "hits_coordinator": 0,
+   "hits_verifier": 0,
+   "hits_sub_agent": 0,
+   "hits_scaffold_orchestrator": 0,
+   "hits_evidence_package": [],
+   "advisory_not_blocking": {
+    "verdict_identifiers_in_code": "61 'verdict' substrings in sec5/sec11 embedded code (column/variable names such as corrected_verdict, verdict_colors); FORBIDDEN_LEXICON term but that check is prose-only by skill definition; 0 in prose/captions",
+    "Batch a / Batch b": "05_foundation_models.md:535 table column labels rendered in fig_sec5_fm_scrutiny_checklist_heatmap panel c (coding batches); data file fig_sec5_fm_checklist_by_batch_data.csv",
+    "phase_row_status": "05_foundation_models.md:162 identifier (no phase number; 3 sec5 CSVs); same family as the renamed phase6_* columns",
+    "writer_note": "06_clinical_applications.md:69-70 column name (pipeline role 'writer'; value printed without the label)",
+    "verified correction comments": "04:60, 05:437, 11:474 ('verified ... correction' refers to the citation-verification step)",
+    "scientific_false_positives": "'gate' (11:570, privacy-utility gate), 'critical', 'unverified' (data-quality flag)",
+    "notebook_markdown": "sec6 sleep .ipynb 'Coordinator amendment:' -> 'Amendment:'; sec2 notebook headers 'package figure_data' -> 'evidence-database figure_data' (not embedded; resolved)",
+    "scientific_or_neutral_prose": "'auditory' (stimulus modality), 'batch normalisation'/TTA batch, 'privacy-utility gate', software/reproducibility 'package(s)', 'blinded'/'verified'/'amendment' in frontmatter disclosure and scientific prose"
+   },
+   "excluded": {
+    "Methods.md skills table 425-427": "ledger phase_13 exclusion",
+    "provenance/review_request.md": "ledger phase_13 exclusion (verbatim request)",
+    "Methods.md pipeline record and content/provenance.md": "designated process-disclosure pages; byte-identical to pre-fix"
+   },
+   "introduced_by_phase19": 0,
+   "blocking_rule_hits_total": 0,
+   "round3_item_resolved": "07_brain_computer_interfaces.md lines 50/235/365 now 'evidence database' / 'evidence-database comparison'"
+  },
+  "8_NUMBER_CONSISTENCY": {
+   "result": "pass",
+   "population_changed_sentences": 461,
+   "sampled": 40,
+   "seed": 19,
+   "sentences_with_changed_numbers": 11,
+   "changed_numbers": 22,
+   "supported_verbatim": 20,
+   "supported_by_derivation": [
+    {
+     "diff_id": "TextC-D059",
+     "number": "25",
+     "basis": "chance for the four-class task named in the evidence (1/4)"
+    },
+    {
+     "diff_id": "TextC-D059",
+     "number": "12.5",
+     "basis": "chance for the eight-word tasks named in the evidence (1/8)"
+    }
+   ],
+   "unsupported": 0,
+   "correction_vs_round1": "round 1 counted '25' as verbatim (string match against '25.53'); it is a derived chance level",
+   "sample": [
+    {
+     "diff_id": "FIG-D013",
+     "file": "07_brain_computer_interfaces.md",
+     "changed_numbers": [],
+     "sentence": "Hollow markers denote author-defined protocols; a cross marks the within-subject value of {cite:t}`Liu2026fsdbn`, whose split label is inferred from the paper's description of the setting rather than stated alongside the value, whereas its cross-subject value is stated as leave-one-subject-out."
+    },
+    {
+     "diff_id": "A022",
+     "file": "02_datasets_evaluation.md",
+     "changed_numbers": [],
+     "sentence": "identify fragmented validation {cite:p}`Wu2025review` and data leakage {cite:p}`PerezVillavicencio2026machine` as persistent obstacles"
+    },
+    {
+     "diff_id": "FIG-D050",
+     "file": "06_clinical_applications.md",
+     "changed_numbers": [],
+     "sentence": "Ten source rows are used; the second-hand commentary row is not plotted."
+    },
+    {
+     "diff_id": "AGG-D031",
+     "file": "04_architectures.md",
+     "changed_numbers": [
+      "740"
+     ],
+     "sentence": "740 of the 1866 papers (39.7%)"
+    },
+    {
+     "diff_id": "TextC-D055",
+     "file": "09_transfer_generalisation.md",
+     "changed_numbers": [
+      "81.38"
+     ],
+     "sentence": "to 81.83% after brief session-specific calibration on different hardware, although the paper's abstract gives 81.38% for the same three-class setting {cite:p}`Zini2026robust`."
+    },
+    {
+     "diff_id": "A059",
+     "file": "03_input_representations.md",
+     "changed_numbers": [],
+     "sentence": "Single-channel denoising benchmarks are built without a fixed channel count so that they apply across the diversity of EEG caps {cite:p}`Zhang2021eegdenoisenet`."
+    },
+    {
+     "diff_id": "TextC-D051",
+     "file": "09_transfer_generalisation.md",
+     "changed_numbers": [],
+     "sentence": "physiology-informed label denoising and residual shrinkage"
+    },
+    {
+     "diff_id": "B018",
+     "file": "04_architectures.md",
+     "changed_numbers": [],
+     "sentence": "baseline (within-subject, unseen-stimulus test set; named"
+    },
+    {
+     "diff_id": "B111",
+     "file": "06_clinical_applications.md",
+     "changed_numbers": [
+      "11",
+      "9"
+     ],
+     "sentence": "geometries under two objectives found 11 MAE and 9 JEPA configurations statistically"
+    },
+    {
+     "diff_id": "B087",
+     "file": "06_clinical_applications.md",
+     "changed_numbers": [],
+     "sentence": "merging (patient-specific; author-defined;"
+    },
+    {
+     "diff_id": "TextC-D059",
+     "file": "09_transfer_generalisation.md",
+     "changed_numbers": [
+      "39.48",
+      "25",
+      "20.60",
+      "25.53",
+      "12.5"
+     ],
+     "sentence": "accuracies were 39.48% on a four-class task (chance 25%) and 20.60% and 25.53% on two eight-word tasks (chance 12.5%) {cite:p}`Suva2026inner`."
+    },
+    {
+     "diff_id": "B059",
+     "file": "05_foundation_models.md",
+     "changed_numbers": [],
+     "sentence": "lower zero-shot accuracy than the full model,"
+    },
+    {
+     "diff_id": "TextC-D087",
+     "file": "11_reproducibility.md",
+     "changed_numbers": [],
+     "sentence": "In the released data-items table of the baseline review, 27 of 156 rows"
+    },
+    {
+     "diff_id": "A073",
+     "file": "03_input_representations.md",
+     "changed_numbers": [],
+     "sentence": "and the same paper notes earlier reports that automated cleaning such as autoreject reduced deep-model performance {cite:p}`Truong2025data`."
+    },
+    {
+     "diff_id": "TextC-D091",
+     "file": "11_reproducibility.md",
+     "changed_numbers": [],
+     "sentence": "It follows that a partially reported search cannot be reproduced."
+    },
+    {
+     "diff_id": "B044",
+     "file": "05_foundation_models.md",
+     "changed_numbers": [],
+     "sentence": "\"outperforms existing"
+    },
+    {
+     "diff_id": "A053",
+     "file": "03_input_representations.md",
+     "changed_numbers": [],
+     "sentence": "{cite:p}`Brusch2024comprehensive, Chen2026benchmarking, Jeon2026controlled, Hong2025samba, Avramidis2026braincodes, Fu2026layer, Thapa2026multimodal, Chau2026imindbench, Andre2026brainwidebench`, with from-scratch comparisons that are not architecture-matched or cover only added layers in two furthe"
+    },
+    {
+     "diff_id": "TextC-D004",
+     "file": "07_brain_computer_interfaces.md",
+     "changed_numbers": [],
+     "sentence": "and its AUC fell further when only early features were used"
+    },
+    {
+     "diff_id": "B078",
+     "file": "06_clinical_applications.md",
+     "changed_numbers": [],
+     "sentence": "profiled Freiburg, CHB-MIT, Kaggle, Bonn, Flint-Hills, Bern-Barcelona, Hauz Khas and Zenodo as the datasets available, with no TUH corpus among them, although several studies it tabulates used TUH"
+    },
+    {
+     "diff_id": "B048",
+     "file": "05_foundation_models.md",
+     "changed_numbers": [],
+     "sentence": "TUEV (official test sets; subject- or patient-disjoint) {cite:p}`Liu2026hybra`."
+    },
+    {
+     "diff_id": "FIG-P003",
+     "file": "09_transfer_generalisation.md",
+     "changed_numbers": [
+      "52.52",
+      "83.5",
+      "31"
+     ],
+     "sentence": "For {cite:t}`Ozturk2026leveraging` the before value (52.52%) is the pretrained model applied without target fine-tuning and scored without the three source subjects, and the after value (83.5%) adds fine-tuning and augmentation for all 31 subjects."
+    },
+    {
+     "diff_id": "FIG-D046",
+     "file": "06_clinical_applications.md",
+     "changed_numbers": [
+      "24",
+      "75"
+     ],
+     "sentence": "The challenge result {cite:p}`Roy2021evaluation` is reported quantitatively (false alarms per 24 h at 75% sensitivity for each submission) but appears as text only."
+    },
+    {
+     "diff_id": "B077",
+     "file": "06_clinical_applications.md",
+     "changed_numbers": [],
+     "sentence": "same released data-items table, 65"
+    },
+    {
+     "diff_id": "AGG-D032",
+     "file": "12_conclusion.md",
+     "changed_numbers": [
+      "747"
+     ],
+     "sentence": "convolutional components in 747 (40.0%)"
+    },
+    {
+     "diff_id": "B070",
+     "file": "05_foundation_models.md",
+     "changed_numbers": [
+      "0.165"
+     ],
+     "sentence": "One foundation-model approach to closed-set inner-speech classification, a pre-trained BERT, performed close to chance (accuracy 0.165)"
+    },
+    {
+     "diff_id": "A011",
+     "file": "02_datasets_evaluation.md",
+     "changed_numbers": [],
+     "sentence": "{cite:p}`Thapa2026multimodal` [random-init control: reported · subject-identity confound: not reported · split-protocol match: reported · baseline code/weights: reported · release: reported]."
+    },
+    {
+     "diff_id": "TextC-D079",
+     "file": "10_interpretability.md",
+     "changed_numbers": [],
+     "sentence": "and 85.1% per subject by majority voting, the latter for the model whose features {cite:t}`Truong2021assessing` analyse, both cross-subject under author-defined protocols."
+    },
+    {
+     "diff_id": "TextC-D102",
+     "file": "12_conclusion.md",
+     "changed_numbers": [],
+     "sentence": "as {ref}`sec-cognitive-affective-monitoring` reports."
+    },
+    {
+     "diff_id": "B019",
+     "file": "04_architectures.md",
+     "changed_numbers": [],
+     "sentence": "R, NR, R] {cite:p}`Tang2021self`."
+    },
+    {
+     "diff_id": "AGG-D023",
+     "file": "11_reproducibility.md",
+     "changed_numbers": [],
+     "sentence": "are before ratings were restored"
+    },
+    {
+     "diff_id": "A034",
+     "file": "02_datasets_evaluation.md",
+     "changed_numbers": [
+      "4.59"
+     ],
+     "sentence": "reports a 4.59% overall gain over Medformer across five medical time-series datasets, with the baseline results on those datasets taken directly from the Medformer paper"
+    },
+    {
+     "diff_id": "A056",
+     "file": "03_input_representations.md",
+     "changed_numbers": [],
+     "sentence": "one unified benchmark ranked models separately for bipolar and non-bipolar settings, and foundation models beat task-specific supervised baselines on most tasks, particularly under non-bipolar settings {cite:p}`Chen2026benchmarking`."
+    },
+    {
+     "diff_id": "TextC-D066",
+     "file": "10_interpretability.md",
+     "changed_numbers": [],
+     "sentence": "by cue-combination class activation mapping (ccCAM)"
+    },
+    {
+     "diff_id": "TextC-D026",
+     "file": "08_cognitive_affective.md",
+     "changed_numbers": [],
+     "sentence": "For the ADHDeepNet number the first is less likely, since the paper states that augmentation is used only during training {cite:p}`Amini2025adhdeepnet`."
+    },
+    {
+     "diff_id": "B108",
+     "file": "06_clinical_applications.md",
+     "changed_numbers": [
+      "0.432",
+      "0.633",
+      "0.647"
+     ],
+     "sentence": "at 0.432–0.633 against 0.647 mean"
+    },
+    {
+     "diff_id": "AGG-D016",
+     "file": "11_reproducibility.md",
+     "changed_numbers": [
+      "40.0",
+      "44.9"
+     ],
+     "sentence": "split-protocol match in 40.0% of 492 (44.9% of 334"
+    },
+    {
+     "diff_id": "FIG-D033",
+     "file": "03_input_representations.md",
+     "changed_numbers": [],
+     "sentence": "Baseline 2010-2018 values are the 2019 review's manual coding of 156 rows in its released data-items table ({cite:t}`Roy2019deep` instrument); 2019-2026 values are automated literature coding over 1912 DOIs."
+    },
+    {
+     "diff_id": "A035",
+     "file": "02_datasets_evaluation.md",
+     "changed_numbers": [],
+     "sentence": "against foundation-model baselines, without stating how the baseline numbers were obtained or that their splits matched its own"
+    },
+    {
+     "diff_id": "FIG-D052",
+     "file": "08_cognitive_affective.md",
+     "changed_numbers": [],
+     "sentence": "Marker shape gives the evaluation-protocol tag (hollow circle, author-defined; filled down-triangle, a named public dataset)."
+    },
+    {
+     "diff_id": "A048",
+     "file": "03_input_representations.md",
+     "changed_numbers": [],
+     "sentence": "A model that routes attention across channels within a temporal patch exceeded CodeBrain and CBraMod in balanced accuracy by +2.14% and +9.42% on imagined speech"
+    }
+   ]
+  }
+ },
+ "structural_results": {
+  "NO_LABEL_DIRECTIVE": "pass",
+  "NO_DUPLICATE_NAME": "pass",
+  "NO_ICON_COLOR": "pass",
+  "FIGURE_DROPDOWN_MATCH": "pass",
+  "FIGURE_HAS_IMAGE_PATH": "pass",
+  "NO_PROCESS_LANGUAGE": "pass",
+  "NO_PROCESS_LANGUAGE_reason": "consistent with checks.7_PROCESS_LANGUAGE (pass, round 4): 0 hits for the skill terms (scaffold, evidence package, orchestrator) and the task-named terms (phase numbers, fix ids, coordinator, verifier, sub-agent) in body-section prose, captions and embedded code; only Methods.md 425-427 skills table hits, under the ledger phase_13 exclusion",
+  "NO_WRITER_SCRATCHPAD": "pass",
+  "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+  "DIRECTIVE_WHITELIST_VIOLATION": "pass",
+  "DIRECTIVE_WHITELIST_VIOLATION_reason": "figure 38, dropdown 38, admonition 71, margin 70, table 2, list-table 1, evidence-explorer 1, authorship-explorer 1 (frontmatter), include 1 (Methods review request); margin/table/list-table permitted by ledger phase_7; no TOC directives; no role-syntax mis-invocations; unchanged vs pre",
+  "CITE_KEYS_EXIST": "pass",
+  "NO_BARE_AUTHOR_NAMES": "pass",
+  "NO_BARE_AUTHOR_NAMES_reason": "3 pre-existing (title x2, verbatim quote); 0 introduced",
+  "FORBIDDEN_LEXICON": "pass",
+  "MYSTMD_INSTALLED": "pass",
+  "BUILD_PASSES": "pass",
+  "ZERO_CITATION_ERRORS": "pass",
+  "ZERO_IMAGE_ERRORS": "pass",
+  "BIB_CITE_KEYS_RESOLVE": "pass",
+  "UNRESOLVED_CITE_KEYS": 0,
+  "BROKEN_FIGURE_REFS": 0,
+  "FIGURE_NOTEBOOK_MATCH": "pass",
+  "PLUGIN_PAYLOAD_MATCHES_SOURCE": "pass",
+  "PLUGIN_PAYLOAD_MATCHES_SOURCE_detail": {
+   "bound": {
+    "sections": 12,
+    "findings": 3296,
+    "conflicts": 991,
+    "figure_data": 273
+   },
+   "on_disk": {
+    "sections": 12,
+    "findings": 3296,
+    "conflicts": 991,
+    "figure_data": 273
+   },
+   "findings_all_objects": true
+  },
+  "DATA_PLUGIN_NEGATIVE_TEST": "pass",
+  "DATA_PLUGIN_NEGATIVE_TEST_detail": "node scripts/test_evidence_explorer.mjs 8/8, exit 0",
+  "FIGURE_WIDTH_DECLARED": "pass",
+  "TOC_MATCHES_FILES": "n/a",
+  "BIBLIOGRAPHY_PATH_MATCHES_MYSTYML": "n/a",
+  "EVIDENCE_JSONS_EXIST": "n/a",
+  "EVIDENCE_FINDINGS_ARE_OBJECTS": "n/a",
+  "EVIDENCE_PACKAGES_POPULATED": "n/a",
+  "FIGURE_NOTEBOOK_SELF_CONTAINED": "n/a",
+  "HEADING_STYLE_CONSISTENT": "n/a",
+  "METHODS_LEDGER_FRESH": "n/a",
+  "AUTHORS_YML_EXISTS": "n/a",
+  "AUTHOR_IDENTITY_NOT_PLACEHOLDER": "n/a",
+  "ALL_PLUGINS_LISTED": "n/a",
+  "PLUGIN_DIRECTIVES_INVOKED": "n/a",
+  "REVIEW_REQUEST_CAPTURED": "n/a",
+  "EVIDENCE_PARAMETERS_HONORED": "n/a",
+  "n/a_reason": "structural checks scheduled for 14V/20V (METHODS_LEDGER_FRESH 20V only); myst.yml, evidence/, plugins/, provenance/ unchanged pre->post"
+ },
+ "forbidden_lexicon": {
+  "result": "pass",
+  "hits_total": 17,
+  "same_as_pre_fix": true,
+  "introduced": 0,
+  "scoped_exclusions": [
+   {
+    "where": "content/Methods.md skills table",
+    "terms": [
+     "orchestrator",
+     "scaffold"
+    ],
+    "justification": "ledger phase_13"
+   },
+   {
+    "where": "provenance/review_request.md",
+    "terms": [
+     "orchestrator"
+    ],
+    "justification": "ledger phase_13 (verbatim request)"
+   },
+   {
+    "where": "content/09_transfer_generalisation.md TTA paragraph",
+    "terms": [
+     "batch"
+    ],
+    "justification": "ledger scoped_lexicon_exclusions_global (scientific sense)"
+   },
+   {
+    "where": "09_transfer_generalisation.md / 07_brain_computer_interfaces.md 'batch normalisation'",
+    "terms": [
+     "batch"
+    ],
+    "justification": "scientific sense (network layer); unchanged since 14V"
+   },
+   {
+    "where": "02_datasets_evaluation.md 'age-prediction error'",
+    "terms": [
+     "prediction error"
+    ],
+    "justification": "scientific sense; unchanged since 14V"
+   }
+  ]
+ },
+ "build_result": {
+  "myst_errors": 0,
+  "myst_warnings": 12
+ },
+ "failures": [],
+ "advisories": [
+  "fig_methods_pipeline.ipynb and shared_style.py use role names (DATAML, LITREVIEW, coordinator) by design for the Methods pipeline figure",
+  "content/provenance.md:46 'Phases 15 to 21 run after this assembly' is stale for the Phase 20a refresh",
+  "applied diff log does not describe the dropdown re-embeds or the coordinator scrub",
+  "consider the advisory items under checks.7_PROCESS_LANGUAGE.advisory_not_blocking in the same pass (verdict identifiers, 'Batch a/b' labels, phase_row_status, writer_note)"
+ ],
+ "carried_forward": {
+  "checks": [
+   "1_DIFFS_APPLIED",
+   "2_FIX_COVERAGE",
+   "3_BIB",
+   "4_CLEANUP_AUDIT",
+   "8_NUMBER_CONSISTENCY"
+  ],
+  "basis": "round-2 results; rounds 3-4 changed only dropdown code, figure data and notebooks (verified line-by-line against the declared changes), so prose, logged diffs and bib are unchanged"
+ },
+ "changes_since_round3": {
+  "files_changed": 14,
+  "files": [
+   "content/07_brain_computer_interfaces.md",
+   "figures/notebooks/fig_sec2_bciciv2a_accuracy_by_split.ipynb",
+   "figures/notebooks/fig_sec2_bciciv2a_accuracy_by_split.py",
+   "figures/notebooks/fig_sec2_benchmark_infrastructure_timeline.ipynb",
+   "figures/notebooks/fig_sec2_benchmark_infrastructure_timeline.py",
+   "figures/notebooks/fig_sec2_split_protocol_prevalence.ipynb",
+   "figures/notebooks/fig_sec2_split_protocol_prevalence.py",
+   "figures/notebooks/fig_sec6_sleep_staging_vs_expert_agreement.ipynb",
+   "figures/notebooks/fig_sec7_mi_numbers_moabb_vs_author_defined.ipynb",
+   "figures/notebooks/fig_sec7_mi_numbers_moabb_vs_author_defined.py",
+   "figures/notebooks/fig_sec7_offline_vs_online.ipynb",
+   "figures/notebooks/fig_sec7_offline_vs_online.py",
+   "figures/notebooks/fig_sec7_things_eeg_within_vs_cross_subject.ipynb",
+   "figures/notebooks/fig_sec7_things_eeg_within_vs_cross_subject.py"
+  ],
+  "added": [],
+  "removed": [],
+  "nature": "comment-only (07 dropdown code comments, sec7 .ipynb/.py) and notebook markdown/header-comment rewording (sec2 x3, sec6 sleep .ipynb); every diff line matches the declared change",
+  "pngs_identical_to_round3": true,
+  "registry_identical_to_round3": true,
+  "references_bib_unchanged": true
+ }
+}

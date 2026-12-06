@@ -1,0 +1,455 @@
+{
+ "phase": 8,
+ "name": "critic_complete",
+ "status": "PASS",
+ "date_utc": "2026-12-05",
+ "summary": {
+  "must_fix_first_pass_total": 129,
+  "must_fix_new_in_repass_total": 7,
+  "must_fix_new_in_round2_verification": 1,
+  "must_fix_open_total": 0,
+  "iterations": "first pass -> fix round 1 -> re-pass -> fix round 2 -> verification (sections 03,06,07,09,11); sections 02,04,05,08,10 had 0 MUST_FIX at re-pass and received MINOR/SHOULD_CAVEAT edits checked mechanically (cite-key set unchanged, directives balanced, no heading dashes)",
+  "conflicts_distinct": 230,
+  "conflicts_without_both_sides_in_sections_02_11": 10,
+  "critic_writer_frame_separation": "asserted: every critic frame differs from its section writer frame"
+ },
+ "sections": {
+  "section_02": {
+   "final_md_version": "61ece227-b83d-452b-9eb3-2fa4e0ffb664",
+   "writer_frame": "720384b2-b504-40c3-873b-ec8bbfd4c7c3",
+   "critic_frame": "1e17a272-577b-4545-8939-c8434700b6fb",
+   "critic_findings_version_prefix": "fb40417a",
+   "repass_report": "5b62f6df-abc4-4441-a0a9-813211f760d2",
+   "round2_verification": null,
+   "must_fix_first_pass": 18,
+   "must_fix_new_in_repass": 0,
+   "must_fix_open": 0,
+   "coverage_ok": true,
+   "unique_cite_keys": 238,
+   "keys_not_in_map": [],
+   "heading_dashes": 0,
+   "directives_balanced": true,
+   "conflict_survival_primary": "20/20",
+   "replicated_conflicts_any_side": "65/72",
+   "derakhshesh_cited": false
+  },
+  "section_03": {
+   "final_md_version": "34820971-f403-4a86-b629-5692c9c1a01a",
+   "writer_frame": "2a6d4524-9cc2-4f61-97ec-e8c1c76150a9",
+   "critic_frame": "ef5d00e8-ad69-4f35-a0af-54255907786d",
+   "critic_findings_version_prefix": "b97ff30f",
+   "repass_report": "d42d9b2b-cf35-4aee-b36a-295864b87263",
+   "round2_verification": "3a87e9cc-2da4-4b10-88e4-f3a9d5a298c5",
+   "must_fix_first_pass": 18,
+   "must_fix_new_in_repass": 2,
+   "must_fix_open": 0,
+   "coverage_ok": true,
+   "unique_cite_keys": 251,
+   "keys_not_in_map": [],
+   "heading_dashes": 0,
+   "directives_balanced": true,
+   "conflict_survival_primary": "22/22",
+   "replicated_conflicts_any_side": "45/45",
+   "derakhshesh_cited": false
+  },
+  "section_04": {
+   "final_md_version": "815ad5bb-9396-47c9-bd8d-5b6a3773a233",
+   "writer_frame": "bffc79c4-9812-4d3e-a546-13114797dab0",
+   "critic_frame": "3c4bfd48-ff1b-49c7-abc7-ac734771139e",
+   "critic_findings_version_prefix": "de97333d",
+   "repass_report": "c71ee474-e0e1-4e7b-afda-0d33b95be16f",
+   "round2_verification": null,
+   "must_fix_first_pass": 9,
+   "must_fix_new_in_repass": 0,
+   "must_fix_open": 0,
+   "coverage_ok": true,
+   "unique_cite_keys": 247,
+   "keys_not_in_map": [],
+   "heading_dashes": 0,
+   "directives_balanced": true,
+   "conflict_survival_primary": "24/24",
+   "replicated_conflicts_any_side": "51/52",
+   "derakhshesh_cited": false
+  },
+  "section_05": {
+   "final_md_version": "8f58eea5-bb97-40a7-b500-2d2480c3e130",
+   "writer_frame": "f745e03a-e35c-4106-a257-1e2a87c34327",
+   "critic_frame": "cbbfad1f-577f-4de2-8db6-bbeb33cc8a12",
+   "critic_findings_version_prefix": "57e31b95",
+   "repass_report": "2af3f5d2-74c1-4b46-a28c-b22e20bb3d20",
+   "round2_verification": null,
+   "must_fix_first_pass": 12,
+   "must_fix_new_in_repass": 0,
+   "must_fix_open": 0,
+   "coverage_ok": true,
+   "unique_cite_keys": 239,
+   "keys_not_in_map": [],
+   "heading_dashes": 0,
+   "directives_balanced": true,
+   "conflict_survival_primary": "22/22",
+   "replicated_conflicts_any_side": "70/70",
+   "derakhshesh_cited": false
+  },
+  "section_06": {
+   "final_md_version": "0765530c-ef3f-4199-9080-068009f2af05",
+   "writer_frame": "e794746f-174a-4664-8a0a-9fa2b1d03bc2",
+   "critic_frame": "39175711-8380-4103-bdc1-311da69b8155",
+   "critic_findings_version_prefix": "a9a67edf",
+   "repass_report": "2d1a4133-84a1-433a-8289-94892baac4cc",
+   "round2_verification": "cd0ab05a-0761-4589-9aa1-1cb22d4b2c38",
+   "must_fix_first_pass": 10,
+   "must_fix_new_in_repass": 2,
+   "must_fix_open": 0,
+   "coverage_ok": true,
+   "unique_cite_keys": 241,
+   "keys_not_in_map": [],
+   "heading_dashes": 0,
+   "directives_balanced": true,
+   "conflict_survival_primary": "19/19",
+   "replicated_conflicts_any_side": "51/51",
+   "derakhshesh_cited": false
+  },
+  "section_07": {
+   "final_md_version": "0cdf45fe-4658-40cf-b978-400fdc4b64ad",
+   "writer_frame": "24743bbc-2cb0-43c1-8471-dc1c98697205",
+   "critic_frame": "218a5af8-411d-4b7e-8dda-35c7ba43122f",
+   "critic_findings_version_prefix": "912ca504",
+   "repass_report": "2bed4cda-d9ad-4da6-829a-2d3ec4e37bb2",
+   "round2_verification": "dae8f764-f220-4b14-9dd1-16ef5e8ede04",
+   "must_fix_first_pass": 10,
+   "must_fix_new_in_repass": 1,
+   "must_fix_open": 0,
+   "coverage_ok": true,
+   "unique_cite_keys": 245,
+   "keys_not_in_map": [],
+   "heading_dashes": 0,
+   "directives_balanced": true,
+   "conflict_survival_primary": "22/22",
+   "replicated_conflicts_any_side": "32/32",
+   "derakhshesh_cited": false
+  },
+  "section_08": {
+   "final_md_version": "9297f0c4-43dc-4181-bc91-c9b39b8443da",
+   "writer_frame": "e9612fc6-e93f-48c9-9f66-940b86a87423",
+   "critic_frame": "a2982431-7ece-4939-9412-b22a0cdabdc2",
+   "critic_findings_version_prefix": "3ec45f33",
+   "repass_report": "763ef498-1dda-43e1-beec-d0d954aecd73",
+   "round2_verification": null,
+   "must_fix_first_pass": 15,
+   "must_fix_new_in_repass": 0,
+   "must_fix_open": 0,
+   "coverage_ok": true,
+   "unique_cite_keys": 243,
+   "keys_not_in_map": [],
+   "heading_dashes": 0,
+   "directives_balanced": true,
+   "conflict_survival_primary": "22/22",
+   "replicated_conflicts_any_side": "34/34",
+   "derakhshesh_cited": false
+  },
+  "section_09": {
+   "final_md_version": "30fff31b-d4fe-4a3f-835a-6c2918d938a5",
+   "writer_frame": "61c7e612-088e-4fc2-85f1-9090050601a5",
+   "critic_frame": "285e1289-c8a4-48aa-babd-fa85a763212f",
+   "critic_findings_version_prefix": "e5b2e674",
+   "repass_report": "ecd46f87-5e22-4e88-8610-ca83aef37d56",
+   "round2_verification": "29e13b51-dc62-48a8-a837-d53127a8c901",
+   "must_fix_first_pass": 13,
+   "must_fix_new_in_repass": 1,
+   "must_fix_open": 0,
+   "coverage_ok": true,
+   "unique_cite_keys": 244,
+   "keys_not_in_map": [],
+   "heading_dashes": 0,
+   "directives_balanced": true,
+   "conflict_survival_primary": "20/20",
+   "replicated_conflicts_any_side": "41/41",
+   "derakhshesh_cited": false
+  },
+  "section_10": {
+   "final_md_version": "a1577591-60d2-4a70-b140-cd00d3daac6a",
+   "writer_frame": "cb7a1f6c-baa9-44a7-9654-6ad85d40e79f",
+   "critic_frame": "4d539c19-af20-420f-bc5e-e9c2af909483",
+   "critic_findings_version_prefix": "1b33d134",
+   "repass_report": "5772a12e-e35d-4e31-a1d2-c0036683513b",
+   "round2_verification": null,
+   "must_fix_first_pass": 7,
+   "must_fix_new_in_repass": 0,
+   "must_fix_open": 0,
+   "coverage_ok": true,
+   "unique_cite_keys": 200,
+   "keys_not_in_map": [],
+   "heading_dashes": 0,
+   "directives_balanced": true,
+   "conflict_survival_primary": "12/12",
+   "replicated_conflicts_any_side": "25/25",
+   "derakhshesh_cited": false
+  },
+  "section_11": {
+   "final_md_version": "d3090807-5b58-4c3c-8f11-9786f817a33d",
+   "writer_frame": "4f3acdd5-6476-4503-bbc7-4be4fbb09b94",
+   "critic_frame": "9b376482-a350-4da1-bc98-652d72312198",
+   "critic_findings_version_prefix": "326d911e",
+   "repass_report": "f45cac2d-2b14-4677-a069-6ce54ec0c03a",
+   "round2_verification": "321d3f89-9da0-46bc-88e0-a32f6a668561",
+   "must_fix_first_pass": 17,
+   "must_fix_new_in_repass": 1,
+   "must_fix_open": 0,
+   "coverage_ok": true,
+   "unique_cite_keys": 235,
+   "keys_not_in_map": [],
+   "heading_dashes": 0,
+   "directives_balanced": true,
+   "conflict_survival_primary": "24/24",
+   "replicated_conflicts_any_side": "74/74",
+   "derakhshesh_cited": false
+  }
+ },
+ "coordinator_rulings": [
+  "(i) baseline 2010-2018 counts attributed to Roy2019deep data-item coding resolve provenance findings",
+  "(ii) replicated conflicts: one-sentence mention with both keys and {ref} to the presenting section; keys from package conflicts[]/phase6_conflict_resolutions allowed",
+  "(iii) mandatory figure caveats verbatim modulo hygiene map and documented coordinator amendments; headings carry no en/em dashes",
+  "Quarantine rule 3 clarified: Lin2026identity (quarantined DOI 10.48550/arxiv.2606.06647) may be cited through any non-quarantined finding carrying flag QUARANTINED_DOI_CITED_VIA_NON_QUARANTINED_FINDING in that section package (cluster_06#121 in s06, cluster_09#0 in s09, cluster_11#93 in s11) and must say nothing beyond that finding",
+  "Zhou2026matched split class adjudicated as within-subject held-out session (stored split evidence describes per-subject fit/selection/held-out-session trials; package cross-subject tag is a coding error)",
+  "Numbers must come from package text: abstract-only content (\"about 80%\", \"four classifiers\" for Liu2021predicting) removed from s08",
+  "Section 11 canonical version is the coordinator edit of 06ba76f6; intermediate 1623f492 is stale and must not be used"
+ ],
+ "caveat_amendments": {
+  "S06-25": "AbouJaoude2020expert removed from unstated-split list; sleep figure regenerated with cross-subject (holdout) marker",
+  "S06-27": "seizure intracranial caveat amended (text only)",
+  "s11 fm-checklist caption": "writer-added clarifying sentence; parenthetical narrowed to pre-restructuring counts (critic 11 verified)"
+ },
+ "F34_reconciliation": "Roy2019deep statistical-analysis coding: 125 of 156 \"No\", 4 blank or N/M, 27 named test; package figure_data[18] rows 28/128 superseded by regenerated s11 figure",
+ "coordinator_edits_round2": "026195bd/68a286a2 (coordinator_edits_round2.json): s06 Lin referent, s08 Liu2021predicting abstract-only content, s11 Wu2025adabrain citation",
+ "carry_forward": {
+  "phase_9": [
+   "re-extract cite keys from final md versions listed here (and Phase 11 sections)",
+   "do not remap Li2026l via _old_key_to_new_key (F25)",
+   "Roy2019deep anchor entry"
+  ],
+  "phase_10": {
+   "deferred_minor_from_round1": {
+    "02": [],
+    "03": [
+     {
+      "id": "43",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "44",
+      "severity": "MINOR",
+      "action": "rebutted"
+     }
+    ],
+    "04": [
+     {
+      "id": "F25",
+      "severity": "MINOR",
+      "action": "deferred",
+      "location": "Package key map: Li2026l (cited at L154)"
+     },
+     {
+      "id": "F27",
+      "severity": "MINOR",
+      "action": "deferred",
+      "location": "L52, L112, L119, L128"
+     }
+    ],
+    "05": [
+     {
+      "id": "F26",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F31",
+      "severity": "MINOR",
+      "action": "deferred"
+     }
+    ],
+    "06": [
+     {
+      "id": "S06-27",
+      "severity": "MINOR",
+      "action": "deferred"
+     }
+    ],
+    "07": [
+     {
+      "id": "F26",
+      "severity": "MINOR",
+      "action": "fixed_partially_rebutted"
+     }
+    ],
+    "08": [
+     {
+      "id": "s08-26",
+      "severity": "MINOR",
+      "action": "deferred"
+     }
+    ],
+    "09": [],
+    "10": [
+     {
+      "id": "F25",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F26",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F27",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F28",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F29",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F30",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F31",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F32",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F33",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F34",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F35",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F36",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F37",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "F38",
+      "severity": "MINOR",
+      "action": "deferred"
+     }
+    ],
+    "11": [
+     {
+      "id": "s11-F31",
+      "severity": "MINOR",
+      "action": "deferred"
+     },
+     {
+      "id": "s11-F34",
+      "severity": "MINOR",
+      "action": "deferred"
+     }
+    ]
+   },
+   "items": [
+    "caption process wording (\"pipeline extraction\", \"human coding\") in s04 and elsewhere",
+    "bare cite keys inside verbatim caveats (s08-26 and similar) to be rendered as {cite:t}",
+    "s05 optional Yang2023self citation",
+    "s04 derived count \"741 of 1866\" provisionally traced (critic heuristic 737/1857); confirm against figure CSV",
+    "s10 14 deferred MINOR F25-F38",
+    "s02/s03/s04 SHOULD_CAVEAT residuals listed in re-pass reports"
+   ]
+  },
+  "phase_11": {
+   "must_define_labels": [
+    "sec-intro-baseline-to-foundation-models",
+    "sec-conclusion-recommendations",
+    "fig-sec12-evaluation-ladder"
+   ],
+   "must_present_both_sides": [
+    {
+     "conflict_ref": "cluster_01.conflicts[9]",
+     "a": "Trocellier2026visual",
+     "b": "Zhang2023mi"
+    },
+    {
+     "conflict_ref": "cluster_01.conflicts[10]",
+     "a": "Almufareh2025inner",
+     "b": "Dyck2026limits"
+    },
+    {
+     "conflict_ref": "cluster_01.conflicts[11]",
+     "a": "Avola2022analyzing",
+     "b": "Shama2026cognitive"
+    },
+    {
+     "conflict_ref": "cluster_01.conflicts[12]",
+     "a": "DeOliveira2026scaling",
+     "b": "Zhang2025multi"
+    },
+    {
+     "conflict_ref": "cluster_01.conflicts[14]",
+     "a": "SJ2026comparative",
+     "b": "Zhang2025multi"
+    },
+    {
+     "conflict_ref": "cluster_01.conflicts[19]",
+     "a": "Maitin2022survey",
+     "b": "Rasmussen2026channel"
+    },
+    {
+     "conflict_ref": "cluster_01.conflicts[13]",
+     "a": "Cohen2023electroencephalography",
+     "b": "Geethapriya2026subject"
+    },
+    {
+     "conflict_ref": "cluster_01.conflicts[8]",
+     "a": "Schroeder2025impact",
+     "b": "Abdelhameed2021deep"
+    },
+    {
+     "conflict_ref": "cluster_01.conflicts[26]",
+     "a": "Coon2026sleep",
+     "b": "Velez2025sleep"
+    },
+    {
+     "conflict_ref": "cluster_01.conflicts[25]",
+     "a": "Anubhav2026energy",
+     "b": "Nicolescu2026deception"
+    }
+   ]
+  },
+  "phase_13_limitations": [
+   "critics scanned only changed passages in re-pass/verification rounds (declared deviations)",
+   "critic 03 noted possible frame-level memory exposure to the section-3 writer (frames distinct)",
+   "critics could not verify cross-section {ref} targets under blinding; coordinator verified all mechanically",
+   "word counts exceed 7,500 target in several sections (8.4k-11.2k)",
+   "notebooks executed in-process",
+   "abstract coverage 1,872/2,008 DOIs for critic checks"
+  ]
+ }
+}

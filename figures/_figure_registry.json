@@ -1,0 +1,1156 @@
+{
+ "fig_sec1_seven_dimension_change_map": {
+  "png": "figures/fig_sec1_seven_dimension_change_map.png",
+  "notebook": "figures/notebooks/fig_sec1_seven_dimension_change_map.ipynb",
+  "script": "figures/notebooks/fig_sec1_seven_dimension_change_map.py",
+  "data": [
+   "figures/data/fig_sec1_seven_dimension_change_map_data.csv"
+  ],
+  "section": "section_01",
+  "referenced_in": [
+   "01_introduction.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "6ddfedf3-1f6b-4bc5-961d-4cecacd05b84",
+   "ipynb": "e6cd41c1-1808-41f0-bc0b-bfcb22b333dd",
+   "py": "6cfc2e87-c85b-4a93-8264-6523e56cf919",
+   "data": {
+    "fig_sec1_seven_dimension_change_map_data.csv": "5475f7d1-aef8-4071-8816-097ca4df0a82"
+   }
+  },
+  "regenerated_png_sha256": "f7160c2c53fe76281a14d72bc76f340d3c6ab08702faafac341a12dec40df461",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  }
+ },
+ "fig_sec1_forward_corpus_growth_venue": {
+  "png": "figures/fig_sec1_forward_corpus_growth_venue.png",
+  "notebook": "figures/notebooks/fig_sec1_forward_corpus_growth_venue.ipynb",
+  "script": "figures/notebooks/fig_sec1_forward_corpus_growth_venue.py",
+  "data": [
+   "figures/data/fig_sec1_forward_corpus_growth_venue_data.csv"
+  ],
+  "section": "section_01",
+  "referenced_in": [
+   "01_introduction.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "bbd9ec0b-edd8-4bbe-b8a9-3d842768d430",
+   "ipynb": "04772914-c058-4ec1-8f64-ba0bf0360faf",
+   "py": "d63704b1-a9c7-4921-84e7-30bc53aa769b",
+   "data": {
+    "fig_sec1_forward_corpus_growth_venue_data.csv": "f9320e3b-c4ed-42d2-a102-368db49ca9df"
+   }
+  },
+  "regenerated_png_sha256": "99569b3118c14a2888d6e677435601a4a100e65494c551630e5e6b1c355918a9",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  }
+ },
+ "fig_sec1_paired_split_protocol_inflation": {
+  "png": "figures/fig_sec1_paired_split_protocol_inflation.png",
+  "notebook": "figures/notebooks/fig_sec1_paired_split_protocol_inflation.ipynb",
+  "script": "figures/notebooks/fig_sec1_paired_split_protocol_inflation.py",
+  "data": [
+   "figures/data/fig_sec1_paired_split_protocol_inflation_data.csv",
+   "figures/data/fig_sec1_paired_split_protocol_inflation_excluded.csv",
+   "figures/data/fig_sec1_paired_split_protocol_inflation_tableC.csv"
+  ],
+  "section": "section_01",
+  "referenced_in": [
+   "01_introduction.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "35498863-2273-4369-bea1-2e7060c31c4d",
+   "ipynb": "1da88f2d-c3cd-48c2-9ee6-1d24a476435e",
+   "py": "a997b652-f9e1-4043-adae-7f8283b095de",
+   "data": {
+    "fig_sec1_paired_split_protocol_inflation_excluded.csv": "72de2b24-01bc-4b7d-8a61-48aa32c68994",
+    "fig_sec1_paired_split_protocol_inflation_tableC.csv": "ed40874c-f6af-4c79-83ed-39b4fb6acc9c",
+    "fig_sec1_paired_split_protocol_inflation_data.csv": "7beadb92-6ad8-4921-9e49-a16eedb26cfc"
+   }
+  },
+  "regenerated_png_sha256": "344daca8f7fcb7f2b4788f9af4cd4c16d1e77ba43763ab49f481a7b1f9b3abce",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec2_benchmark_infrastructure_timeline": {
+  "png": "figures/fig_sec2_benchmark_infrastructure_timeline.png",
+  "notebook": "figures/notebooks/fig_sec2_benchmark_infrastructure_timeline.ipynb",
+  "script": "figures/notebooks/fig_sec2_benchmark_infrastructure_timeline.py",
+  "data": [
+   "figures/data/fig_sec2_benchmark_infrastructure_timeline_data.csv"
+  ],
+  "section": "section_02",
+  "referenced_in": [
+   "02_datasets_evaluation.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "a430af6f-2556-4536-adbd-1de3ad69a57f",
+   "ipynb": "1370d14a-4708-43cc-b5a6-4baa0ed51ae3",
+   "py": "1435cb12-8716-4839-8a5d-efd7b7debd3d",
+   "data": {
+    "fig_sec2_benchmark_infrastructure_timeline_data.csv": "c69a6811-7116-4838-a3a4-b9760491425e"
+   }
+  },
+  "regenerated_png_sha256": "0fdcf718010710369a2422d36e944874f4bde19917b43903224054b8e364a2db",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec2_split_protocol_prevalence": {
+  "png": "figures/fig_sec2_split_protocol_prevalence.png",
+  "notebook": "figures/notebooks/fig_sec2_split_protocol_prevalence.ipynb",
+  "script": "figures/notebooks/fig_sec2_split_protocol_prevalence.py",
+  "data": [
+   "figures/data/fig_sec2_split_protocol_prevalence_data.csv"
+  ],
+  "section": "section_02",
+  "referenced_in": [
+   "02_datasets_evaluation.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "eca1cbae-03d8-4710-a42f-147717ed1382",
+   "ipynb": "abd388a1-d66b-4f66-acba-30d91000077b",
+   "py": "3293ca3d-592b-436a-92cd-3153e008a8a8",
+   "data": {
+    "fig_sec2_split_protocol_prevalence_data.csv": "12951cb5-4092-4b62-8c63-476b229ebea5"
+   }
+  },
+  "regenerated_png_sha256": "405796c8b5f8587b5cb9a95899f29f88ca887a310b857d394dcb1731d28ee14d",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  }
+ },
+ "fig_sec2_bciciv2a_accuracy_by_split": {
+  "png": "figures/fig_sec2_bciciv2a_accuracy_by_split.png",
+  "notebook": "figures/notebooks/fig_sec2_bciciv2a_accuracy_by_split.ipynb",
+  "script": "figures/notebooks/fig_sec2_bciciv2a_accuracy_by_split.py",
+  "data": [
+   "figures/data/fig_sec2_bciciv2a_accuracy_by_split_data.csv"
+  ],
+  "section": "section_02",
+  "referenced_in": [
+   "02_datasets_evaluation.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "4db5e67b-fef4-4b7f-88a8-156b707ba5c6",
+   "ipynb": "8d3997dc-19aa-4644-a709-205f2bacf81f",
+   "py": "27d90419-6533-485f-92be-4ad900da8581",
+   "data": {
+    "fig_sec2_bciciv2a_accuracy_by_split_data.csv": "14262f9f-59a4-4975-acf4-480fd514f1a8"
+   }
+  },
+  "regenerated_png_sha256": "2acca3b0cd1b8eaa732f9f12db822eafd9dd2810c5da7097a9bff4678097f020",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec3_preprocessing_reporting_then_now": {
+  "png": "figures/fig_sec3_preprocessing_reporting_then_now.png",
+  "notebook": "figures/notebooks/fig_sec3_preprocessing_reporting_then_now.ipynb",
+  "script": "figures/notebooks/fig_sec3_preprocessing_reporting_then_now.py",
+  "data": [
+   "figures/data/fig_sec3_preprocessing_reporting_then_now_data.csv"
+  ],
+  "section": "section_03",
+  "referenced_in": [
+   "03_input_representations.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "556eecaf-127e-4f8f-a046-9e3ff96f2a08",
+   "ipynb": "7a7b8480-0dad-486a-a8ba-c06214b098e0",
+   "py": "7fd088e7-b6bd-4587-a926-cb0e1eda172b",
+   "data": {
+    "fig_sec3_preprocessing_reporting_then_now_data.csv": "8b3319d3-23cf-40b2-90f7-7499a5476130"
+   }
+  },
+  "regenerated_png_sha256": "529cbcb9c3dc2ffc3fa4b1c19aa890d4af6cc2f608ce2dde46d794bce66777e8",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec3_input_representation_head_to_head": {
+  "png": "figures/fig_sec3_input_representation_head_to_head.png",
+  "notebook": "figures/notebooks/fig_sec3_input_representation_head_to_head.ipynb",
+  "script": "figures/notebooks/fig_sec3_input_representation_head_to_head.py",
+  "data": [
+   "figures/data/fig_sec3_input_representation_head_to_head_data.csv"
+  ],
+  "section": "section_03",
+  "referenced_in": [
+   "03_input_representations.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "b9698c1b-415a-4778-8a53-e4210b04fe24",
+   "ipynb": "7ad443c8-e54b-4370-80c0-914d0febe0b4",
+   "py": "e3f11a56-56d7-4595-a217-a664eb590d74",
+   "data": {
+    "fig_sec3_input_representation_head_to_head_data.csv": "2b8e9057-d5dd-4bd5-ba28-edda95efd6df"
+   }
+  },
+  "regenerated_png_sha256": "8556d18605babfc1988b2362c5908e0294eca227a5e0612922a9c46525c2eec0",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  }
+ },
+ "fig_sec3_augmentation_gain_by_split": {
+  "png": "figures/fig_sec3_augmentation_gain_by_split.png",
+  "notebook": "figures/notebooks/fig_sec3_augmentation_gain_by_split.ipynb",
+  "script": "figures/notebooks/fig_sec3_augmentation_gain_by_split.py",
+  "data": [
+   "figures/data/fig_sec3_augmentation_gain_by_split_data.csv"
+  ],
+  "section": "section_03",
+  "referenced_in": [
+   "03_input_representations.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "bb6aa759-7726-47cd-96d5-92e9eb1b764b",
+   "ipynb": "f0949e3e-1b48-4056-b3d8-930732003c5c",
+   "py": "d22b5c89-c7b5-4f94-a194-21947d0fa8f7",
+   "data": {
+    "fig_sec3_augmentation_gain_by_split_data.csv": "6f161f0a-45e2-4286-9391-3c0d352e589d"
+   }
+  },
+  "regenerated_png_sha256": "fbb5ec5c02d3be555844c4408f410d76c9922b1a5e307ed28907696210b0bcb2",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec4_architecture_mix_then_now": {
+  "png": "figures/fig_sec4_architecture_mix_then_now.png",
+  "notebook": "figures/notebooks/fig_sec4_architecture_mix_then_now.ipynb",
+  "script": "figures/notebooks/fig_sec4_architecture_mix_then_now.py",
+  "data": [
+   "figures/data/fig_sec4_architecture_mix_then_now_data.csv"
+  ],
+  "section": "section_04",
+  "referenced_in": [
+   "04_architectures.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "d5aaa978-d69e-4c64-a57e-6267eb38e9e0",
+   "ipynb": "34bd717e-b12f-4021-973f-41ff1c78cf16",
+   "py": "b2ea5fc1-0d15-47f4-9980-197779b9a733",
+   "data": {
+    "fig_sec4_architecture_mix_then_now_data.csv": "8c74332d-ddcc-4dab-bc6b-6be603055ee4"
+   }
+  },
+  "regenerated_png_sha256": "6fef2322d2353411f0c1e0887f94da59b094d92d278b244e94c9ee39399e25ca",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec4_eegnet_baseline_protocol_matching": {
+  "png": "figures/fig_sec4_eegnet_baseline_protocol_matching.png",
+  "notebook": "figures/notebooks/fig_sec4_eegnet_baseline_protocol_matching.ipynb",
+  "script": "figures/notebooks/fig_sec4_eegnet_baseline_protocol_matching.py",
+  "data": [
+   "figures/data/fig_sec4_eegnet_baseline_protocol_matching_data.csv"
+  ],
+  "section": "section_04",
+  "referenced_in": [
+   "04_architectures.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "50270728-21bf-4608-ba5e-bdf048db0bb8",
+   "ipynb": "c9d2c6ca-f94e-4d3d-9838-eb923a85d720",
+   "py": "5b1372d7-6ab0-4057-8a38-d6d61093899a",
+   "data": {
+    "fig_sec4_eegnet_baseline_protocol_matching_data.csv": "e93bd4d3-5844-4e7c-bce9-ac0122874d68"
+   }
+  },
+  "regenerated_png_sha256": "8f45d098583b02be4989ea3e78268a3de7d1ec4e68673ac1d7fcb368cb2aba79",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  }
+ },
+ "fig_sec4_architecture_gain_vs_protocol_gain": {
+  "png": "figures/fig_sec4_architecture_gain_vs_protocol_gain.png",
+  "notebook": "figures/notebooks/fig_sec4_architecture_gain_vs_protocol_gain.ipynb",
+  "script": "figures/notebooks/fig_sec4_architecture_gain_vs_protocol_gain.py",
+  "data": [
+   "figures/data/fig_sec4_architecture_gain_vs_protocol_gain_data.csv"
+  ],
+  "section": "section_04",
+  "referenced_in": [
+   "04_architectures.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "038fa8d4-7bad-449b-85ac-141aecd64fd0",
+   "ipynb": "96d71115-f4b1-4c56-aaa8-c5f0d72f8d45",
+   "py": "f9337758-2e76-4611-ba79-c27733a2d2fb",
+   "data": {
+    "fig_sec4_architecture_gain_vs_protocol_gain_data.csv": "2fc96d17-6f55-4a53-ba86-3cffcb40b170"
+   }
+  },
+  "regenerated_png_sha256": "565a78134578d5e2dadee9f110518ff9c5122833ec55e931b4db767c01860fb4",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec5_pretrained_vs_random_init": {
+  "png": "figures/fig_sec5_pretrained_vs_random_init.png",
+  "notebook": "figures/notebooks/fig_sec5_pretrained_vs_random_init.ipynb",
+  "script": "figures/notebooks/fig_sec5_pretrained_vs_random_init.py",
+  "data": [
+   "figures/data/fig_sec5_pretrained_vs_random_init_data.csv"
+  ],
+  "section": "section_05",
+  "referenced_in": [
+   "05_foundation_models.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "c526f954-4a00-4b5b-910a-9b7ef6eee729",
+   "ipynb": "3f810d11-1a01-4cc8-8e19-7d5dd58c1c7e",
+   "py": "82cdb91b-483a-424b-8522-2a3ddbb9de80",
+   "data": {
+    "fig_sec5_pretrained_vs_random_init_data.csv": "6ef02ce9-6d5b-4601-b348-0c43054766db"
+   }
+  },
+  "regenerated_png_sha256": "248b15c4ae9918e67efe3c05520cf7358004ffc048db45aae596f758aedb2c82",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec5_tuab_headline_by_protocol": {
+  "png": "figures/fig_sec5_tuab_headline_by_protocol.png",
+  "notebook": "figures/notebooks/fig_sec5_tuab_headline_by_protocol.ipynb",
+  "script": "figures/notebooks/fig_sec5_tuab_headline_by_protocol.py",
+  "data": [
+   "figures/data/fig_sec5_tuab_headline_by_protocol_data.csv"
+  ],
+  "section": "section_05",
+  "referenced_in": [
+   "05_foundation_models.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "42e64281-61b6-4425-81ce-be04682008f6",
+   "ipynb": "ec635946-2c4c-44b7-a4d5-445d28f0c9df",
+   "py": "50dce931-cfa4-4d4a-b065-c7bf1376ac4e",
+   "data": {
+    "fig_sec5_tuab_headline_by_protocol_data.csv": "4a425a67-981d-4d6d-ba6c-51c9d9716e20"
+   }
+  },
+  "regenerated_png_sha256": "648d63dd36dcb4916201c82b51899aeb70f09f3615c1d35be2bc49af549e2420",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec5_fm_scrutiny_checklist_heatmap": {
+  "png": "figures/fig_sec5_fm_scrutiny_checklist_heatmap.png",
+  "notebook": "figures/notebooks/fig_sec5_fm_scrutiny_checklist_heatmap.ipynb",
+  "script": "figures/notebooks/fig_sec5_fm_scrutiny_checklist_heatmap.py",
+  "data": [
+   "figures/data/fig_sec5_fm_checklist_by_batch_data.csv",
+   "figures/data/fig_sec5_fm_checklist_concordance_data.csv"
+  ],
+  "section": "section_05",
+  "referenced_in": [
+   "05_foundation_models.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "52c44a4d-d95d-4a04-bec1-357a1d05ebe6",
+   "ipynb": "f2bfeb8c-92a5-4d16-b38f-c3a41640de3b",
+   "py": "54fb60c1-be53-4fe6-ae81-651e2fd465ce",
+   "data": {
+    "fig_sec5_fm_checklist_by_batch_data.csv": "3719ff54-398e-4318-986b-d12ff811fbfc",
+    "fig_sec5_fm_checklist_concordance_data.csv": "0b86a54e-ec46-4232-a12c-b4fd9bce7fec"
+   }
+  },
+  "regenerated_png_sha256": "8ebd1a5a230855656d573effaf3f108199faa6548f178f6c74feb970fa3e5779",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec6_seizure_detection_by_scoring_protocol": {
+  "png": "figures/fig_sec6_seizure_detection_by_scoring_protocol.png",
+  "notebook": "figures/notebooks/fig_sec6_seizure_detection_by_scoring_protocol.ipynb",
+  "script": "figures/notebooks/fig_sec6_seizure_detection_by_scoring_protocol.py",
+  "data": [
+   "figures/data/fig_sec6_seizure_detection_by_scoring_protocol_data.csv"
+  ],
+  "section": "section_06",
+  "referenced_in": [
+   "06_clinical_applications.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "0d4321ce-f37d-4138-856f-0fe2fdaa0698",
+   "ipynb": "7d39a558-1cf5-405f-812a-5ab7de61165b",
+   "py": "561a5831-0bb8-4b42-8b3c-a096219fcc90",
+   "data": {
+    "fig_sec6_seizure_detection_by_scoring_protocol_data.csv": "9781aa13-0747-4dfc-a430-1c09f5376a1d"
+   }
+  },
+  "regenerated_png_sha256": "94ca8d0b7804511694dbee553acd584f202acf2c65ba7ff7d3e043f467821630",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec6_sleep_staging_vs_expert_agreement": {
+  "png": "figures/fig_sec6_sleep_staging_vs_expert_agreement.png",
+  "notebook": "figures/notebooks/fig_sec6_sleep_staging_vs_expert_agreement.ipynb",
+  "script": "figures/notebooks/fig_sec6_sleep_staging_vs_expert_agreement.py",
+  "data": [
+   "figures/data/fig_sec6_sleep_staging_vs_expert_agreement_data.csv",
+   "figures/data/fig_sec6_sleep_staging_vs_expert_agreement_source_rows.csv"
+  ],
+  "section": "section_06",
+  "referenced_in": [
+   "06_clinical_applications.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "96dc684d-4725-470a-9abf-6b25377bcf88",
+   "ipynb": "5e1fb218-b913-468a-b55f-44059e36b392",
+   "py": "40316f15-0126-47d0-b9f0-51b868edb190",
+   "data": {
+    "fig_sec6_sleep_staging_vs_expert_agreement_source_rows.csv": "26bfb803-6e5c-48f8-990e-7cca89bb894d",
+    "fig_sec6_sleep_staging_vs_expert_agreement_data.csv": "afe3a06b-c698-41cf-b9d9-c2f035ed16b6"
+   }
+  },
+  "regenerated_png_sha256": "ded8e9ae6d41e96098869f84b29d98b12580d6bc62680b54fe2a21e900710e29",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec6_clinical_pretraining_vs_control": {
+  "png": "figures/fig_sec6_clinical_pretraining_vs_control.png",
+  "notebook": "figures/notebooks/fig_sec6_clinical_pretraining_vs_control.ipynb",
+  "script": "figures/notebooks/fig_sec6_clinical_pretraining_vs_control.py",
+  "data": [
+   "figures/data/fig_sec6_clinical_pretraining_vs_control_data.csv",
+   "figures/data/fig_sec6_clinical_pretraining_vs_control_source_rows.csv"
+  ],
+  "section": "section_06",
+  "referenced_in": [
+   "06_clinical_applications.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "a76d7017-3769-4b0d-bb88-2752cad85dcf",
+   "ipynb": "51684d42-5eac-4027-ba12-0c110083565b",
+   "py": "dcde50a5-4d5b-428b-8112-2e383b7419b0",
+   "data": {
+    "fig_sec6_clinical_pretraining_vs_control_source_rows.csv": "bf6f7538-5792-454c-9b10-336919e2b609",
+    "fig_sec6_clinical_pretraining_vs_control_data.csv": "9bba0785-81bc-46dc-bd64-217dd31e1bd6"
+   }
+  },
+  "regenerated_png_sha256": "b0ee073c118c43eb950523466c3f0a1523426f709ce1c7e9a8114a2760d1aefc",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec7_mi_numbers_moabb_vs_author_defined": {
+  "png": "figures/fig_sec7_mi_numbers_moabb_vs_author_defined.png",
+  "notebook": "figures/notebooks/fig_sec7_mi_numbers_moabb_vs_author_defined.ipynb",
+  "script": "figures/notebooks/fig_sec7_mi_numbers_moabb_vs_author_defined.py",
+  "data": [
+   "figures/data/figure_data_sec7-mi-numbers-moabb-vs-author-defined.csv"
+  ],
+  "section": "section_07",
+  "referenced_in": [
+   "07_brain_computer_interfaces.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "e26e2a0f-747d-44a5-b446-e9445e57ea1b",
+   "ipynb": "d8fef226-8afe-4e95-af2b-fc9ab1d4225c",
+   "py": "99ee369a-8018-4192-9bb9-b9616b746f5b",
+   "data": {
+    "figure_data_sec7-mi-numbers-moabb-vs-author-defined.csv": "d909f25b-ae32-4056-add0-08f7f0f6020e"
+   }
+  },
+  "regenerated_png_sha256": "a823686e142fc74b4350768442cf501a0d8aef50740b1382ff3ac44c9012d671",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec7_things_eeg_within_vs_cross_subject": {
+  "png": "figures/fig_sec7_things_eeg_within_vs_cross_subject.png",
+  "notebook": "figures/notebooks/fig_sec7_things_eeg_within_vs_cross_subject.ipynb",
+  "script": "figures/notebooks/fig_sec7_things_eeg_within_vs_cross_subject.py",
+  "data": [
+   "figures/data/figure_data_sec7-things-eeg-within-vs-cross-subject.csv"
+  ],
+  "section": "section_07",
+  "referenced_in": [
+   "07_brain_computer_interfaces.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "fedae683-8bcc-409f-b1b7-b71850c01c53",
+   "ipynb": "33ca5c42-c4c9-41b7-b559-8f21682ba84f",
+   "py": "c2ab078c-9c0f-4604-8908-322c44085804",
+   "data": {
+    "figure_data_sec7-things-eeg-within-vs-cross-subject.csv": "f842c42e-0859-4626-9068-9d4833cdb475"
+   }
+  },
+  "regenerated_png_sha256": "1e91b6d2c80c0caaa523622aa4ed52883e5e13eeaf8b886fd49366d8c0455fd6",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec7_offline_vs_online": {
+  "png": "figures/fig_sec7_offline_vs_online.png",
+  "notebook": "figures/notebooks/fig_sec7_offline_vs_online.ipynb",
+  "script": "figures/notebooks/fig_sec7_offline_vs_online.py",
+  "data": [
+   "figures/data/figure_data_sec7-offline-vs-online.csv"
+  ],
+  "section": "section_07",
+  "referenced_in": [
+   "07_brain_computer_interfaces.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "0439f0da-0973-47e6-b6c4-971e6a700d82",
+   "ipynb": "bb0408e0-b61a-4669-8bfc-2b5e897d5b73",
+   "py": "9479d6c6-6a67-4e35-8b2d-a10e17d805eb",
+   "data": {
+    "figure_data_sec7-offline-vs-online.csv": "7e623a7f-2d2d-4818-8b8d-f2e6fd7d3dda"
+   }
+  },
+  "regenerated_png_sha256": "8a48b319097ff1bd3f92a8d276d84b829341d05b02813db93a269c86ee97a9cd",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec8_headline_numbers_by_split": {
+  "png": "figures/fig_sec8_headline_numbers_by_split.png",
+  "notebook": "figures/notebooks/fig_sec8_headline_numbers_by_split.ipynb",
+  "script": "figures/notebooks/fig_sec8_headline_numbers_by_split.py",
+  "data": [
+   "figures/data/fig_sec8_headline_numbers_by_split_data.csv",
+   "figures/data/fig_sec8_headline_numbers_by_split_excluded.csv"
+  ],
+  "section": "section_08",
+  "referenced_in": [
+   "08_cognitive_affective.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "2d31a7fd-5809-4af5-a39a-b8aaff9b9506",
+   "ipynb": "92ddc64c-4326-4686-9f21-9cd5a9e149ce",
+   "py": "338530e0-633f-4c84-9722-a7bae6631247",
+   "data": {
+    "fig_sec8_headline_numbers_by_split_excluded.csv": "3349c492-b5a4-4bef-8343-b6f2d94d4ab9",
+    "fig_sec8_headline_numbers_by_split_data.csv": "97a67a20-74b4-4276-afec-d0b5978b4646"
+   }
+  },
+  "regenerated_png_sha256": "572260fee99a59d19836bef55cc2cf1f6247a5aa10b94320382a93aadab66f64",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 1.0243,
+   "changed_pixel_fraction": 0.00941
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec8_same_paper_leakage_gap": {
+  "png": "figures/fig_sec8_same_paper_leakage_gap.png",
+  "notebook": "figures/notebooks/fig_sec8_same_paper_leakage_gap.ipynb",
+  "script": "figures/notebooks/fig_sec8_same_paper_leakage_gap.py",
+  "data": [
+   "figures/data/fig_sec8_same_paper_leakage_gap_data.csv"
+  ],
+  "section": "section_08",
+  "referenced_in": [
+   "08_cognitive_affective.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "577f2b39-1e00-4e3c-844a-ecb80860c514",
+   "ipynb": "99c9d8ee-775d-46dd-b054-dfac56f07b24",
+   "py": "fa55b79b-6cc9-4790-ac5e-79cf177c67e6",
+   "data": {
+    "fig_sec8_same_paper_leakage_gap_data.csv": "88fe98dd-0c86-43a9-8f6e-e0b226ff4f4f"
+   }
+  },
+  "regenerated_png_sha256": "eae84f341d2f7d723e786edad58e04d28708d95825a5439e963e4970be4c5838",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.3984,
+   "changed_pixel_fraction": 0.00324
+  }
+ },
+ "fig_sec8_adhd_same_dataset_by_split": {
+  "png": "figures/fig_sec8_adhd_same_dataset_by_split.png",
+  "notebook": "figures/notebooks/fig_sec8_adhd_same_dataset_by_split.ipynb",
+  "script": "figures/notebooks/fig_sec8_adhd_same_dataset_by_split.py",
+  "data": [
+   "figures/data/fig_sec8_adhd_same_dataset_by_split_data.csv"
+  ],
+  "section": "section_08",
+  "referenced_in": [
+   "08_cognitive_affective.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "8a2a2a48-cebd-48ad-9030-002d1d950e48",
+   "ipynb": "e4f5b1a8-d238-47c1-8620-b4b4eae813ce",
+   "py": "8255a99e-3781-479b-b548-cced83be4da7",
+   "data": {
+    "fig_sec8_adhd_same_dataset_by_split_data.csv": "941a370d-6616-433c-84aa-706d4a10a667"
+   }
+  },
+  "regenerated_png_sha256": "15647a0486902c81a24c322ab7b8f31d4c03b5ace8c0d4d2f5beb80c2a371d63",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 1.0216,
+   "changed_pixel_fraction": 0.00807
+  }
+ },
+ "fig_sec9_leaky_vs_strict_same_paper": {
+  "png": "figures/fig_sec9_leaky_vs_strict_same_paper.png",
+  "notebook": "figures/notebooks/fig_sec9_leaky_vs_strict_same_paper.ipynb",
+  "script": "figures/notebooks/fig_sec9_leaky_vs_strict_same_paper.py",
+  "data": [
+   "figures/data/fig_sec9_leaky_vs_strict_same_paper_plot_table.csv",
+   "figures/data/fig_sec9_leaky_vs_strict_same_paper_source_rows.csv"
+  ],
+  "section": "section_09",
+  "referenced_in": [
+   "09_transfer_generalisation.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "7b643c81-5fc9-4e69-afc9-a491a50957b1",
+   "ipynb": "cca163c9-449d-4bea-bd5e-f3121e909131",
+   "py": "bb3b1da5-73fb-4f80-a581-38a9f5536668",
+   "data": {
+    "fig_sec9_leaky_vs_strict_same_paper_source_rows.csv": "72cf5f30-ae46-4594-822a-c83302a69307",
+    "fig_sec9_leaky_vs_strict_same_paper_plot_table.csv": "ad530b3f-40e6-4e0c-a1d8-cc65cf764808"
+   }
+  },
+  "regenerated_png_sha256": "f3500eb3761bbcf617e9a08c2acf346041208cfb8dfe2fa6dc4c7531770bffc9",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 2.4123,
+   "changed_pixel_fraction": 0.0148
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec9_eegmat_fm_vs_baseline": {
+  "png": "figures/fig_sec9_eegmat_fm_vs_baseline.png",
+  "notebook": "figures/notebooks/fig_sec9_eegmat_fm_vs_baseline.ipynb",
+  "script": "figures/notebooks/fig_sec9_eegmat_fm_vs_baseline.py",
+  "data": [
+   "figures/data/fig_sec9_eegmat_fm_vs_baseline_plot_table.csv",
+   "figures/data/fig_sec9_eegmat_fm_vs_baseline_source_rows.csv"
+  ],
+  "section": "section_09",
+  "referenced_in": [
+   "09_transfer_generalisation.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "3ec2426c-ff90-4be6-b3c7-a61650cb136f",
+   "ipynb": "c81caf8a-c9b8-45a9-816d-afe824043998",
+   "py": "be7efaa8-bef4-4785-a6fd-601112fdd322",
+   "data": {
+    "fig_sec9_eegmat_fm_vs_baseline_source_rows.csv": "34a2bad4-300d-41b0-bf4f-07221f637865",
+    "fig_sec9_eegmat_fm_vs_baseline_plot_table.csv": "76ddcdad-0b79-4912-8412-80ff0188b4c5"
+   }
+  },
+  "regenerated_png_sha256": "ee0171810247650e3477e884d79000129c9813cbe4764359bb1420f87321f5fc",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.1958,
+   "changed_pixel_fraction": 0.00124
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec9_alignment_gain_by_protocol": {
+  "png": "figures/fig_sec9_alignment_gain_by_protocol.png",
+  "notebook": "figures/notebooks/fig_sec9_alignment_gain_by_protocol.ipynb",
+  "script": "figures/notebooks/fig_sec9_alignment_gain_by_protocol.py",
+  "data": [
+   "figures/data/fig_sec9_alignment_gain_by_protocol_plot_table.csv",
+   "figures/data/fig_sec9_alignment_gain_by_protocol_source_rows.csv"
+  ],
+  "section": "section_09",
+  "referenced_in": [
+   "09_transfer_generalisation.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "d959369d-4dc9-47b1-ad9a-a55966f93558",
+   "ipynb": "8667208e-ca0d-47ae-b768-204fb558ac0e",
+   "py": "b2e9a21a-2a1d-4e34-ae87-0219fc481d7b",
+   "data": {
+    "fig_sec9_alignment_gain_by_protocol_source_rows.csv": "c1101684-3350-4ab7-bb21-61383c9d510c",
+    "fig_sec9_alignment_gain_by_protocol_plot_table.csv": "e4973f16-cc74-47a7-b1c9-08ac865aa5fc"
+   }
+  },
+  "regenerated_png_sha256": "be0248c7793b128c9bf6160445b6f6ac83f404fbd444235305b1d44608464e9e",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 1.5345,
+   "changed_pixel_fraction": 0.00952
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec10_model_inspection_then_now": {
+  "png": "figures/fig_sec10_model_inspection_then_now.png",
+  "notebook": "figures/notebooks/fig_sec10_model_inspection_then_now.ipynb",
+  "script": "figures/notebooks/fig_sec10_model_inspection_then_now.py",
+  "data": [
+   "figures/data/fig_sec10_model_inspection_then_now_data.csv"
+  ],
+  "section": "section_10",
+  "referenced_in": [
+   "10_interpretability.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "131245fc-3ca3-4543-92e0-9678462d3fbe",
+   "ipynb": "b04776de-ee39-49f5-9b74-0c80b2774bc6",
+   "py": "b4c48dd7-78b6-45d8-999b-c284d3a87544",
+   "data": {
+    "fig_sec10_model_inspection_then_now_data.csv": "6ecde21a-e94a-4303-8422-e0b4720cd889"
+   }
+  },
+  "regenerated_png_sha256": "e8e3c6994fea9aa6ee754c4d7c36b1e6f828ebce5264308cfbb20bdc72754fdb",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 1.6741,
+   "changed_pixel_fraction": 0.02315
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec10_spectral_correspondence_heatmap": {
+  "png": "figures/fig_sec10_spectral_correspondence_heatmap.png",
+  "notebook": "figures/notebooks/fig_sec10_spectral_correspondence_heatmap.ipynb",
+  "script": "figures/notebooks/fig_sec10_spectral_correspondence_heatmap.py",
+  "data": [
+   "figures/data/fig_sec10_spectral_correspondence_heatmap_data.csv"
+  ],
+  "section": "section_10",
+  "referenced_in": [
+   "10_interpretability.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "6d68245d-918b-4397-840f-a170f2aa3353",
+   "ipynb": "cd4f7a64-9a36-4109-8bfa-88ac39647149",
+   "py": "1d2eb393-cb56-4c66-8962-91e9a82979a7",
+   "data": {
+    "fig_sec10_spectral_correspondence_heatmap_data.csv": "d0ee63ac-d849-4213-9886-cf50502b7bca"
+   }
+  },
+  "regenerated_png_sha256": "145e7abab41562fe628f966d75045a646dbc27f5d8ee99039549604e1415d288",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.1085,
+   "changed_pixel_fraction": 0.00086
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec10_confound_inflation": {
+  "png": "figures/fig_sec10_confound_inflation.png",
+  "notebook": "figures/notebooks/fig_sec10_confound_inflation.ipynb",
+  "script": "figures/notebooks/fig_sec10_confound_inflation.py",
+  "data": [
+   "figures/data/fig_sec10_confound_inflation_data.csv"
+  ],
+  "section": "section_10",
+  "referenced_in": [
+   "10_interpretability.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "f098f6df-bc90-4f83-a610-0b1ce3830655",
+   "ipynb": "edbde817-8587-42b4-a652-cef7cf51ec6c",
+   "py": "929f7a64-ba85-4631-bf8d-2a7616691ff8",
+   "data": {
+    "fig_sec10_confound_inflation_data.csv": "44709124-7ffd-4e64-9c41-40ad3c78cf88"
+   }
+  },
+  "regenerated_png_sha256": "291ec786c707c6d0b575b036d176920d4bf2cb5c8e08175b238278bf0c0bd6e7",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 1.5231,
+   "changed_pixel_fraction": 0.00977
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec11_release_reporting_rates_then_now": {
+  "png": "figures/fig_sec11_release_reporting_rates_then_now.png",
+  "notebook": "figures/notebooks/fig_sec11_release_reporting_rates_then_now.ipynb",
+  "script": "figures/notebooks/fig_sec11_release_reporting_rates_then_now.py",
+  "data": [
+   "figures/data/fig_sec11_release_reporting_rates_then_now_data.csv"
+  ],
+  "section": "section_11",
+  "referenced_in": [
+   "11_reproducibility.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "774e5d5d-1fc4-41c8-8c5b-70fcb0510414",
+   "ipynb": "680610e1-d208-4a95-87ab-8e172a878205",
+   "py": "7c550272-3fc9-4278-a86b-88f0341ffac9",
+   "data": {
+    "fig_sec11_release_reporting_rates_then_now_data.csv": "de5b2906-50e2-41f8-a92a-f4e7ddbc4f30"
+   }
+  },
+  "regenerated_png_sha256": "7384be1d45f3c78fad3bef5491bb9dc5a68b7005ac076f3e7f8f2470e9a16c28",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.9829,
+   "changed_pixel_fraction": 0.00606
+  }
+ },
+ "fig_sec11_literature_audit_rates": {
+  "png": "figures/fig_sec11_literature_audit_rates.png",
+  "notebook": "figures/notebooks/fig_sec11_literature_audit_rates.ipynb",
+  "script": "figures/notebooks/fig_sec11_literature_audit_rates.py",
+  "data": [
+   "figures/data/fig_sec11_literature_audit_rates_data.csv"
+  ],
+  "section": "section_11",
+  "referenced_in": [
+   "11_reproducibility.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "af06de0a-d409-480d-bbea-bf6c91164dc0",
+   "ipynb": "8e458377-1e32-4dcd-aed1-0d123908cef4",
+   "py": "c3cc4d33-9d50-4b97-8ffa-88a79edf54c0",
+   "data": {
+    "fig_sec11_literature_audit_rates_data.csv": "8cdcbdaf-682a-4e87-b143-df3e3a95a7be"
+   }
+  },
+  "regenerated_png_sha256": "88e804b773aac5f4f3abe5aee605c4c7e2bd6d2ff7aeba4623716084795c12a8",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  }
+ },
+ "fig_sec11_independent_rerun_vs_published": {
+  "png": "figures/fig_sec11_independent_rerun_vs_published.png",
+  "notebook": "figures/notebooks/fig_sec11_independent_rerun_vs_published.ipynb",
+  "script": "figures/notebooks/fig_sec11_independent_rerun_vs_published.py",
+  "data": [
+   "figures/data/fig_sec11_independent_rerun_vs_published_data.csv"
+  ],
+  "section": "section_11",
+  "referenced_in": [
+   "11_reproducibility.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "0908e0fb-f222-477d-8f48-6de64f848b9e",
+   "ipynb": "e22292a0-abaa-4221-9983-c74d1b5f0c47",
+   "py": "babcb09d-1542-44f5-8dd8-02e21e297dcd",
+   "data": {
+    "fig_sec11_independent_rerun_vs_published_data.csv": "c27488ba-64e0-4a3a-a2ff-24cca661d84f"
+   }
+  },
+  "regenerated_png_sha256": "b49a9a5959a29d1ca6f9f9591327c7e0a93eccfd430cf20fbf7a67a051b60316",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0249,
+   "changed_pixel_fraction": 0.00027
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec11_fm_checklist_field_audit": {
+  "png": "figures/fig_sec11_fm_checklist_field_audit.png",
+  "notebook": "figures/notebooks/fig_sec11_fm_checklist_field_audit.ipynb",
+  "script": "figures/notebooks/fig_sec11_fm_checklist_field_audit.py",
+  "data": [
+   "figures/data/fig_sec11_fm_checklist_field_audit_data.csv",
+   "figures/data/fig_sec11_fm_checklist_field_audit_dropped_works.csv",
+   "figures/data/fig_sec11_fm_checklist_field_audit_panelA_counts.csv",
+   "figures/data/fig_sec11_fm_checklist_field_audit_panelB_counts.csv",
+   "figures/data/fig_sec11_fm_checklist_field_audit_panelC_by_cluster.csv"
+  ],
+  "section": "section_11",
+  "referenced_in": [
+   "11_reproducibility.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "00715b37-4f2a-4975-97f7-724650b60297",
+   "ipynb": "f8f10bb9-e724-4a20-b258-204911403503",
+   "py": "24e3bd15-f419-4910-ae03-a8de510ab1a9",
+   "data": {
+    "fig_sec11_fm_checklist_field_audit_plotted_rows.csv": "f8de6f7e-6bfe-46fc-96a6-321cc847f823",
+    "fig_sec11_fm_checklist_field_audit_panelC_by_cluster.csv": "f52e099e-7ae0-4549-bb33-4d3decfe460a",
+    "fig_sec11_fm_checklist_field_audit_panelB_counts.csv": "8f0b6150-ee71-4d38-a20c-f5cbb2514819",
+    "fig_sec11_fm_checklist_field_audit_panelA_counts.csv": "fd3ebd99-b84c-4821-8641-8a2d1414c6de",
+    "fig_sec11_fm_checklist_field_audit_dropped_works.csv": "005a4479-5d6a-4474-b8f3-85f59a1f070f",
+    "fig_sec11_fm_checklist_field_audit_data.csv": "fc3cbc81-7e51-4a75-9347-223a7f4b6b47"
+   }
+  },
+  "regenerated_png_sha256": "9545cea323ebf59c82c85de043bdad4a545af6cded994b660269f6d24e8c141b",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 1.2547,
+   "changed_pixel_fraction": 0.00763
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec12_pretrained_vs_no_pretraining_reference": {
+  "png": "figures/fig_sec12_pretrained_vs_no_pretraining_reference.png",
+  "notebook": "figures/notebooks/fig_sec12_pretrained_vs_no_pretraining_reference.ipynb",
+  "script": "figures/notebooks/fig_sec12_pretrained_vs_no_pretraining_reference.py",
+  "data": [
+   "figures/data/fig_sec12_pretrained_vs_no_pretraining_reference_data.csv",
+   "figures/data/fig_sec12_pretrained_vs_no_pretraining_reference_paired.csv"
+  ],
+  "section": "section_12",
+  "referenced_in": [
+   "12_conclusion.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "8ad8710d-30d4-4605-adea-95c4825802f2",
+   "ipynb": "82375436-7f80-4ff3-b353-c27829fa775b",
+   "py": "3b33fef5-ecc1-49c7-8234-9b45d4c27d10",
+   "data": {
+    "fig_sec12_pretrained_vs_no_pretraining_reference_paired.csv": "b4e0266c-0229-498e-8968-b3a710acbe92",
+    "fig_sec12_pretrained_vs_no_pretraining_reference_data.csv": "720c0fb3-c949-45f6-adea-41b0c58c2317"
+   }
+  },
+  "regenerated_png_sha256": "eda44e150364941304077d7e0f10022bfa1d972c7eb24627c3617951a29fca7f",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_sec12_evaluation_ladder": {
+  "png": "figures/fig_sec12_evaluation_ladder.png",
+  "notebook": "figures/notebooks/fig_sec12_evaluation_ladder.ipynb",
+  "script": "figures/notebooks/fig_sec12_evaluation_ladder.py",
+  "data": [
+   "figures/data/fig_sec12_evaluation_ladder_data.csv"
+  ],
+  "section": "section_12",
+  "referenced_in": [
+   "12_conclusion.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "deb1e15d-a2e3-402c-9365-9a9ccc754b09",
+   "ipynb": "563696d6-b8ff-433f-8e81-748578148789",
+   "py": "d669176d-f9a1-4d2f-9049-abcc52d8aaba",
+   "data": {
+    "fig_sec12_evaluation_ladder_data.csv": "5aee0d50-0d81-4f8d-9f4e-cbfca5fa5145"
+   }
+  },
+  "regenerated_png_sha256": "1294c96ee9bf3b35b380a5d80e9490f4e67a5d44a9cea799216040dd2f5d9931",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  }
+ },
+ "fig_sec12_named_protocol_results": {
+  "png": "figures/fig_sec12_named_protocol_results.png",
+  "notebook": "figures/notebooks/fig_sec12_named_protocol_results.ipynb",
+  "script": "figures/notebooks/fig_sec12_named_protocol_results.py",
+  "data": [
+   "figures/data/fig_sec12_named_protocol_results_data.csv"
+  ],
+  "section": "section_12",
+  "referenced_in": [
+   "12_conclusion.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "1989105c-0e9a-45ec-b93c-9a41879d1ae8",
+   "ipynb": "4c7a3420-4815-47e4-9df5-b08a91dedbed",
+   "py": "91573292-0fcf-4588-9aec-31ea66eecd4a",
+   "data": {
+    "fig_sec12_named_protocol_results_data.csv": "113b1fb6-34d7-4a77-96bf-44c68b644c49"
+   }
+  },
+  "regenerated_png_sha256": "7f95dcff2f485a337b09c7184ff25a1707e63439e68df05672b317f7f948d805",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  },
+  "phase19_note": "regenerated after citation-verification fixes; sha refreshed from installed PNG"
+ },
+ "fig_methods_pipeline": {
+  "png": "figures/fig_methods_pipeline.png",
+  "notebook": "figures/notebooks/fig_methods_pipeline.ipynb",
+  "script": null,
+  "data": [
+   "provenance/pipeline_metrics.json"
+  ],
+  "section": "methods",
+  "referenced_in": [
+   "Methods.md"
+  ],
+  "source_artifacts": {
+   "png_audited": "8be6b842-be2d-4cb3-8b97-e45d282f1f53",
+   "ipynb": "ff706e56-4220-4909-97f2-f1eb4a65003b"
+  },
+  "regenerated_png_sha256": "bc4ffda5cd9064ce2191d84234622eea399be01f292986b8701c238f8496dbe5",
+  "execution": {
+   "mode": "in-process (fresh Python subprocess per notebook; Jupyter kernels blocked by sandbox)",
+   "ok": true
+  },
+  "pixel_diff_vs_audited": {
+   "mean_abs_diff_0_255": 0.0,
+   "changed_pixel_fraction": 0.0
+  }
+ }
+}

@@ -1,0 +1,25 @@
+cite_key,panel,label,arm,value,value_str,unit,derived_from,note,split_protocol_class,evaluation_protocol_class,text_access,audit_row_status
+Ahmed2026transfer,A_cross_subject,"Ahmed2026transfer: covert attention, EA optimisation (oracle-tuned)",gain,3.44,3.44,pp accuracy,,,cross-subject,author-defined/none,fulltext,flag_only
+Bakas2023latent,A_cross_subject,"Bakas2023latent: MI, alignment methods (range)",gain_low,3.0,3,pp accuracy,,,cross-subject,author-defined/none,fulltext,clean
+Bakas2023latent,A_cross_subject,"Bakas2023latent: MI, alignment methods (range)",gain_high,8.0,8,pp accuracy,,,cross-subject,author-defined/none,fulltext,clean
+Apicella2022effects,A_cross_subject,"Apicella2022effects: SEED, Z2 normalisation (no DA)",gain,21.75,,pp accuracy,74.71 - 52.96,,cross-subject,author-defined/none,fulltext,clean
+Zhang2026memory,A_cross_subject,"Zhang2026memory: BCI IV IIb, MOPC vs direct-transfer EEGNet",gain,4.95,4.95,pp accuracy,,,cross-subject,author-defined/none,fulltext,clean
+Xu2020cross,B_cross_dataset,"Xu2020cross: CNBCI2019004, ShallowNet",gain,19.8,19.8,pp accuracy,,,cross-dataset,author-defined/none,fulltext,flag_only
+Xu2020cross,B_cross_dataset,"Xu2020cross: CNBCI2019004, EEGNet",gain,14.3,14.3,pp accuracy,,,cross-dataset,author-defined/none,fulltext,flag_only
+Xu2020cross,B_cross_dataset,"Xu2020cross: Cho2017, ShallowNet",gain,-4.0,,pp accuracy,"decrease 4% (sign from ""suffered a little decrease"")",,cross-dataset,author-defined/none,fulltext,flag_only
+Xu2020cross,B_cross_dataset,"Xu2020cross: Cho2017, EEGNet",gain,-8.0,,pp accuracy,decrease 8%,,cross-dataset,author-defined/none,fulltext,flag_only
+G2026multi,B_gap,G2026multi: zero-shot cross-domain gap,before,34.8,34.8,pp gap,,,cross-dataset,author-defined/none,fulltext,flag_only
+G2026multi,B_gap,G2026multi: MSDG-FT (50 samples) gap,after,6.6,6.6,pp gap,,,cross-dataset,author-defined/none,fulltext,flag_only
+Ozturk2026leveraging,C_within,"Ozturk2026leveraging: colour VEP, DeepConvNet",before,52.52,52.52,% accuracy,"stated: 52.52% without target fine-tuning (representative subjects 14, 18 and 20 excluded from this evaluation); after arm 83.5% is fine-tuning plus augmentation, N = 31",,within-subject,author-defined/none,fulltext,flag_only
+Ozturk2026leveraging,C_within,"Ozturk2026leveraging: colour VEP, DeepConvNet",after,83.5,83.5,% accuracy,,,within-subject,author-defined/none,fulltext,flag_only
+Xu2026maximizing,C_within,"Xu2026maximizing: BCI IV-2a, EEGNet",before,76.16,,% accuracy,0.7616 x 100,,within-subject,author-defined/none,fulltext,flag_only
+Xu2026maximizing,C_within,"Xu2026maximizing: BCI IV-2a, EEGNet",after,81.84,,% accuracy,0.8184 x 100,,within-subject,author-defined/none,fulltext,flag_only
+Chen2026hstta,D_things,Chen2026hstta: frozen SAMGA to HSTTA,before,25.65,25.65,% Top-1 (200-way),,,cross-subject,author-defined/none,fulltext,clean
+Chen2026hstta,D_things,Chen2026hstta: frozen SAMGA to HSTTA,after,59.22,59.22,% Top-1 (200-way),,,cross-subject,author-defined/none,fulltext,clean
+Yadav2026structured,D_things,Yadav2026structured: structured target to + refinement,before,35.3,35.3,% Top-1 (200-way),,,cross-subject,author-defined/none,fulltext,clean
+Yadav2026structured,D_things,Yadav2026structured: structured target to + refinement,after,48.1,48.1,% Top-1 (200-way),,,cross-subject,author-defined/none,fulltext,clean
+He2020transfer,E_table,He2020transfer: EA-CSP-LDA vs CSP-LDA (MI datasets),count,14.0,14,subjects improved of 16,,,cross-subject,author-defined/none,fulltext,flag_only
+Zhuo2024riemannian,E_table,"Zhuo2024riemannian: RPA-LEM vs no transfer, high-quality subjects",rate,11.14,11.14,"% (rate, unclear split)",,,unclear,author-defined/none,fulltext,flag_only
+Zhuo2024riemannian,E_table,"Zhuo2024riemannian: RPA-LEM vs no transfer, low-quality subjects",rate,2.5,2.5,"% (rate, unclear split)",,,unclear,author-defined/none,fulltext,flag_only
+Bakas2022team,E_table,"Bakas2022team: BEETL sleep, statistical alignment (CV)",before,56.89,56.89,% UAR,,,cross-subject,BEETL 2021,fulltext,clean
+Bakas2022team,E_table,"Bakas2022team: BEETL sleep, statistical alignment (CV)",after,67.7,67.70,% UAR,,,cross-subject,BEETL 2021,fulltext,clean

@@ -1,0 +1,1155 @@
+{
+ "phase": "10_integration",
+ "status": "pass",
+ "date_utc": "2026-12-06",
+ "passes_completed": [
+  "6a_transition",
+  "6b_crossref",
+  "6c_terminology",
+  "6d_continuity",
+  "6e_figures",
+  "6f_hygiene"
+ ],
+ "filename_mismatches": [],
+ "figure_audit": [
+  {
+   "section": "02",
+   "path": "../figures/fig_sec2_benchmark_infrastructure_timeline.png",
+   "names": [
+    "fig-sec2-benchmark-infrastructure-timeline"
+   ],
+   "exists": true,
+   "artifact_vid": "a430af6f-2556-4536-adbd-1de3ad69a57f",
+   "n_hits": 1,
+   "caption_first_sentence": "**Evaluation infrastructure after 2018.** Benchmarks, a clinical corpus, archives/registries and a challenge, ordered by"
+  },
+  {
+   "section": "02",
+   "path": "../figures/fig_sec2_split_protocol_prevalence.png",
+   "names": [
+    "fig-sec2-split-protocol-prevalence"
+   ],
+   "exists": true,
+   "artifact_vid": "eca1cbae-03d8-4710-a42f-147717ed1382",
+   "n_hits": 1,
+   "caption_first_sentence": "**Split-protocol coding, then and now.** (a) 2019\u20132026 evidence corpus: split-protocol class of the test set, paper-leve"
+  },
+  {
+   "section": "02",
+   "path": "../figures/fig_sec2_bciciv2a_accuracy_by_split.png",
+   "names": [
+    "fig-sec2-bciciv2a-accuracy-by-split"
+   ],
+   "exists": true,
+   "artifact_vid": "4db5e67b-fef4-4b7f-88a8-156b707ba5c6",
+   "n_hits": 1,
+   "caption_first_sentence": "**One dataset, two reference levels.** Reported four-class motor-imagery accuracy on BCI Competition IV-2a, in two panel"
+  },
+  {
+   "section": "03",
+   "path": "../figures/fig_sec3_preprocessing_reporting_then_now.png",
+   "names": [
+    "fig-sec3-preprocessing-reporting-then-now"
+   ],
+   "exists": true,
+   "artifact_vid": "556eecaf-127e-4f8f-a046-9e3ff96f2a08",
+   "n_hits": 1,
+   "caption_first_sentence": "**Reporting has not visibly improved.** (a) Share of papers or records that state any artefact handling, in the 2010\u2013201"
+  },
+  {
+   "section": "03",
+   "path": "../figures/fig_sec3_input_representation_head_to_head.png",
+   "names": [
+    "fig-sec3-input-representation-head-to-head"
+   ],
+   "exists": true,
+   "artifact_vid": "b9698c1b-415a-4778-8a53-e4210b04fe24",
+   "n_hits": 1,
+   "caption_first_sentence": "**Within-paper input contrasts only.** Each row is one paper; points are the two (or three) arms that the paper compared"
+  },
+  {
+   "section": "03",
+   "path": "../figures/fig_sec3_augmentation_gain_by_split.png",
+   "names": [
+    "fig-sec3-augmentation-gain-by-split"
+   ],
+   "exists": true,
+   "artifact_vid": "bb6aa759-7726-47cd-96d5-92e9eb1b764b",
+   "n_hits": 1,
+   "caption_first_sentence": "**Augmentation gains by split protocol.** Gain of augmented over comparator training as reported by each paper, in separ"
+  },
+  {
+   "section": "04",
+   "path": "../figures/fig_sec4_architecture_mix_then_now.png",
+   "names": [
+    "fig-sec4-architecture-mix-then-now"
+   ],
+   "exists": true,
+   "artifact_vid": "d5aaa978-d69e-4c64-a57e-6267eb38e9e0",
+   "n_hits": 1,
+   "caption_first_sentence": "**Architecture families, then and now.** (a) Single-label architecture coding of the 156 rows of the 2010\u20132018 baseline "
+  },
+  {
+   "section": "04",
+   "path": "../figures/fig_sec4_eegnet_baseline_protocol_matching.png",
+   "names": [
+    "fig-sec4-eegnet-baseline-protocol-matching"
+   ],
+   "exists": true,
+   "artifact_vid": "50270728-21bf-4608-ba5e-bdf048db0bb8",
+   "n_hits": 1,
+   "caption_first_sentence": "**Compact CNN baselines under matched protocols.** (a) BCI IV-2a four-class motor imagery under cross-subject splits: th"
+  },
+  {
+   "section": "04",
+   "path": "../figures/fig_sec4_architecture_gain_vs_protocol_gain.png",
+   "names": [
+    "fig-sec4-architecture-gain-vs-protocol-gain"
+   ],
+   "exists": true,
+   "artifact_vid": "038fa8d4-7bad-449b-85ac-141aecd64fd0",
+   "n_hits": 1,
+   "caption_first_sentence": "**Architecture effects against protocol effects.** (a) Before-and-after accuracy for within-paper architectural ablation"
+  },
+  {
+   "section": "05",
+   "path": "../figures/fig_sec5_pretrained_vs_random_init.png",
+   "names": [
+    "fig-sec5-pretrained-vs-random-init"
+   ],
+   "exists": true,
+   "artifact_vid": "c526f954-4a00-4b5b-910a-9b7ef6eee729",
+   "n_hits": 1,
+   "caption_first_sentence": "**Within-paper pretraining contrasts, split by question.** (a) Same architecture trained from random initialisation (ope"
+  },
+  {
+   "section": "05",
+   "path": "../figures/fig_sec5_tuab_headline_by_protocol.png",
+   "names": [
+    "fig-sec5-tuab-headline-by-protocol"
+   ],
+   "exists": true,
+   "artifact_vid": "42e64281-61b6-4425-81ce-be04682008f6",
+   "n_hits": 1,
+   "caption_first_sentence": "**Headline TUAB numbers sit in a narrow band.** (a) Single-model balanced accuracy for abnormal-EEG detection on TUAB as"
+  },
+  {
+   "section": "05",
+   "path": "../figures/fig_sec5_fm_scrutiny_checklist_heatmap.png",
+   "names": [
+    "fig-sec5-fm-scrutiny-checklist-heatmap"
+   ],
+   "exists": true,
+   "artifact_vid": "52c44a4d-d95d-4a04-bec1-357a1d05ebe6",
+   "n_hits": 1,
+   "caption_first_sentence": "**Checklist compliance differs by item and by coding pass.** (a, b) Counts of reported (green), not reported (grey, hatc"
+  },
+  {
+   "section": "06",
+   "path": "../figures/fig_sec6_seizure_detection_by_scoring_protocol.png",
+   "names": [
+    "fig-sec6-seizure-detection-by-scoring-protocol"
+   ],
+   "exists": true,
+   "artifact_vid": "0d4321ce-f37d-4138-856f-0fe2fdaa0698",
+   "n_hits": 1,
+   "caption_first_sentence": "**Scoring unit and split move seizure numbers.** (a) Within-paper contrasts, each paper its own control and drawn on its"
+  },
+  {
+   "section": "06",
+   "path": "../figures/fig_sec6_sleep_staging_vs_expert_agreement.png",
+   "names": [
+    "fig-sec6-sleep-staging-vs-expert-agreement"
+   ],
+   "exists": true,
+   "artifact_vid": "96dc684d-4725-470a-9abf-6b25377bcf88",
+   "n_hits": 1,
+   "caption_first_sentence": "**Sleep agreement depends on reference.** Automated sleep staging against expert scoring, one panel per metric."
+  },
+  {
+   "section": "06",
+   "path": "../figures/fig_sec6_clinical_pretraining_vs_control.png",
+   "names": [
+    "fig-sec6-clinical-pretraining-vs-control"
+   ],
+   "exists": true,
+   "artifact_vid": "a76d7017-3769-4b0d-bb88-2752cad85dcf",
+   "n_hits": 1,
+   "caption_first_sentence": "**Pretraining gains against stated controls.** Direction-of-effect matrix for clinical results reported against a contro"
+  },
+  {
+   "section": "07",
+   "path": "../figures/fig_sec7_mi_numbers_moabb_vs_author_defined.png",
+   "names": [
+    "fig-sec7-mi-numbers-moabb-vs-author-defined"
+   ],
+   "exists": true,
+   "artifact_vid": "e26e2a0f-747d-44a5-b446-e9445e57ea1b",
+   "n_hits": 1,
+   "caption_first_sentence": "**Motor-imagery numbers by protocol.** Reported motor-imagery results grouped by split protocol, evaluation protocol, me"
+  },
+  {
+   "section": "07",
+   "path": "../figures/fig_sec7_things_eeg_within_vs_cross_subject.png",
+   "names": [
+    "fig-sec7-things-eeg-within-vs-cross-subject"
+   ],
+   "exists": true,
+   "artifact_vid": "fedae683-8bcc-409f-b1b7-b71850c01c53",
+   "n_hits": 1,
+   "caption_first_sentence": "**Visual decoding collapses across subjects.** THINGS-EEG 200-way zero-shot Top-1 retrieval accuracy as reported, within"
+  },
+  {
+   "section": "07",
+   "path": "../figures/fig_sec7_offline_vs_online.png",
+   "names": [
+    "fig-sec7-offline-vs-online"
+   ],
+   "exists": true,
+   "artifact_vid": "0439f0da-0973-47e6-b6c4-971e6a700d82",
+   "n_hits": 1,
+   "caption_first_sentence": "**Offline accuracy overstates online use.** Within-paper contrasts between offline (or reference) and online (or shifted"
+  },
+  {
+   "section": "08",
+   "path": "../figures/fig_sec8_headline_numbers_by_split.png",
+   "names": [
+    "fig-sec8-headline-numbers-by-split"
+   ],
+   "exists": true,
+   "artifact_vid": "2d31a7fd-5809-4af5-a39a-b8aaff9b9506",
+   "n_hits": 1,
+   "caption_first_sentence": "**Headline numbers by split protocol.** Reported performance of affective, workload, cognitive-state and psychiatric-scr"
+  },
+  {
+   "section": "08",
+   "path": "../figures/fig_sec8_same_paper_leakage_gap.png",
+   "names": [
+    "fig-sec8-same-paper-leakage-gap"
+   ],
+   "exists": true,
+   "artifact_vid": "577f2b39-1e00-4e3c-844a-ecb80860c514",
+   "n_hits": 1,
+   "caption_first_sentence": "**Lenient versus subject-disjoint arms within papers.** Each row joins the lenient arm (open marker; orange-red for pool"
+  },
+  {
+   "section": "08",
+   "path": "../figures/fig_sec8_adhd_same_dataset_by_split.png",
+   "names": [
+    "fig-sec8-adhd-same-dataset-by-split"
+   ],
+   "exists": true,
+   "artifact_vid": "8a2a2a48-cebd-48ad-9030-002d1d950e48",
+   "n_hits": 1,
+   "caption_first_sentence": "**One ADHD dataset, many protocols.** Reported ADHD-versus-control results on the Nasrabadi paediatric dataset, plus the"
+  },
+  {
+   "section": "09",
+   "path": "../figures/fig_sec9_leaky_vs_strict_same_paper.png",
+   "names": [
+    "fig-sec9-leaky-vs-strict-same-paper"
+   ],
+   "exists": true,
+   "artifact_vid": "7b643c81-5fc9-4e69-afc9-a491a50957b1",
+   "n_hits": 1,
+   "caption_first_sentence": "**Leaky versus subject-disjoint, within each paper.** (A) Paired dumbbells, faceted by metric, contrast a leaky test est"
+  },
+  {
+   "section": "09",
+   "path": "../figures/fig_sec9_eegmat_fm_vs_baseline.png",
+   "names": [
+    "fig-sec9-eegmat-fm-vs-baseline"
+   ],
+   "exists": true,
+   "artifact_vid": "3ec2426c-ff90-4be6-b3c7-a61650cb136f",
+   "n_hits": 1,
+   "caption_first_sentence": "**One backbone, several protocols.** Reported scores for a pretrained backbone and comparators on EEGMAT mental arithmet"
+  },
+  {
+   "section": "09",
+   "path": "../figures/fig_sec9_alignment_gain_by_protocol.png",
+   "names": [
+    "fig-sec9-alignment-gain-by-protocol"
+   ],
+   "exists": true,
+   "artifact_vid": "d959369d-4dc9-47b1-ad9a-a55966f93558",
+   "n_hits": 1,
+   "caption_first_sentence": "**Alignment gains depend on the transfer setting.** Each paper's gain is measured against its own unadapted reference an"
+  },
+  {
+   "section": "10",
+   "path": "../figures/fig_sec10_model_inspection_then_now.png",
+   "names": [
+    "fig-sec10-model-inspection-then-now"
+   ],
+   "exists": true,
+   "artifact_vid": "131245fc-3ca3-4543-92e0-9678462d3fbe",
+   "n_hits": 1,
+   "caption_first_sentence": "**Inspection then, validation now.** Panel A: model inspection in the 2010\u20132018 baseline corpus coded from the papers re"
+  },
+  {
+   "section": "10",
+   "path": "../figures/fig_sec10_spectral_correspondence_heatmap.png",
+   "names": [
+    "fig-sec10-spectral-correspondence-heatmap"
+   ],
+   "exists": true,
+   "artifact_vid": "6d68245d-918b-4397-840f-a170f2aa3353",
+   "n_hits": 1,
+   "caption_first_sentence": "**What correspondence claims rest on.** Panel A lists, for each study, the task, population, attribution method and the "
+  },
+  {
+   "section": "10",
+   "path": "../figures/fig_sec10_confound_inflation.png",
+   "names": [
+    "fig-sec10-confound-inflation"
+   ],
+   "exists": true,
+   "artifact_vid": "f098f6df-bc90-4f83-a610-0b1ce3830655",
+   "n_hits": 1,
+   "caption_first_sentence": "**Confound and artefact contrasts within papers.** Panel A: stimulus and block-design confounds."
+  },
+  {
+   "section": "11",
+   "path": "../figures/fig_sec11_release_reporting_rates_then_now.png",
+   "names": [
+    "fig-sec11-release-reporting-rates-then-now"
+   ],
+   "exists": true,
+   "artifact_vid": "774e5d5d-1fc4-41c8-8c5b-70fcb0510414",
+   "n_hits": 1,
+   "caption_first_sentence": "**Release and reporting, then and now.** Three panels, each with its own denominator and coding instrument: (A) the 2010"
+  },
+  {
+   "section": "11",
+   "path": "../figures/fig_sec11_literature_audit_rates.png",
+   "names": [
+    "fig-sec11-literature-audit-rates"
+   ],
+   "exists": true,
+   "artifact_vid": "af06de0a-d409-480d-bbea-bf6c91164dc0",
+   "n_hits": 1,
+   "caption_first_sentence": "**Audits of release and reporting.** One row per independent literature or resource audit, grouped by theme: (a) code, d"
+  },
+  {
+   "section": "11",
+   "path": "../figures/fig_sec11_independent_rerun_vs_published.png",
+   "names": [
+    "fig-sec11-independent-rerun-vs-published"
+   ],
+   "exists": true,
+   "artifact_vid": "0908e0fb-f222-477d-8f48-6de64f848b9e",
+   "n_hits": 1,
+   "caption_first_sentence": "**Published versus re-run.** Panel A: independent replications of a published result, one dumbbell per paper on its own "
+  },
+  {
+   "section": "11",
+   "path": "../figures/fig_sec11_fm_checklist_field_audit.png",
+   "names": [
+    "fig-sec11-fm-checklist-field-audit"
+   ],
+   "exists": true,
+   "artifact_vid": "00715b37-4f2a-4975-97f7-724650b60297",
+   "n_hits": 1,
+   "caption_first_sentence": "**Checklist items across the field.** Share of works in which each checklist item is reported, not reported or contradic"
+  }
+ ],
+ "duplicate_figure_names": [],
+ "structural_issues": [
+  {
+   "section": "04",
+   "issue": "section-level synthesis paragraph sat under the CORTEG subsection heading",
+   "action": "added (sec-04-synthesis)= and heading \"What the architecture evidence supports\""
+  },
+  {
+   "section": "11",
+   "issue": "\"topical coding batches\" (hygiene-map term, kept as instructed) contains \"batch\", which is in the integration skill FORBIDDEN_LEXICON; 7 occurrences in s11 captions and one body sentence",
+   "action": "flagged for coordinator; one global substitution (e.g. \"topical coding groups\") would clear it"
+  },
+  {
+   "section": "02",
+   "issue": "caption bare key Wang2026dual names a work not cited in any section; rendering it as {cite:t} would add a new key (rule 1)",
+   "action": "rendered as plain author-year text \"Wang and Yang (2026)\"; coordinator may approve a {cite:t} role instead"
+  },
+  {
+   "section": "all",
+   "issue": "the foundation-model checklist is written in three notations: long-form bracket (s02), compact [R, NR, ...] bracket defined at the section opening (s04), prose or table (s03, s07, s08, s09, s10, s11)",
+   "action": "not unified (54 + 41 claim-level edits would be needed); each form is self-explaining"
+  },
+  {
+   "section": "all",
+   "issue": "panel labels in captions vary: (a), (A), \"Panel A:\"",
+   "action": "not changed; captions carry mandatory caveats and the letters match the rendered images"
+  },
+  {
+   "section": "02,05,06,09",
+   "issue": "captions still contain per-value notes such as \"Value extracted from abstract; full text was not accessible\" and \"all others are from the main text\"",
+   "action": "kept: these are value-provenance caveats (voice_and_tone asks for abstract-sourced values to be flagged); outside the permitted caveat edits"
+  },
+  {
+   "section": "10",
+   "issue": "\"(randomized trials\" (American spelling) inside a figure caption",
+   "action": "kept; spelling changes in caveats are outside permitted edits"
+  },
+  {
+   "section": "08",
+   "issue": "\"Nasrabadi pediatric ADHD dataset\" (American spelling) inside a caption caveat",
+   "action": "kept, as above"
+  }
+ ],
+ "boundary_paragraphs_changed": {
+  "section_02": {
+   "opening": true,
+   "closing": true
+  },
+  "section_03": {
+   "opening": true,
+   "closing": true
+  },
+  "section_04": {
+   "opening": true,
+   "closing": true
+  },
+  "section_05": {
+   "opening": true,
+   "closing": true
+  },
+  "section_06": {
+   "opening": true,
+   "closing": true
+  },
+  "section_07": {
+   "opening": true,
+   "closing": true
+  },
+  "section_08": {
+   "opening": true,
+   "closing": true
+  },
+  "section_09": {
+   "opening": true,
+   "closing": true
+  },
+  "section_10": {
+   "opening": true,
+   "closing": true
+  },
+  "section_11": {
+   "opening": true,
+   "closing": true
+  }
+ },
+ "cite_keys_before": {
+  "per_section": {
+   "02": 238,
+   "03": 251,
+   "04": 247,
+   "05": 239,
+   "06": 241,
+   "07": 245,
+   "08": 243,
+   "09": 244,
+   "10": 200,
+   "11": 235
+  },
+  "unique_total": 1779
+ },
+ "cite_keys_after": {
+  "per_section": {
+   "02": 239,
+   "03": 252,
+   "04": 247,
+   "05": 242,
+   "06": 244,
+   "07": 245,
+   "08": 244,
+   "09": 245,
+   "10": 201,
+   "11": 235
+  },
+  "unique_total": 1786
+ },
+ "new_keys_added": [
+  "Almufareh2025inner",
+  "Anubhav2026energy",
+  "Cohen2023electroencephalography",
+  "Maitin2022survey",
+  "SJ2026comparative",
+  "Schroeder2025impact",
+  "Zhang2023mi"
+ ],
+ "new_keys_policy": "only the seven keys allowed by the coordinator amendment (conflict mentions); all are in references.bib",
+ "conflict_mentions_added": [
+  {
+   "conflict_ref": "cluster_01.conflicts[9]",
+   "section": "section_10",
+   "keys": [
+    "Trocellier2026visual",
+    "Zhang2023mi"
+   ]
+  },
+  {
+   "conflict_ref": "cluster_01.conflicts[10]",
+   "section": "section_02",
+   "keys": [
+    "Almufareh2025inner",
+    "Dyck2026limits"
+   ]
+  },
+  {
+   "conflict_ref": "cluster_01.conflicts[11]",
+   "section": "section_05",
+   "keys": [
+    "Avola2022analyzing",
+    "Shama2026cognitive"
+   ]
+  },
+  {
+   "conflict_ref": "cluster_01.conflicts[12]",
+   "section": "section_05",
+   "keys": [
+    "DeOliveira2026scaling",
+    "Zhang2025multi"
+   ]
+  },
+  {
+   "conflict_ref": "cluster_01.conflicts[14]",
+   "section": "section_08",
+   "keys": [
+    "SJ2026comparative",
+    "Zhang2025multi"
+   ]
+  },
+  {
+   "conflict_ref": "cluster_01.conflicts[19]",
+   "section": "section_03",
+   "keys": [
+    "Maitin2022survey",
+    "Rasmussen2026channel"
+   ]
+  },
+  {
+   "conflict_ref": "cluster_01.conflicts[13]",
+   "section": "section_06",
+   "keys": [
+    "Cohen2023electroencephalography",
+    "Geethapriya2026subject"
+   ]
+  },
+  {
+   "conflict_ref": "cluster_01.conflicts[8]",
+   "section": "section_06",
+   "keys": [
+    "Schroeder2025impact",
+    "Abdelhameed2021deep"
+   ]
+  },
+  {
+   "conflict_ref": "cluster_01.conflicts[26]",
+   "section": "section_06",
+   "keys": [
+    "Coon2026sleep",
+    "Velez2025sleep"
+   ]
+  },
+  {
+   "conflict_ref": "cluster_01.conflicts[25]",
+   "section": "section_09",
+   "keys": [
+    "Anubhav2026energy",
+    "Nicolescu2026deception"
+   ]
+  }
+ ],
+ "unresolved_refs_remaining": [
+  "fig-sec12-evaluation-ladder",
+  "sec-conclusion-recommendations",
+  "sec-intro-baseline-to-foundation-models"
+ ],
+ "scaffold_cross_references_checked": 36,
+ "scaffold_cross_references_missing": [],
+ "narrative_callbacks_checked": 21,
+ "narrative_callbacks_missing": [],
+ "hardcoded_section_refs_converted": 0,
+ "vague_refs_made_specific": 1,
+ "deferred_items_applied": [
+  {
+   "section": "08",
+   "id": "s08-26",
+   "what": "bare cite keys in captions rendered as {cite:t}"
+  },
+  {
+   "section": "10",
+   "id": "F25"
+  },
+  {
+   "section": "10",
+   "id": "F26"
+  },
+  {
+   "section": "10",
+   "id": "F27"
+  },
+  {
+   "section": "10",
+   "id": "F28",
+   "note": "wording adapted: \"no independent replication has been reported\" (avoids process narration)"
+  },
+  {
+   "section": "10",
+   "id": "F29"
+  },
+  {
+   "section": "10",
+   "id": "F30"
+  },
+  {
+   "section": "10",
+   "id": "F31"
+  },
+  {
+   "section": "10",
+   "id": "F32"
+  },
+  {
+   "section": "10",
+   "id": "F33",
+   "note": "also replication labels in all provenance margins written in words"
+  },
+  {
+   "section": "10",
+   "id": "F34"
+  },
+  {
+   "section": "10",
+   "id": "F35"
+  },
+  {
+   "section": "10",
+   "id": "F36"
+  },
+  {
+   "section": "10",
+   "id": "F37"
+  },
+  {
+   "section": "05",
+   "id": "F26",
+   "note": "\\pm -> \u00b1; \"mod- els\" -> \"models\" (2); \"ELM e,l\" marked [sic]"
+  },
+  {
+   "section": "11",
+   "id": "s11-F31",
+   "note": "variable names rendered in words; \"package applicability\" -> \"applicability ... in the evidence base\"; \"rebuilt table\" -> \"audited table\"; \"human-coded\"/\"pipeline-extracted\" replaced per rule 3(c)"
+  },
+  {
+   "section": "07",
+   "id": "F26",
+   "note": "remaining caption process wording (\"extracted data\") replaced and bare keys rendered; other phrases already absent"
+  },
+  {
+   "section": "05",
+   "id": "carry_forward: optional Yang2023self citation",
+   "note": "existing key (cited in s04, s06) added to the few-label sleep-gain sentence"
+  },
+  {
+   "section": "all",
+   "id": "carry_forward: caption process wording",
+   "note": "pipeline extraction / human coding / coding clusters / source sentence / verbatim sentence replaced (s02, s03, s04, s05, s09, s10, s11)"
+  },
+  {
+   "section": "04",
+   "id": "carry_forward: 741 of 1866",
+   "note": "confirmed against figure CSV 8c74332d: 1866 plotted rows (1863 ok + 3 flag_only), 741 other_or_none = 39.71%; no change"
+  }
+ ],
+ "deferred_items_declined": [
+  {
+   "section": "03",
+   "id": "43",
+   "reason": "catalogue-list restructuring needs more than one sentence, and the suggested limitation sentence would be a new, unverified claim (rule 2)"
+  },
+  {
+   "section": "03",
+   "id": "44",
+   "reason": "rebutted in Phase 8; critic says no change required"
+  },
+  {
+   "section": "03",
+   "id": "residual SHOULD_CAVEAT (finding 23, Li2021novel bullet)",
+   "reason": "already resolved: Li2021novel now sits in the split-premium list (93.12% vs 85.40%), not under the engineered-inputs header"
+  },
+  {
+   "section": "04",
+   "id": "F25",
+   "reason": "bibliography key ambiguity (Li2026l), not prose; Phase 9 rule \"do not remap Li2026l\" applies"
+  },
+  {
+   "section": "04",
+   "id": "F27",
+   "reason": "shortening catalogue paragraphs would remove claims and numbers (rule 2) and is more than a one-sentence fix"
+  },
+  {
+   "section": "04",
+   "id": "re-pass SHOULD_CAVEAT (L154, L103)",
+   "reason": "quoted sentences no longer in the text; resolved in Phase 8 round 2"
+  },
+  {
+   "section": "05",
+   "id": "F31",
+   "reason": "counts trace to the figure notebook; changing them would change numbers (rule 2). Record the provenance in Methods (Phase 13)"
+  },
+  {
+   "section": "06",
+   "id": "S06-27",
+   "reason": "already applied as Phase 8 caveat amendment S06-27 (caption now says the plotted values are CHB-MIT scalp)"
+  },
+  {
+   "section": "10",
+   "id": "F38",
+   "reason": "critic: no change required"
+  },
+  {
+   "section": "11",
+   "id": "s11-F34",
+   "reason": "already reconciled in Phase 8 (F34_reconciliation: 125 No / 4 blank or N/M / 27 test); prose and caption agree"
+  }
+ ],
+ "hygiene_checks": {
+  "02": [],
+  "03": [],
+  "04": [],
+  "05": [],
+  "06": [],
+  "07": [],
+  "08": [],
+  "09": [],
+  "10": [],
+  "11": []
+ },
+ "prose_fidelity": {
+  "numbers_removed": {
+   "02": {},
+   "03": {},
+   "04": {},
+   "05": {},
+   "06": {},
+   "07": {},
+   "08": {},
+   "09": {},
+   "10": {},
+   "11": {}
+  },
+  "cite_roles_removed": {
+   "02": {},
+   "03": {},
+   "04": {},
+   "05": {},
+   "06": {},
+   "07": {},
+   "08": {},
+   "09": {},
+   "10": {},
+   "11": {}
+  },
+  "refs_removed": {
+   "02": {},
+   "03": {},
+   "04": {},
+   "05": {},
+   "06": {},
+   "07": {},
+   "08": {},
+   "09": {},
+   "10": {},
+   "11": {}
+  },
+  "note": "no number, cite role or ref was removed; numbers added come only from the coordinator-amended conflict mentions and from years in transition sentences; cite roles added come from bare-key rendering, the conflict mentions and Yang2023self"
+ },
+ "cross_section_duplicate_numbers": [
+  {
+   "key": "Shahi2026eegdash",
+   "sections": [
+    "02",
+    "05"
+   ],
+   "shared_values": [
+    "0.200",
+    "0.331",
+    "0.333"
+   ]
+  },
+  {
+   "key": "Shahi2026eegdash",
+   "sections": [
+    "02",
+    "11"
+   ],
+   "shared_values": [
+    "0.273",
+    "0.325"
+   ]
+  },
+  {
+   "key": "Borra2024speechbrain",
+   "sections": [
+    "02",
+    "04"
+   ],
+   "shared_values": [
+    "14.9",
+    "25.2"
+   ]
+  },
+  {
+   "key": "Borra2024speechbrain",
+   "sections": [
+    "02",
+    "11"
+   ],
+   "shared_values": [
+    "14.9",
+    "25.2"
+   ]
+  },
+  {
+   "key": "Borra2024speechbrain",
+   "sections": [
+    "04",
+    "11"
+   ],
+   "shared_values": [
+    "14.9",
+    "25.2"
+   ]
+  },
+  {
+   "key": "Panchavati2025mentality",
+   "sections": [
+    "02",
+    "05"
+   ],
+   "shared_values": [
+    "0.64",
+    "0.72"
+   ]
+  },
+  {
+   "key": "Aggul2026window",
+   "sections": [
+    "02",
+    "08"
+   ],
+   "shared_values": [
+    "60.98",
+    "95.59"
+   ]
+  },
+  {
+   "key": "Aggul2026window",
+   "sections": [
+    "02",
+    "09"
+   ],
+   "shared_values": [
+    "60.98",
+    "95.59"
+   ]
+  },
+  {
+   "key": "Aggul2026window",
+   "sections": [
+    "08",
+    "09"
+   ],
+   "shared_values": [
+    "0.44",
+    "15.07",
+    "34.61",
+    "60.98",
+    "95.59"
+   ]
+  },
+  {
+   "key": "Chen2026cg",
+   "sections": [
+    "02",
+    "04"
+   ],
+   "shared_values": [
+    "0.7104",
+    "0.8152"
+   ]
+  },
+  {
+   "key": "Bakhtiarvand2026multimodal",
+   "sections": [
+    "02",
+    "05"
+   ],
+   "shared_values": [
+    "0.558",
+    "0.874"
+   ]
+  },
+  {
+   "key": "Bindra2026much",
+   "sections": [
+    "02",
+    "04"
+   ],
+   "shared_values": [
+    "0.547",
+    "0.612"
+   ]
+  },
+  {
+   "key": "Geethapriya2026subject",
+   "sections": [
+    "03",
+    "06"
+   ],
+   "shared_values": [
+    "65.6",
+    "72.7"
+   ]
+  },
+  {
+   "key": "Geethapriya2026subject",
+   "sections": [
+    "03",
+    "08"
+   ],
+   "shared_values": [
+    "24.4",
+    "72.7"
+   ]
+  },
+  {
+   "key": "Geethapriya2026subject",
+   "sections": [
+    "06",
+    "08"
+   ],
+   "shared_values": [
+    "2.5",
+    "72.7"
+   ]
+  },
+  {
+   "key": "Geethapriya2026subject",
+   "sections": [
+    "06",
+    "09"
+   ],
+   "shared_values": [
+    "65.6",
+    "90.0"
+   ]
+  },
+  {
+   "key": "Geethapriya2026subject",
+   "sections": [
+    "08",
+    "10"
+   ],
+   "shared_values": [
+    "72.7",
+    "75.2"
+   ]
+  },
+  {
+   "key": "Choi2026unified",
+   "sections": [
+    "03",
+    "04"
+   ],
+   "shared_values": [
+    "47.38",
+    "63.15",
+    "71.00"
+   ]
+  },
+  {
+   "key": "Liu2025channel",
+   "sections": [
+    "03",
+    "09"
+   ],
+   "shared_values": [
+    "72.50",
+    "80.21"
+   ]
+  },
+  {
+   "key": "Pandilova2026participant",
+   "sections": [
+    "03",
+    "08"
+   ],
+   "shared_values": [
+    "0.455",
+    "0.565"
+   ]
+  },
+  {
+   "key": "Yue2025augmenting",
+   "sections": [
+    "03",
+    "04"
+   ],
+   "shared_values": [
+    "11.06",
+    "21.39"
+   ]
+  },
+  {
+   "key": "Tegon2026femba",
+   "sections": [
+    "04",
+    "05"
+   ],
+   "shared_values": [
+    "0.863",
+    "0.893"
+   ]
+  },
+  {
+   "key": "Tegon2026femba",
+   "sections": [
+    "04",
+    "06"
+   ],
+   "shared_values": [
+    "0.863",
+    "0.893"
+   ]
+  },
+  {
+   "key": "Tegon2026femba",
+   "sections": [
+    "05",
+    "06"
+   ],
+   "shared_values": [
+    "0.863",
+    "0.893"
+   ]
+  },
+  {
+   "key": "Li2026crossa",
+   "sections": [
+    "04",
+    "05"
+   ],
+   "shared_values": [
+    "2.5",
+    "62.6"
+   ]
+  },
+  {
+   "key": "Chen2024eegformer",
+   "sections": [
+    "05",
+    "06"
+   ],
+   "shared_values": [
+    "14.1",
+    "15.8"
+   ]
+  },
+  {
+   "key": "Zhang2026eegd",
+   "sections": [
+    "05",
+    "07"
+   ],
+   "shared_values": [
+    "53.7",
+    "66.9",
+    "83.7"
+   ]
+  },
+  {
+   "key": "Feldick2026training",
+   "sections": [
+    "05",
+    "11"
+   ],
+   "shared_values": [
+    "79.7",
+    "89.4",
+    "94.8"
+   ]
+  },
+  {
+   "key": "Behboodi2025leveraging",
+   "sections": [
+    "05",
+    "07"
+   ],
+   "shared_values": [
+    "66.2",
+    "68.8"
+   ]
+  },
+  {
+   "key": "Brookshire2024data",
+   "sections": [
+    "06",
+    "11"
+   ],
+   "shared_values": [
+    "53.0",
+    "99.8"
+   ]
+  },
+  {
+   "key": "Tegenaw2026generalization",
+   "sections": [
+    "06",
+    "11"
+   ],
+   "shared_values": [
+    "16.7",
+    "31.7"
+   ]
+  },
+  {
+   "key": "Johny2026large",
+   "sections": [
+    "06",
+    "09"
+   ],
+   "shared_values": [
+    "0.01",
+    "0.6"
+   ]
+  },
+  {
+   "key": "Muhaimin2026riemannian",
+   "sections": [
+    "07",
+    "09"
+   ],
+   "shared_values": [
+    "15.6",
+    "9.9"
+   ]
+  },
+  {
+   "key": "Huang2026sattc",
+   "sections": [
+    "07",
+    "09"
+   ],
+   "shared_values": [
+    "13.7",
+    "9.2"
+   ]
+  }
+ ],
+ "lin2026identity": "no sentence citing it was added or extended; the only change is provenance-margin formatting (location tag, replication label) in s09",
+ "derakhshesh2026cueless_cited": false,
+ "edit_count": 381
+}

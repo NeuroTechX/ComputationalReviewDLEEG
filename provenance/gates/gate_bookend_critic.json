@@ -1,0 +1,85 @@
+{
+ "phase": 12,
+ "status": "PASS",
+ "critic_writer_separation": {
+  "introduction": {
+   "critic": "12180230-80c0-4de5-83c8-2487f73845a2",
+   "writer": "88e710fb-70d2-4da5-84bf-308b7e73e544"
+  },
+  "conclusion_abstract_frontmatter": {
+   "critic": "07aba44b-f5a9-4ad6-9c20-330eb341d701",
+   "writers": [
+    "34855c97-4431-42e3-ab4f-0f17fb095651",
+    "88e710fb-70d2-4da5-84bf-308b7e73e544"
+   ]
+  }
+ },
+ "per_section": {
+  "introduction": {
+   "round1": {
+    "must_fix": 5,
+    "should_caveat": 13,
+    "minor": 10,
+    "novel_pairs_checked": 39,
+    "findings": "a5840a8a-7168-4685-a3bc-2797175dc7f8"
+   },
+   "verification": {
+    "must_fix": 0,
+    "minor": 2,
+    "rebuttals_accepted": 3,
+    "novel_pairs_checked": 44,
+    "report": "17253353-3f3a-4950-8af8-7d41e8cf3913"
+   },
+   "must_fix_open": 0,
+   "final_md": "c0e26801-2a63-4154-9533-6a48ef3deb45"
+  },
+  "conclusion": {
+   "round1": {
+    "must_fix": 7,
+    "should_caveat": 10,
+    "minor": 11,
+    "novel_pairs_checked": 87,
+    "findings": "84228cc8-0d9f-4857-a90f-fce4111b7115",
+    "note": "7 MUST_FIX include 2 abstract/frontmatter items"
+   },
+   "verification": {
+    "must_fix_new": 1,
+    "minor": 4,
+    "novel_pairs_checked": 39,
+    "report": "8007a884-ad38-4a56-afa3-45e583ec84b6"
+   },
+   "round2_fix": "critic-supplied wording applied verbatim by writer (Chen2026benchmarking -> EEG-Arena; figure data corrected); verified mechanically",
+   "must_fix_open": 0,
+   "final_md": "025863c9-ce54-4146-b057-bacaa7259dc1"
+  },
+  "abstract": {
+   "final": "9d6b8696-77c3-42b0-83c0-69ae5c14896e",
+   "words": 389
+  },
+  "frontmatter": {
+   "final": "21f8fcf3-b4bc-481f-8031-7128bda017b6"
+  }
+ },
+ "total_must_fix_open": 0,
+ "master_check_novel_keys": [],
+ "evidence_conflict_boxes_document": 70,
+ "unresolved_refs_document": [],
+ "body_edits_during_phase12": {
+  "section_02": "281dc6ad (Banville2026neuralbench rating aligned to section 04)",
+  "section_04": "1bad6ff1 (Chen2026benchmarking tag EEG-Arena)"
+ },
+ "documented_caveat_amendments": [
+  "s12 Li2026corpus caveat: removed \"abstract was unavailable for audit\"; added recipe qualification",
+  "s12 evaluation-ladder caveat: \"(rung 4)\" removed after renumbering",
+  "s12 Mantegna2026pnpl caveat author replaced",
+  "s12 Li2026disciplined row removed"
+ ],
+ "corrections": [
+  "citation_key_map DOI count is 2033 (not 2036 as earlier coordinator messages stated)"
+ ],
+ "critic_deviations": [
+  "critics re-checked changed passages only in verification rounds",
+  "some novel pairs checked against abstracts only (Engemann2022reusable; Han2026configurable)",
+  "inherited/novel classification by sentence-level judgement"
+ ]
+}

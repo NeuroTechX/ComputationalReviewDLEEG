@@ -1,0 +1,120 @@
+{
+  "phase": 13,
+  "gate": "pass",
+  "methods_artifact_id": "c738b485-7eb9-4dd5-81e5-f2da5fdb2283",
+  "methods_artifact": "6d9f2c58-cc0c-4822-8e00-114da631a75e",
+  "subsection_count": 8,
+  "subsections_present": {
+    "M.1": true,
+    "M.2": true,
+    "M.3": true,
+    "M.4": true,
+    "M.5": true,
+    "M.6": true,
+    "M.7": true,
+    "M.8": true
+  },
+  "pipeline_skills_table_rows": 21,
+  "pipeline_skills_table_source": "8c74589b-e6b7-4576-aa9b-9c21f5ebc7cd (generated from skills/*.md at template commit; reproduced unedited)",
+  "reproducibility_statement_present": true,
+  "limitations_present": true,
+  "snapshot_label_present": true,
+  "pending_refresh_placeholder_present": true,
+  "stale_phrasings_found": [],
+  "forbidden_lexicon_hits": 0,
+  "forbidden_lexicon_scan": {
+    "scope": "Methods.md source, case-insensitive substring, all lines except the programmatically generated Pipeline Skills table (scoped exclusion: file names and first-line descriptions reproduced unedited)",
+    "raw_hits_including_skills_table": 5,
+    "raw_hits_terms": {
+      "orchestrator": 3,
+      "scaffold": 2
+    },
+    "included_verbatim_request_note": "the {include} of provenance/review_request.md (verbatim user prompt) renders orchestrator x2 and sub-agent x1; user text, not edited"
+  },
+  "headings_with_en_em_dash": 0,
+  "headings_with_manual_numbers": 0,
+  "labels": [
+    "sec-methods",
+    "sec-methods-review-request",
+    "sec-methods-search",
+    "sec-methods-inclusion",
+    "sec-methods-retrieval",
+    "sec-methods-extraction",
+    "sec-methods-citation-verification",
+    "sec-methods-pipeline",
+    "sec-methods-figures",
+    "sec-methods-skills",
+    "sec-methods-reproducibility",
+    "sec-methods-limitations"
+  ],
+  "figure_name": "fig-methods-pipeline",
+  "cite_keys_used": [
+    "Banville2026neuralbench",
+    "Chen2026benchmarking",
+    "Engemann2022reusable",
+    "Han2026configurable",
+    "Mafi2022high",
+    "Nguyen2026lightweight",
+    "Roy2019deep",
+    "Wang2024cbramod"
+  ],
+  "cite_keys_outside_master_list": [],
+  "model_id": "claude-opus-5-5",
+  "pipeline_version": "30",
+  "template_commit": "d31b516274c64705b8e95c23ef587766fa928ea7",
+  "template_tag": null,
+  "snapshot": {
+    "snapshot_phase": 13,
+    "snapshot_at": "2026-12-06T04:01:02.230834+00:00",
+    "total_frames": 135,
+    "wall_clock_hours_at_draft_time": 213.1,
+    "phases_completed_at_draft_time": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ]
+  },
+  "outputs": {
+    "pipeline_metrics_json": "370db9f2-cec0-40c9-bcf5-8bf6055edfb7",
+    "figure_png": "8be6b842-be2d-4cb3-8b97-e45d282f1f53",
+    "notebook_executed": "ff706e56-4220-4909-97f2-f1eb4a65003b",
+    "myst_toolchain_versions": "6d526b80-973b-4406-85f8-b4d437b1ba0a"
+  },
+  "myst_test_build": "mystmd 1.13.0 under node 22.23.5: content/Methods.md built with 0 warnings; include rendered; 8/8 citations resolved; site stage exited on sandbox uv_interface_addresses (known)",
+  "myst_toolchain_captured": {
+    "myst_env": {
+      "node": "v26.13.1",
+      "npm": "11.20.0",
+      "myst": "v1.13.0"
+    },
+    "node22_env": {
+      "node": "v22.23.5",
+      "npm": "10.9.9",
+      "myst_cjs": "v1.13.0"
+    }
+  },
+  "not_recorded": [
+    "Per-phase child-frame counts for Phase 2 (ledger child_ids empty); only 48 of 134 child frames are itemised by phase in the ledger",
+    "Number of results returned per individual query (pass-level records-examined counts are logged; per-query hit counts only in some logs)",
+    "Complete count of papers excluded because neither full text nor abstract could be retrieved (only EEGDINO and EEGPT named in run conditions)",
+    "Per-source retrieval success rates (attempts vs successes); only the route of successful full-text findings is recorded",
+    "Phase 8 and Phase 12 gate artifact ids in the ledger (ledger records file names; ids taken from coordinator inputs 4e4b3fcf / 23aeeaeb)",
+    "Full-text re-verification for clusters 01-06 at 2V round 4 (actor text_access labels used)",
+    "Phases 13-21 metrics (pending refresh at Phase 20a)"
+  ],
+  "notes": [
+    "Paper count discrepancy: manifest 2,717 vs validator report D 2,721 (cluster_05 237 vs 241); both stated in text",
+    "Coordinator described the Notice-of-Removal work as a conference paper; its DOI prefix 10.1109/tbiom is an IEEE journal; text says \"one withdrawn paper\"",
+    "Search-failure category counts and per-database pass counts are keyword classifications (approximate), labelled as such in text"
+  ],
+  "written_utc": "2026-12-06T04:16:01.788715+00:00"
+}

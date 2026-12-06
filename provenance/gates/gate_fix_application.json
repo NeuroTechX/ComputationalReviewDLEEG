@@ -1,0 +1,69 @@
+{
+ "phase": 19,
+ "status": "applied",
+ "n_text_diffs": 412,
+ "by_track": {
+  "TextA": 82,
+  "TextB": 114,
+  "TextC": 115,
+  "null": 3,
+  "Figures": 63,
+  "Aggregates": 35
+ },
+ "bib_fixes": [
+  {
+   "cite_key": "Kartic2026interpretability",
+   "diff": "B115"
+  }
+ ],
+ "figure_assets_installed": 114,
+ "coordinator_diffs": [
+  "C001",
+  "C002",
+  "C003"
+ ],
+ "coordinator_rulings": "ac4ff5ce-acad-4627-84d0-ab2ec9bfaf5e",
+ "integrity": {
+  "all_old_text_unique_and_applied": true,
+  "overlaps": 0,
+  "cite_keys_missing_from_bib": 0,
+  "keys_dropped_from_prose": [
+   "Awais2024graphical",
+   "Song2022eeg"
+  ],
+  "orphan_policy": "bib = prose citations ∪ evidence-database keys; dropped keys remain in evidence JSON, so retained (0 orphans under this convention)",
+  "citation_occurrences": 4549,
+  "unique_cited_keys": 1785,
+  "cleanup_audit_new_hits": {
+   "prose_excluding_code_fences": 0,
+   "including_embedded_code": 8,
+   "embedded_code_hits": [
+    "04_architectures.md:  rows kept:', int((fwd.phase6_row_status == 'flag_only').sum()))\nfwd.loc[fwd['corrected_fa",
+    "04_architectures.md: g_only').sum()))\nfwd.loc[fwd['corrected_families_str'].notna(), 'families_str'] = fwd['cor",
+    "05_foundation_models.md: ad_csv(CONC)\nfor i in df.index[df['corrected_verdict'].notna()]:  # verified per-paper cor",
+    "05_foundation_models.md: i, 'corrected_verdict']\ncc.loc[cc['corrected_verdict'].notna(), 'verdict_this_table'] = cc",
+    "11_reproducibility.md: unique(), 'works ->', r.loc[restore, 'verdict'].value_counts().to_dict())\ncorr = r['correc",
+    "11_reproducibility.md: 'works ->', r.loc[restore, 'verdict'].value_counts().to_dict())\ncorr = r['corrected_verdic",
+    "11_reproducibility.md: alue_counts().to_dict())\ncorr = r['corrected_verdict'].notna()  # verified per-paper corre",
+    "11_reproducibility.md: verdict']\nprint('verdict corrections applied:', int(corr.sum()), 'rows')\nr = r[~r['cite_ke"
+   ],
+   "note": "code hits are empty-argument method calls '()' (e.g. .sum(), .notna()) in embedded figure code matched by the '( )' pattern; not prose defects. Recomputed after process-wording scrub on final text."
+  },
+  "process_wording_scrubbed": [
+   "# Phase 18 comments in 3 embedded code blocks + 6 notebook/.py files",
+   "fix-id print in sec11 notebook"
+  ],
+  "myst_build": "16 pages, 0 stop-sign lines, 0 citation/xref/image/directive warnings; site-server stage sandbox error only"
+ },
+ "evidence_passage_match": {
+  "matched": 308,
+  "low_overlap": 38,
+  "no_cached_text": 21,
+  "no_passage": 10,
+  "note": "heuristic 6-gram overlap of quoted evidence with cached full text of the fix cite keys; low-overlap cases are mostly verifier-issue paraphrases, Roy data-items table counts, or abstract-only sources"
+ },
+ "deviations": [
+  "Notebooks executed in-process (no Jupyter kernel in sandbox)",
+  "aggregate figures updated in a follow-up step (Phase 18b) after text fixes changed 20 checklist/architecture codes"
+ ]
+}
