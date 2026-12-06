@@ -16,7 +16,7 @@
     "png_magic": "38/38 pass",
     "bib_has_entries": "1/1 pass",
     "content_md_first_line": "16/16 pass (heading, front matter, or MyST label followed by heading)",
-    "tex": "no .tex files in tree"
+    "tex": "no manuscript .tex; latex/template/template.tex is the unchanged upstream template from the base commit"
   },
   "pre_push_checks": {
     "myst_build_html": "16 pages, 0 errors (site-server stage blocked by sandbox network-interface query)",
@@ -35,5 +35,18 @@
     "methods_artifact": "d726a165-7c06-42f6-92d2-14a5d87c71b6",
     "note": "'All 21 pipeline phases completed' added only after Phase 21 completes"
   },
-  "gate": "pass"
+  "gate": "pass",
+  "fix_commits": [
+    {
+      "commit": "cc27a78d0e402900b7bd88de74d22dcbe2ccbf56",
+      "reason": "20V round 1: PLUGIN_DIRECTIVES_INVOKED (authorship-tables never invoked) -> added :::{authorship-tables} to 00_frontmatter.md; front matter cited-work counts 1787 -> 1785 after Phase 18; Methods Phase 9 sentence notes 1,785 after fixes"
+    }
+  ],
+  "validation": {
+    "20V_round1": {
+      "gate": "fail",
+      "artifact": "731bd26e-e5c6-4ae4-acaa-e8fda4bfc000",
+      "failure": "PLUGIN_DIRECTIVES_INVOKED"
+    }
+  }
 }
