@@ -380,7 +380,7 @@ Each cluster produced one evidence file holding findings (claim, verbatim claim 
 | No duplicate DOI | 1,981 | 0 | 0 |
 | Cited keys present in bibliography | 1,779 | 0 | 0 |
 
-The unverifiable entry, {cite:t}`Mafi2022high`, has an empty author list in CrossRef, so its authors were taken from OpenAlex. At Phase 9 the 202 entries not yet cited were attributed to the unwritten Introduction and Conclusion; the bookend sections added no new works, and the review cites 1,787 distinct works. A test build with mystmd 1.13 confirmed that the 12 corrected DOI fields render as complete `https://doi.org/` links.
+The unverifiable entry, {cite:t}`Mafi2022high`, has an empty author list in CrossRef, so its authors were taken from OpenAlex. At Phase 9 the 202 entries not yet cited were attributed to the unwritten Introduction and Conclusion; the bookend sections added no new works, and the review cited 1,787 distinct works (1,785 after two works were dropped from the text in Phase 18). A test build with mystmd 1.13 confirmed that the 12 corrected DOI fields render as complete `https://doi.org/` links.
 
 **Claim-level checks during writing.** Before citation-triple verification, citation accuracy was checked by section critics (Phase 8) and bookend critics (Phase 12) against the curated evidence files, the stored source sentences and abstracts (available for 1,872 of 2,008 DOIs). Phase 8 closed 129 first-pass MUST_FIX items, 7 raised at re-pass and 1 raised at verification, with none open. Phase 12 closed 12 first-round and 1 verification MUST_FIX items, with none open, and found no work cited in the Introduction or Conclusion that is absent from the body.
 
