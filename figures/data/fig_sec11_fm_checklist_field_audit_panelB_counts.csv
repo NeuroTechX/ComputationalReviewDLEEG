@@ -1,0 +1,7 @@
+item,scored,reported,not_reported,contradicted,disputed,not_applicable,share_reported,population
+subject_identity_confound,369,33,323,13,47,0,0.089,FM-claim works
+release_status,354,75,279,0,61,1,0.212,FM-claim works
+split_protocol_match,334,150,163,21,82,0,0.449,FM-claim works
+subject_identity_confound,530,56,458,16,49,0,0.106,all works
+release_status,512,97,415,0,63,4,0.189,all works
+split_protocol_match,492,197,266,29,84,3,0.4,all works

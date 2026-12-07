@@ -1,0 +1,3052 @@
+{
+ "gate": "pass",
+ "phase": 7,
+ "phase_name": "7V Section Drafts validation",
+ "pipeline": "Expert Review Pipeline v30",
+ "review": "Deep Learning for EEG Analysis, 2019-2026",
+ "date": "2026-12-05",
+ "validator_role": "independent validator (no edits to sections)",
+ "skills_applied": [
+  "comprev-myst-validator (111fcbc1) \u2014 Phase 7V checks + always-on per-file checks",
+  "comprev-section-writing (ac7be766) \u2014 coordinator compliance list and MyST format validation 1-9"
+ ],
+ "gate_passed": true,
+ "verdict_summary": "FAIL on a small residual list: NO_BARE_AUTHOR_NAMES in 02/07/10 (23 non-exempt mentions on 12 lines), 3 non-vanilla IPython.display imports in sec4 notebooks, and a skill conflict on DIRECTIVE_WHITELIST (margin/table/list-table) needing a coordinator ruling. All other coordinator checks (a-g) pass for all ten sections: 31/31 scaffold figures with PNG+py+notebook, 112/112 mandatory caveats present, word count >=80% (body prose alone), density >=4.69 (strict), >=5 Evidence Conflict admonitions per section, every cite key in its package and in citation_key_map v2, no scratchpad or forbidden-sense lexicon. shared_style union merge is NOT conflict-free (check h).",
+ "deferred_checks": [
+  "ZERO_CITATION_ERRORS (references.bib built at Phase 9; re-run at 14V)",
+  "BIBLIOGRAPHY_PATH_MATCHES_MYSTYML (Phase 14V)"
+ ],
+ "inputs": {
+  "manifest": "59f4142c",
+  "scaffold": "9de432c2",
+  "phase6_gate": "47b96c5d",
+  "citation_key_map": "fcfe3153 (v2)",
+  "author_name_table": "270fe551 (v2)",
+  "shared_style_base": "e18e9530",
+  "repository": "https://github.com/NeuroTechX/ComputationalReviewDLEEG @ d31b516274c64705b8e95c23ef587766fa928ea7 (shallow clone; nothing pushed)",
+  "section_md_version_ids": {
+   "02_datasets_evaluation.md": "808e1519-0fd2-464e-8d40-8c77bf0d4bbe",
+   "03_input_representations.md": "db79116d-265b-4dbc-8fd0-7c41d44cc2c8",
+   "04_architectures.md": "d9508d68-797d-4a73-b0c1-9b338fd70e0f",
+   "05_foundation_models.md": "a2943285-25f3-44a1-8bba-b3c863816ed3",
+   "06_clinical_applications.md": "7b72657d-9298-4ffe-9490-0cb9f6c19014",
+   "07_brain_computer_interfaces.md": "35047721-06a9-4751-9b9e-1d1f73492f7a",
+   "08_cognitive_affective.md": "bc04b2bb-a4a3-4412-b8b8-ef85e9c7e590",
+   "09_transfer_generalisation.md": "cab918f6-d140-4415-9ff5-b5b0ac141d8d",
+   "10_interpretability.md": "c1d2b240-6d78-42ef-8d87-065746b3cded",
+   "11_reproducibility.md": "103ccfbf-dcc8-437b-bc88-2036767dfc9e"
+  },
+  "evidence_package_vids": {
+   "section_02": "23e4d483-5317-42c7-8e47-0a688f384bf1",
+   "section_03": "a2c3c3af-52f2-43ab-88ab-68d1db3982b7",
+   "section_04": "0b47a82c-b477-489c-aa17-0a2bff6446d0",
+   "section_05": "bb8987ec-57ca-40f3-8c01-cdce04f04191",
+   "section_06": "5e910e72-e4fa-425e-8275-321ec0972c35",
+   "section_07": "7bee3b33-e440-4a2b-a919-1b7fd2e54aa0",
+   "section_08": "ca89632a-f7d2-4729-9090-fa24c38c902d",
+   "section_09": "b87d35fb-5c2a-4298-a99e-8ea6ca4c5d02",
+   "section_10": "b3a8b41e-81d0-4160-8643-bb3da5c1437c",
+   "section_11": "830a9382-58aa-4380-9e36-b4e4517669fb"
+  }
+ },
+ "staging": {
+  "content": "10 section .md copied to content/; myst.yml toc: 10 entries inserted after content/01_introduction.md",
+  "figures": "31 PNGs to figures/; 31 .py, 31 .ipynb, data CSVs to figures/notebooks/",
+  "shared_style": "no single copy serves all notebooks; staged base e18e9530 is not imported by the build; per-section copies evaluated individually",
+  "artifact_naming_note": "For 8 section-06 and 2 section-11 version ids, host.artifact_path returns a storage file carrying an earlier version's filename (e.g. vid 0d4321ce -> v10e635db_fig_sec6_seizure_scoring_protocol.png). Staged by manifest artifact_filename instead. The Phase 14 assembler must do the same, or section 6 figures fail to resolve.",
+  "helper_collision": "build_nb.py differs between section_06 (b7aadd97) and section_09 (e0982d91); staged as build_nb_06.py / build_nb_09.py (helpers, not figure code)"
+ },
+ "tool_probe": {
+  "captured": [
+   "which node: /home/mhough/.claude-science/conda/envs/myst/bin/node",
+   "which npm: /home/mhough/.claude-science/conda/envs/myst/bin/npm",
+   "which myst: /home/mhough/.claude-science/conda/envs/myst/bin/myst",
+   "node: v26.13.1",
+   "npm: 11.20.0",
+   "myst: v1.13.0",
+   "node(node22 env): /home/mhough/.claude-science/conda/envs/node22/bin/node v22.23.5",
+   "myst via node22: v1.13.0"
+  ],
+  "node26_failure": "myst build --html in env 'myst' (node v26.13.1) crashed: 'Error: The `onCancel` handler was attached after the promise settled.' at the book-theme template query (first run also blocked by allowlist for api.mystmd.org, which was then granted).",
+  "node22_run": "same myst.cjs v1.13.0 run with node v22.23.5 (conda env 'node22'); content stage 'Built 15 pages'; process then exit=1 on sandbox error 'uv_interface_addresses returned Unknown system error 1' in the site-server stage, after all content and images were processed.",
+  "network": "api.mystmd.org granted during this phase; github.com template zip reachable"
+ },
+ "build_result": {
+  "command": "node <myst env>/mystmd_py/myst.cjs build --html (myst v1.13.0, node 22.23.5)",
+  "exit_code": 1,
+  "exit_cause": "sandbox uv_interface_addresses after content build",
+  "pages_built": 15,
+  "myst_errors": 3,
+  "myst_warnings": 3664,
+  "citation_link_warnings": 3636,
+  "citation_link_warnings_equal_parsed_key_occurrences": true,
+  "errors_non_citation": [
+   "\u26d4\ufe0f myst.yml 'corresponding' must include email for corresponding author (at myst.yml#config.project.contributors.1)",
+   "\u26d4\ufe0f content/references.bib Error reading file: Error: This format is not supported or recognized",
+   "\u26d4\ufe0f content/references.bib Error reading file: Error: This format is not supported or recognized"
+  ],
+  "warnings_non_citation_non_config": [
+   "\u26a0\ufe0f  content/02_datasets_evaluation.md Cross reference target was not found: sec-intro-baseline-to-foundation-models",
+   "\u26a0\ufe0f  content/02_datasets_evaluation.md Cross reference target was not found: sec-intro-baseline-to-foundation-models",
+   "\u26a0\ufe0f  content/02_datasets_evaluation.md Cross reference target was not found: sec-intro-baseline-to-foundation-models",
+   "\u26a0\ufe0f  content/02_datasets_evaluation.md Cross reference target was not found: sec-conclusion-recommendations",
+   "\u26a0\ufe0f  content/02_datasets_evaluation.md Cross reference target was not found: fig-sec12-evaluation-ladder",
+   "\u26a0\ufe0f  content/02_datasets_evaluation.md Cross reference text is empty for <undefined>",
+   "\u26a0\ufe0f  content/02_datasets_evaluation.md Cross reference text is empty for <undefined>",
+   "\u26a0\ufe0f  content/02_datasets_evaluation.md Cross reference text is empty for <undefined>",
+   "\u26a0\ufe0f  content/02_datasets_evaluation.md Cross reference text is empty for <undefined>",
+   "\u26a0\ufe0f  content/02_datasets_evaluation.md Cross reference text is empty for <undefined>",
+   "\u26a0\ufe0f  content/09_transfer_generalisation.md Cross reference target was not found: sec-conclusion-recommendations",
+   "\u26a0\ufe0f  content/09_transfer_generalisation.md Cross reference text is empty for <undefined>",
+   "\u26a0\ufe0f  content/11_reproducibility.md Cross reference target was not found: sec-intro-baseline-to-foundation-models",
+   "\u26a0\ufe0f  content/11_reproducibility.md Cross reference target was not found: sec-conclusion-recommendations",
+   "\u26a0\ufe0f  content/11_reproducibility.md Cross reference text is empty for <undefined>",
+   "\u26a0\ufe0f  content/11_reproducibility.md Cross reference text is empty for <undefined>"
+  ],
+  "warnings_myst_yml_config": [
+   "\u26a0\ufe0f  myst.yml 'contributors.0' extra key ignored: first_name (at myst.yml#config.project)",
+   "\u26a0\ufe0f  myst.yml 'contributors.0' extra key ignored: career_stage (at myst.yml#config.project)",
+   "\u26a0\ufe0f  myst.yml 'contributors.0' extra key ignored: is_ai_tool (at myst.yml#config.project)",
+   "\u26a0\ufe0f  myst.yml 'contributors.0' extra key ignored: credit_levels (at myst.yml#config.project)",
+   "\u26a0\ufe0f  myst.yml 'contributors.0' extra key ignored: section_contributions (at myst.yml#config.project)",
+   "\u26a0\ufe0f  myst.yml 'contributors.0' No given name for name 'Claude' - if this is intended, you may define 'name' explicitly as an object (at myst.yml#config.project)",
+   "\u26a0\ufe0f  myst.yml 'contributors.1' extra key ignored: first_name (at myst.yml#config.project)",
+   "\u26a0\ufe0f  myst.yml 'contributors.1' extra key ignored: last_name (at myst.yml#config.project)",
+   "\u26a0\ufe0f  myst.yml 'contributors.1' extra key ignored: career_stage (at myst.yml#config.project)",
+   "\u26a0\ufe0f  myst.yml 'contributors.1' extra key ignored: is_ai_tool (at myst.yml#config.project)",
+   "\u26a0\ufe0f  myst.yml 'contributors.1' extra key ignored: credit_levels (at myst.yml#config.project)",
+   "\u26a0\ufe0f  myst.yml 'contributors.1' extra key ignored: section_contributions (at myst.yml#config.project)"
+  ],
+  "image_errors": 0,
+  "figure_images_in_built_site": 31,
+  "duplicate_label_messages": 0,
+  "unresolved_xref_targets": {
+   "sec-intro-baseline-to-foundation-models": [
+    "02_datasets_evaluation.md:4",
+    "02_datasets_evaluation.md:21",
+    "02_datasets_evaluation.md:221",
+    "11_reproducibility.md:4"
+   ],
+   "sec-conclusion-recommendations": [
+    "02_datasets_evaluation.md:228",
+    "09_transfer_generalisation.md:317",
+    "11_reproducibility.md:275"
+   ],
+   "fig-sec12-evaluation-ladder": [
+    "02_datasets_evaluation.md:228"
+   ]
+  },
+  "unresolved_xref_note": "All 8 'target not found' warnings are section-1/section-12 targets (sections not yet drafted); fig-sec12-evaluation-ladder is a scaffold figure of section 12. The 8 'Cross reference text is empty for <undefined>' warnings are the same 8 references. Not failing at 7V.",
+  "build_log_artifact": "phase7V_myst_build.log"
+ },
+ "per_file_results": {
+  "02_datasets_evaluation.md": {
+   "section_id": "section_02",
+   "md_version_id": "808e1519-0fd2-464e-8d40-8c77bf0d4bbe",
+   "evidence_package_vid": "23e4d483-5317-42c7-8e47-0a688f384bf1",
+   "SECTION_LABEL_LINE1": "pass",
+   "NO_LABEL_DIRECTIVE": "pass",
+   "NO_DUPLICATE_NAME": "pass",
+   "NO_ICON_COLOR": "n/a",
+   "FIGURE_DROPDOWN_MATCH": "n/a",
+   "dropdowns_present": 0,
+   "FIGURE_HAS_IMAGE_PATH": "pass",
+   "NO_PROCESS_LANGUAGE": "pass",
+   "NO_WRITER_SCRATCHPAD": "pass",
+   "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+   "MYST_FORMAT_MALFORMED (writing-skill regexes: cite, ({ref, ({numref, fig:sec, LaTeX cite)": "pass",
+   "DOUBLE_BACKTICKS": "pass",
+   "HARDCODED_SECTION_NUMBERS": "pass",
+   "MANUAL_HEADING_NUMBER": "pass",
+   "CAPTION_BOLD_TITLE": "pass",
+   "MANUAL_FIGURE_NUMBER_IN_CAPTION": "pass",
+   "ARTIFACT_MARKERS": "pass",
+   "DIRECTIVE_WHITELIST_VIOLATION": "fail",
+   "directive_kinds": {
+    "figure": 3,
+    "margin": 6,
+    "admonition": 5
+   },
+   "non_whitelisted_directives": [
+    "02_datasets_evaluation.md:42:margin",
+    "02_datasets_evaluation.md:96:margin",
+    "02_datasets_evaluation.md:128:margin",
+    "02_datasets_evaluation.md:137:margin",
+    "02_datasets_evaluation.md:178:margin",
+    "02_datasets_evaluation.md:196:margin"
+   ],
+   "forbidden_directives_or_role_misinvocation": [],
+   "CITE_KEYS_EXIST": "pass",
+   "CITE_KEYS_EXIST_basis": "citation_key_map v2 fcfe3153 (references.bib not built until Phase 9)",
+   "NO_BARE_AUTHOR_NAMES": "fail",
+   "bare_author_hits": [
+    {
+     "line": 106,
+     "phrase": "Aktar et al.",
+     "location": "figure",
+     "keys_cited_same_block": [
+      "Aktar2025balancing"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 106,
+     "phrase": "Tejesh et al.",
+     "location": "figure",
+     "keys_cited_same_block": [
+      "Tejesh2026sliding"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 106,
+     "phrase": "Tejesh et al.",
+     "location": "figure",
+     "keys_cited_same_block": [
+      "Tejesh2026sliding"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 106,
+     "phrase": "Li et al.",
+     "location": "figure",
+     "keys_cited_same_block": [
+      "Li2026adaptive"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 106,
+     "phrase": "Chen et al.",
+     "location": "figure",
+     "keys_cited_same_block": [
+      "Chen2025meta"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 138,
+     "phrase": "Wu et al.",
+     "location": "margin",
+     "keys_cited_same_block": [],
+     "exempt": "verbatim quoted source sentence inside a Provenance margin"
+    }
+   ],
+   "FORBIDDEN_LEXICON": "pass",
+   "forbidden_lexicon_hits_all_scoped_excluded": [
+    {
+     "line": 230,
+     "term": "prediction error"
+    }
+   ],
+   "FIGURE_WIDTH_DECLARED": "pass",
+   "a_SCAFFOLD_FIGURES_PRODUCED": "pass",
+   "a_NOTEBOOK_IMPORTS_VANILLA": "pass",
+   "a_notebooks": [
+    {
+     "figure": "fig-sec2-benchmark-infrastructure-timeline",
+     "png": "fig_sec2_benchmark_infrastructure_timeline.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "shared_style"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "apply_style",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec2-split-protocol-prevalence",
+     "png": "fig_sec2_split_protocol_prevalence.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "shared_style"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "apply_style",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec2-bciciv2a-accuracy-by-split",
+     "png": "fig_sec2_bciciv2a_accuracy_by_split.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "shared_style"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "SPLIT_COLORS",
+      "apply_style",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    }
+   ],
+   "b_CAPTION_CAVEATS": "pass",
+   "b_caveats_checked": 9,
+   "b_caveats_missing": [],
+   "c_WORD_COUNT": "pass",
+   "c_words": {
+    "target": 8000,
+    "body_prose": 8221,
+    "body_prose_pct_of_target": 102.8,
+    "total_incl_captions_admonitions_margins_tables": 9715,
+    "breakdown": {
+     "body_prose": 8221,
+     "headings": 0,
+     "pipe_tables": 0,
+     "in_figure": 695,
+     "in_margin": 242,
+     "in_admonition": 557,
+     "total": 9715,
+     "body_plus_admonitions": 8778
+    },
+    "writer_reported": 9737
+   },
+   "d_CITATION_DENSITY": "pass",
+   "d_density": {
+    "substantial_paragraphs": 46,
+    "keys_in_substantial": 305,
+    "cpp_strict": 6.63,
+    "keys_in_all_body_paragraphs": 334,
+    "cpp_lenient": 7.26,
+    "prose_paragraphs_all": 62,
+    "substantial_with_zero_cites": [
+     8,
+     16,
+     149
+    ],
+    "writer_reported": 7.24
+   },
+   "e_EVIDENCE_CONFLICT_ADMONITIONS": "pass",
+   "e_n_evidence_conflicts": 5,
+   "f_CITE_KEYS_IN_PACKAGE": "pass",
+   "f_unique_keys": 226,
+   "f_key_occurrences": 369,
+   "f_keys_outside_package": [],
+   "f_Roy2019deep_cited": false,
+   "g_NO_WRITER_SCRATCHPAD": "pass",
+   "opening_refs_previous_section": true,
+   "closing_refs_next_section": true,
+   "min_citations_35": "pass",
+   "unresolved_refs": [
+    {
+     "line": 4,
+     "role": "ref",
+     "target": "sec-intro-baseline-to-foundation-models",
+     "pending_section": true
+    },
+    {
+     "line": 21,
+     "role": "ref",
+     "target": "sec-intro-baseline-to-foundation-models",
+     "pending_section": true
+    },
+    {
+     "line": 221,
+     "role": "ref",
+     "target": "sec-intro-baseline-to-foundation-models",
+     "pending_section": true
+    },
+    {
+     "line": 228,
+     "role": "ref",
+     "target": "sec-conclusion-recommendations",
+     "pending_section": true
+    },
+    {
+     "line": 228,
+     "role": "numref",
+     "target": "fig-sec12-evaluation-ladder",
+     "pending_section": true
+    }
+   ],
+   "advisory_mechanistic_verbs_without_adjacent_cite": [],
+   "section_failing_checks": [
+    "NO_BARE_AUTHOR_NAMES"
+   ],
+   "section_failing_checks_pending_coordinator_ruling": [
+    "DIRECTIVE_WHITELIST_VIOLATION"
+   ]
+  },
+  "03_input_representations.md": {
+   "section_id": "section_03",
+   "md_version_id": "db79116d-265b-4dbc-8fd0-7c41d44cc2c8",
+   "evidence_package_vid": "a2c3c3af-52f2-43ab-88ab-68d1db3982b7",
+   "SECTION_LABEL_LINE1": "pass",
+   "NO_LABEL_DIRECTIVE": "pass",
+   "NO_DUPLICATE_NAME": "pass",
+   "NO_ICON_COLOR": "n/a",
+   "FIGURE_DROPDOWN_MATCH": "n/a",
+   "dropdowns_present": 0,
+   "FIGURE_HAS_IMAGE_PATH": "pass",
+   "NO_PROCESS_LANGUAGE": "pass",
+   "NO_WRITER_SCRATCHPAD": "pass",
+   "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+   "MYST_FORMAT_MALFORMED (writing-skill regexes: cite, ({ref, ({numref, fig:sec, LaTeX cite)": "pass",
+   "DOUBLE_BACKTICKS": "pass",
+   "HARDCODED_SECTION_NUMBERS": "pass",
+   "MANUAL_HEADING_NUMBER": "pass",
+   "CAPTION_BOLD_TITLE": "pass",
+   "MANUAL_FIGURE_NUMBER_IN_CAPTION": "pass",
+   "ARTIFACT_MARKERS": "pass",
+   "DIRECTIVE_WHITELIST_VIOLATION": "fail",
+   "directive_kinds": {
+    "figure": 3,
+    "margin": 5,
+    "admonition": 5
+   },
+   "non_whitelisted_directives": [
+    "03_input_representations.md:23:margin",
+    "03_input_representations.md:48:margin",
+    "03_input_representations.md:131:margin",
+    "03_input_representations.md:189:margin",
+    "03_input_representations.md:287:margin"
+   ],
+   "forbidden_directives_or_role_misinvocation": [],
+   "CITE_KEYS_EXIST": "pass",
+   "CITE_KEYS_EXIST_basis": "citation_key_map v2 fcfe3153 (references.bib not built until Phase 9)",
+   "NO_BARE_AUTHOR_NAMES": "pass",
+   "bare_author_hits": [
+    {
+     "line": 16,
+     "phrase": "Roy et al.",
+     "location": "figure",
+     "keys_cited_same_block": [
+      "Roy2019deep"
+     ],
+     "exempt": "phrase is part of a Phase 6 mandatory caption caveat that must appear verbatim"
+    }
+   ],
+   "FORBIDDEN_LEXICON": "pass",
+   "forbidden_lexicon_hits_all_scoped_excluded": [],
+   "FIGURE_WIDTH_DECLARED": "pass",
+   "a_SCAFFOLD_FIGURES_PRODUCED": "pass",
+   "a_NOTEBOOK_IMPORTS_VANILLA": "pass",
+   "a_notebooks": [
+    {
+     "figure": "fig-sec3-preprocessing-reporting-then-now",
+     "png": "fig_sec3_preprocessing_reporting_then_now.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "shared_style"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "ERA_COLORS",
+      "FONT_PT",
+      "WIDTH_IN",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec3-input-representation-head-to-head",
+     "png": "fig_sec3_input_representation_head_to_head.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "EVAL_MARKERS",
+      "FONT_PT",
+      "SPLIT_COLORS",
+      "WIDTH_IN",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec3-augmentation-gain-by-split",
+     "png": "fig_sec3_augmentation_gain_by_split.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "FONT_PT",
+      "SPLIT_COLORS",
+      "WIDTH_IN",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    }
+   ],
+   "b_CAPTION_CAVEATS": "pass",
+   "b_caveats_checked": 10,
+   "b_caveats_missing": [],
+   "c_WORD_COUNT": "pass",
+   "c_words": {
+    "target": 7000,
+    "body_prose": 7161,
+    "body_prose_pct_of_target": 102.3,
+    "total_incl_captions_admonitions_margins_tables": 9256,
+    "breakdown": {
+     "body_prose": 7161,
+     "headings": 0,
+     "pipe_tables": 653,
+     "in_figure": 867,
+     "in_margin": 133,
+     "in_admonition": 442,
+     "total": 9256,
+     "body_plus_admonitions": 7603
+    },
+    "writer_reported": 7415
+   },
+   "d_CITATION_DENSITY": "pass",
+   "d_density": {
+    "substantial_paragraphs": 49,
+    "keys_in_substantial": 230,
+    "cpp_strict": 4.69,
+    "keys_in_all_body_paragraphs": 280,
+    "cpp_lenient": 5.71,
+    "prose_paragraphs_all": 70,
+    "substantial_with_zero_cites": [
+     4,
+     19
+    ],
+    "writer_reported": 5.69
+   },
+   "e_EVIDENCE_CONFLICT_ADMONITIONS": "pass",
+   "e_n_evidence_conflicts": 5,
+   "f_CITE_KEYS_IN_PACKAGE": "pass",
+   "f_unique_keys": 232,
+   "f_key_occurrences": 357,
+   "f_keys_outside_package": [],
+   "f_Roy2019deep_cited": true,
+   "g_NO_WRITER_SCRATCHPAD": "pass",
+   "opening_refs_previous_section": true,
+   "closing_refs_next_section": true,
+   "min_citations_35": "pass",
+   "unresolved_refs": [],
+   "advisory_mechanistic_verbs_without_adjacent_cite": [
+    {
+     "paragraph_line": 118,
+     "sentence": "Other tokenisers argue from design rather than from controls:"
+    }
+   ],
+   "section_failing_checks": [],
+   "section_failing_checks_pending_coordinator_ruling": [
+    "DIRECTIVE_WHITELIST_VIOLATION"
+   ]
+  },
+  "04_architectures.md": {
+   "section_id": "section_04",
+   "md_version_id": "d9508d68-797d-4a73-b0c1-9b338fd70e0f",
+   "evidence_package_vid": "0b47a82c-b477-489c-aa17-0a2bff6446d0",
+   "SECTION_LABEL_LINE1": "pass",
+   "NO_LABEL_DIRECTIVE": "pass",
+   "NO_DUPLICATE_NAME": "pass",
+   "NO_ICON_COLOR": "n/a",
+   "FIGURE_DROPDOWN_MATCH": "n/a",
+   "dropdowns_present": 0,
+   "FIGURE_HAS_IMAGE_PATH": "pass",
+   "NO_PROCESS_LANGUAGE": "pass",
+   "NO_WRITER_SCRATCHPAD": "pass",
+   "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+   "MYST_FORMAT_MALFORMED (writing-skill regexes: cite, ({ref, ({numref, fig:sec, LaTeX cite)": "pass",
+   "DOUBLE_BACKTICKS": "pass",
+   "HARDCODED_SECTION_NUMBERS": "pass",
+   "MANUAL_HEADING_NUMBER": "pass",
+   "CAPTION_BOLD_TITLE": "pass",
+   "MANUAL_FIGURE_NUMBER_IN_CAPTION": "pass",
+   "ARTIFACT_MARKERS": "pass",
+   "DIRECTIVE_WHITELIST_VIOLATION": "fail",
+   "directive_kinds": {
+    "figure": 3,
+    "margin": 8,
+    "admonition": 6
+   },
+   "non_whitelisted_directives": [
+    "04_architectures.md:30:margin",
+    "04_architectures.md:74:margin",
+    "04_architectures.md:86:margin",
+    "04_architectures.md:98:margin",
+    "04_architectures.md:139:margin",
+    "04_architectures.md:156:margin",
+    "04_architectures.md:176:margin",
+    "04_architectures.md:190:margin"
+   ],
+   "forbidden_directives_or_role_misinvocation": [],
+   "CITE_KEYS_EXIST": "pass",
+   "CITE_KEYS_EXIST_basis": "citation_key_map v2 fcfe3153 (references.bib not built until Phase 9)",
+   "NO_BARE_AUTHOR_NAMES": "pass",
+   "bare_author_hits": [],
+   "FORBIDDEN_LEXICON": "pass",
+   "forbidden_lexicon_hits_all_scoped_excluded": [],
+   "FIGURE_WIDTH_DECLARED": "pass",
+   "a_SCAFFOLD_FIGURES_PRODUCED": "pass",
+   "a_NOTEBOOK_IMPORTS_VANILLA": "fail",
+   "a_notebooks": [
+    {
+     "figure": "fig-sec4-architecture-mix-then-now",
+     "png": "fig_sec4_architecture_mix_then_now.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "IPython",
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "sys"
+     ],
+     "import_offenders": [
+      "fig_sec4_architecture_mix_then_now.ipynb:cell3:line2:IPython.display"
+     ],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "add_panel_label",
+      "apply_style",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec4-eegnet-baseline-protocol-matching",
+     "png": "fig_sec4_eegnet_baseline_protocol_matching.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 3,
+     "has_plot_cell": true,
+     "imports_top": [
+      "IPython",
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "sys"
+     ],
+     "import_offenders": [
+      "fig_sec4_eegnet_baseline_protocol_matching.ipynb:cell2:line2:IPython.display"
+     ],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "SPLIT_COLORS",
+      "add_panel_label",
+      "apply_style",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec4-architecture-gain-vs-protocol-gain",
+     "png": "fig_sec4_architecture_gain_vs_protocol_gain.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 3,
+     "has_plot_cell": true,
+     "imports_top": [
+      "IPython",
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "sys"
+     ],
+     "import_offenders": [
+      "fig_sec4_architecture_gain_vs_protocol_gain.ipynb:cell2:line2:IPython.display"
+     ],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "SPLIT_COLORS",
+      "add_panel_label",
+      "apply_style",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    }
+   ],
+   "b_CAPTION_CAVEATS": "pass",
+   "b_caveats_checked": 9,
+   "b_caveats_missing": [],
+   "c_WORD_COUNT": "pass",
+   "c_words": {
+    "target": 7000,
+    "body_prose": 7286,
+    "body_prose_pct_of_target": 104.1,
+    "total_incl_captions_admonitions_margins_tables": 8881,
+    "breakdown": {
+     "body_prose": 7286,
+     "headings": 0,
+     "pipe_tables": 0,
+     "in_figure": 645,
+     "in_margin": 210,
+     "in_admonition": 740,
+     "total": 8881,
+     "body_plus_admonitions": 8026
+    },
+    "writer_reported": 9065
+   },
+   "d_CITATION_DENSITY": "pass",
+   "d_density": {
+    "substantial_paragraphs": 48,
+    "keys_in_substantial": 293,
+    "cpp_strict": 6.1,
+    "keys_in_all_body_paragraphs": 293,
+    "cpp_lenient": 6.1,
+    "prose_paragraphs_all": 59,
+    "substantial_with_zero_cites": [
+     4
+    ],
+    "writer_reported": 6.1
+   },
+   "e_EVIDENCE_CONFLICT_ADMONITIONS": "pass",
+   "e_n_evidence_conflicts": 6,
+   "f_CITE_KEYS_IN_PACKAGE": "pass",
+   "f_unique_keys": 243,
+   "f_key_occurrences": 341,
+   "f_keys_outside_package": [],
+   "f_Roy2019deep_cited": true,
+   "g_NO_WRITER_SCRATCHPAD": "pass",
+   "opening_refs_previous_section": true,
+   "closing_refs_next_section": true,
+   "min_citations_35": "pass",
+   "unresolved_refs": [],
+   "advisory_mechanistic_verbs_without_adjacent_cite": [
+    {
+     "paragraph_line": 174,
+     "sentence": "Matched random-initialisation controls give heterogeneous answers."
+    }
+   ],
+   "section_failing_checks": [
+    "a_NOTEBOOK_IMPORTS_VANILLA"
+   ],
+   "section_failing_checks_pending_coordinator_ruling": [
+    "DIRECTIVE_WHITELIST_VIOLATION"
+   ]
+  },
+  "05_foundation_models.md": {
+   "section_id": "section_05",
+   "md_version_id": "a2943285-25f3-44a1-8bba-b3c863816ed3",
+   "evidence_package_vid": "bb8987ec-57ca-40f3-8c01-cdce04f04191",
+   "SECTION_LABEL_LINE1": "pass",
+   "NO_LABEL_DIRECTIVE": "pass",
+   "NO_DUPLICATE_NAME": "pass",
+   "NO_ICON_COLOR": "n/a",
+   "FIGURE_DROPDOWN_MATCH": "n/a",
+   "dropdowns_present": 0,
+   "FIGURE_HAS_IMAGE_PATH": "pass",
+   "NO_PROCESS_LANGUAGE": "pass",
+   "NO_WRITER_SCRATCHPAD": "pass",
+   "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+   "MYST_FORMAT_MALFORMED (writing-skill regexes: cite, ({ref, ({numref, fig:sec, LaTeX cite)": "pass",
+   "DOUBLE_BACKTICKS": "pass",
+   "HARDCODED_SECTION_NUMBERS": "pass",
+   "MANUAL_HEADING_NUMBER": "pass",
+   "CAPTION_BOLD_TITLE": "pass",
+   "MANUAL_FIGURE_NUMBER_IN_CAPTION": "pass",
+   "ARTIFACT_MARKERS": "pass",
+   "DIRECTIVE_WHITELIST_VIOLATION": "fail",
+   "directive_kinds": {
+    "margin": 6,
+    "table": 1,
+    "admonition": 8,
+    "figure": 3
+   },
+   "non_whitelisted_directives": [
+    "05_foundation_models.md:50:margin",
+    "05_foundation_models.md:61:table",
+    "05_foundation_models.md:136:margin",
+    "05_foundation_models.md:146:margin",
+    "05_foundation_models.md:170:margin",
+    "05_foundation_models.md:179:margin",
+    "05_foundation_models.md:198:margin"
+   ],
+   "forbidden_directives_or_role_misinvocation": [],
+   "CITE_KEYS_EXIST": "pass",
+   "CITE_KEYS_EXIST_basis": "citation_key_map v2 fcfe3153 (references.bib not built until Phase 9)",
+   "NO_BARE_AUTHOR_NAMES": "pass",
+   "bare_author_hits": [],
+   "FORBIDDEN_LEXICON": "pass",
+   "forbidden_lexicon_hits_all_scoped_excluded": [],
+   "FIGURE_WIDTH_DECLARED": "pass",
+   "a_SCAFFOLD_FIGURES_PRODUCED": "pass",
+   "a_NOTEBOOK_IMPORTS_VANILLA": "pass",
+   "a_notebooks": [
+    {
+     "figure": "fig-sec5-pretrained-vs-random-init",
+     "png": "fig_sec5_pretrained_vs_random_init.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 3,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "os",
+      "pandas",
+      "shared_style",
+      "sys",
+      "textwrap"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "SPLIT_COLOR_KEY",
+      "add_panel_label",
+      "apply_compact_style",
+      "apply_style",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec5-tuab-headline-by-protocol",
+     "png": "fig_sec5_tuab_headline_by_protocol.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 3,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "os",
+      "pandas",
+      "shared_style",
+      "sys"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "SPLIT_COLOR_KEY",
+      "apply_compact_style",
+      "apply_style",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec5-fm-scrutiny-checklist-heatmap",
+     "png": "fig_sec5_fm_scrutiny_checklist_heatmap.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "os",
+      "pandas",
+      "shared_style",
+      "sys"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "HATCHES",
+      "add_panel_label",
+      "apply_compact_style",
+      "apply_style",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    }
+   ],
+   "b_CAPTION_CAVEATS": "pass",
+   "b_caveats_checked": 11,
+   "b_caveats_missing": [],
+   "c_WORD_COUNT": "pass",
+   "c_words": {
+    "target": 9000,
+    "body_prose": 8301,
+    "body_prose_pct_of_target": 92.2,
+    "total_incl_captions_admonitions_margins_tables": 10485,
+    "breakdown": {
+     "body_prose": 8301,
+     "headings": 0,
+     "pipe_tables": 0,
+     "in_margin": 211,
+     "in_table": 286,
+     "in_admonition": 1045,
+     "in_figure": 642,
+     "total": 10485,
+     "body_plus_admonitions": 9346
+    },
+    "writer_reported": 10427
+   },
+   "d_CITATION_DENSITY": "pass",
+   "d_density": {
+    "substantial_paragraphs": 52,
+    "keys_in_substantial": 321,
+    "cpp_strict": 6.17,
+    "keys_in_all_body_paragraphs": 335,
+    "cpp_lenient": 6.44,
+    "prose_paragraphs_all": 66,
+    "substantial_with_zero_cites": [
+     26,
+     109,
+     119,
+     134,
+     228,
+     236
+    ],
+    "writer_reported": 6.55
+   },
+   "e_EVIDENCE_CONFLICT_ADMONITIONS": "pass",
+   "e_n_evidence_conflicts": 8,
+   "f_CITE_KEYS_IN_PACKAGE": "pass",
+   "f_unique_keys": 237,
+   "f_key_occurrences": 408,
+   "f_keys_outside_package": [],
+   "f_Roy2019deep_cited": true,
+   "g_NO_WRITER_SCRATCHPAD": "pass",
+   "opening_refs_previous_section": true,
+   "closing_refs_next_section": true,
+   "min_citations_35": "pass",
+   "unresolved_refs": [],
+   "advisory_mechanistic_verbs_without_adjacent_cite": [
+    {
+     "paragraph_line": 26,
+     "sentence": "The next two ask whether adaptation regime and random-initialisation controls support attributing gains to pretraining."
+    },
+    {
+     "paragraph_line": 119,
+     "sentence": "Evidence from random-initialisation controls"
+    },
+    {
+     "paragraph_line": 236,
+     "sentence": "In the first coding pass (35 papers), random-initialisation controls were reported in 20, subject-identity analyses in 19, split-protocol match in 28, baseline "
+    },
+    {
+     "paragraph_line": 236,
+     "sentence": "Pooled over the 72 papers, subject-identity analyses (45.8%) and baseline-artefact availability (44.4%) are reported in a minority, while random-initialisation "
+    }
+   ],
+   "section_failing_checks": [],
+   "section_failing_checks_pending_coordinator_ruling": [
+    "DIRECTIVE_WHITELIST_VIOLATION"
+   ]
+  },
+  "06_clinical_applications.md": {
+   "section_id": "section_06",
+   "md_version_id": "7b72657d-9298-4ffe-9490-0cb9f6c19014",
+   "evidence_package_vid": "5e910e72-e4fa-425e-8275-321ec0972c35",
+   "SECTION_LABEL_LINE1": "pass",
+   "NO_LABEL_DIRECTIVE": "pass",
+   "NO_DUPLICATE_NAME": "pass",
+   "NO_ICON_COLOR": "n/a",
+   "FIGURE_DROPDOWN_MATCH": "n/a",
+   "dropdowns_present": 0,
+   "FIGURE_HAS_IMAGE_PATH": "pass",
+   "NO_PROCESS_LANGUAGE": "pass",
+   "NO_WRITER_SCRATCHPAD": "pass",
+   "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+   "MYST_FORMAT_MALFORMED (writing-skill regexes: cite, ({ref, ({numref, fig:sec, LaTeX cite)": "pass",
+   "DOUBLE_BACKTICKS": "pass",
+   "HARDCODED_SECTION_NUMBERS": "pass",
+   "MANUAL_HEADING_NUMBER": "pass",
+   "CAPTION_BOLD_TITLE": "pass",
+   "MANUAL_FIGURE_NUMBER_IN_CAPTION": "pass",
+   "ARTIFACT_MARKERS": "pass",
+   "DIRECTIVE_WHITELIST_VIOLATION": "fail",
+   "directive_kinds": {
+    "margin": 6,
+    "figure": 3,
+    "admonition": 5
+   },
+   "non_whitelisted_directives": [
+    "06_clinical_applications.md:34:margin",
+    "06_clinical_applications.md:49:margin",
+    "06_clinical_applications.md:60:margin",
+    "06_clinical_applications.md:134:margin",
+    "06_clinical_applications.md:193:margin",
+    "06_clinical_applications.md:200:margin"
+   ],
+   "forbidden_directives_or_role_misinvocation": [],
+   "CITE_KEYS_EXIST": "pass",
+   "CITE_KEYS_EXIST_basis": "citation_key_map v2 fcfe3153 (references.bib not built until Phase 9)",
+   "NO_BARE_AUTHOR_NAMES": "pass",
+   "bare_author_hits": [],
+   "FORBIDDEN_LEXICON": "pass",
+   "forbidden_lexicon_hits_all_scoped_excluded": [],
+   "FIGURE_WIDTH_DECLARED": "pass",
+   "a_SCAFFOLD_FIGURES_PRODUCED": "pass",
+   "a_NOTEBOOK_IMPORTS_VANILLA": "pass",
+   "a_notebooks": [
+    {
+     "figure": "fig-sec6-seizure-detection-by-scoring-protocol",
+     "png": "fig_sec6_seizure_detection_by_scoring_protocol.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 5,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "sys",
+      "textwrap"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "DOUBLE_COLUMN_IN",
+      "REFERENCE_COLORS",
+      "SPLIT_COLORS",
+      "SPLIT_MARKERS",
+      "add_panel_label",
+      "apply_style",
+      "apply_style_print",
+      "lighten_color",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec6-sleep-staging-vs-expert-agreement",
+     "png": "fig_sec6_sleep_staging_vs_expert_agreement.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 5,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "shared_style",
+      "sys",
+      "textwrap"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "DOUBLE_COLUMN_IN",
+      "REFERENCE_COLORS",
+      "SPLIT_COLORS",
+      "SPLIT_MARKERS",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec6-clinical-pretraining-vs-control",
+     "png": "fig_sec6_clinical_pretraining_vs_control.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 3,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "sys",
+      "textwrap"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "CHECKLIST_COLORS",
+      "CHECKLIST_HATCH",
+      "COLORS",
+      "DOUBLE_COLUMN_IN",
+      "SPLIT_COLORS",
+      "apply_style_print",
+      "lighten_color",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    }
+   ],
+   "b_CAPTION_CAVEATS": "pass",
+   "b_caveats_checked": 12,
+   "b_caveats_missing": [],
+   "c_WORD_COUNT": "pass",
+   "c_words": {
+    "target": 7500,
+    "body_prose": 7529,
+    "body_prose_pct_of_target": 100.4,
+    "total_incl_captions_admonitions_margins_tables": 9550,
+    "breakdown": {
+     "body_prose": 7529,
+     "headings": 0,
+     "pipe_tables": 315,
+     "in_margin": 272,
+     "in_figure": 893,
+     "in_admonition": 541,
+     "total": 9550,
+     "body_plus_admonitions": 8070
+    },
+    "writer_reported": 9153
+   },
+   "d_CITATION_DENSITY": "pass",
+   "d_density": {
+    "substantial_paragraphs": 47,
+    "keys_in_substantial": 264,
+    "cpp_strict": 5.62,
+    "keys_in_all_body_paragraphs": 264,
+    "cpp_lenient": 5.62,
+    "prose_paragraphs_all": 58,
+    "substantial_with_zero_cites": [
+     18
+    ],
+    "writer_reported": 5.74
+   },
+   "e_EVIDENCE_CONFLICT_ADMONITIONS": "pass",
+   "e_n_evidence_conflicts": 5,
+   "f_CITE_KEYS_IN_PACKAGE": "pass",
+   "f_unique_keys": 241,
+   "f_key_occurrences": 342,
+   "f_keys_outside_package": [],
+   "f_Roy2019deep_cited": true,
+   "g_NO_WRITER_SCRATCHPAD": "pass",
+   "opening_refs_previous_section": true,
+   "closing_refs_next_section": true,
+   "min_citations_35": "pass",
+   "unresolved_refs": [],
+   "advisory_mechanistic_verbs_without_adjacent_cite": [
+    {
+     "paragraph_line": 161,
+     "sentence": "(sec-clinical-pretraining)= ## Pretraining on clinical corpora: claims, controls and confounds"
+    }
+   ],
+   "section_failing_checks": [],
+   "section_failing_checks_pending_coordinator_ruling": [
+    "DIRECTIVE_WHITELIST_VIOLATION"
+   ]
+  },
+  "07_brain_computer_interfaces.md": {
+   "section_id": "section_07",
+   "md_version_id": "35047721-06a9-4751-9b9e-1d1f73492f7a",
+   "evidence_package_vid": "7bee3b33-e440-4a2b-a919-1b7fd2e54aa0",
+   "SECTION_LABEL_LINE1": "pass",
+   "NO_LABEL_DIRECTIVE": "pass",
+   "NO_DUPLICATE_NAME": "pass",
+   "NO_ICON_COLOR": "n/a",
+   "FIGURE_DROPDOWN_MATCH": "n/a",
+   "dropdowns_present": 0,
+   "FIGURE_HAS_IMAGE_PATH": "pass",
+   "NO_PROCESS_LANGUAGE": "pass",
+   "NO_WRITER_SCRATCHPAD": "pass",
+   "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+   "MYST_FORMAT_MALFORMED (writing-skill regexes: cite, ({ref, ({numref, fig:sec, LaTeX cite)": "pass",
+   "DOUBLE_BACKTICKS": "pass",
+   "HARDCODED_SECTION_NUMBERS": "pass",
+   "MANUAL_HEADING_NUMBER": "pass",
+   "CAPTION_BOLD_TITLE": "pass",
+   "MANUAL_FIGURE_NUMBER_IN_CAPTION": "pass",
+   "ARTIFACT_MARKERS": "pass",
+   "DIRECTIVE_WHITELIST_VIOLATION": "fail",
+   "directive_kinds": {
+    "margin": 6,
+    "admonition": 6,
+    "figure": 3
+   },
+   "non_whitelisted_directives": [
+    "07_brain_computer_interfaces.md:20:margin",
+    "07_brain_computer_interfaces.md:72:margin",
+    "07_brain_computer_interfaces.md:95:margin",
+    "07_brain_computer_interfaces.md:111:margin",
+    "07_brain_computer_interfaces.md:138:margin",
+    "07_brain_computer_interfaces.md:155:margin"
+   ],
+   "forbidden_directives_or_role_misinvocation": [],
+   "CITE_KEYS_EXIST": "pass",
+   "CITE_KEYS_EXIST_basis": "citation_key_map v2 fcfe3153 (references.bib not built until Phase 9)",
+   "NO_BARE_AUTHOR_NAMES": "fail",
+   "bare_author_hits": [
+    {
+     "line": 37,
+     "phrase": "Ingolfsson et al.",
+     "location": "figure",
+     "keys_cited_same_block": [
+      "Ingolfsson2020eeg"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 135,
+     "phrase": "Liu et al.",
+     "location": "figure",
+     "keys_cited_same_block": [
+      "Liu2026fsdbn"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 135,
+     "phrase": "Yadav et al.",
+     "location": "figure",
+     "keys_cited_same_block": [
+      "Yadav2026brain"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 135,
+     "phrase": "Tang et al.",
+     "location": "figure",
+     "keys_cited_same_block": [],
+     "exempt": null
+    },
+    {
+     "line": 186,
+     "phrase": "Ma et al.",
+     "location": "figure",
+     "keys_cited_same_block": [
+      "Ma2022large",
+      "Mari2023machine"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 186,
+     "phrase": "Mari et al.",
+     "location": "figure",
+     "keys_cited_same_block": [
+      "Mari2023machine"
+     ],
+     "exempt": null
+    }
+   ],
+   "FORBIDDEN_LEXICON": "pass",
+   "forbidden_lexicon_hits_all_scoped_excluded": [
+    {
+     "line": 191,
+     "term": "batch"
+    }
+   ],
+   "FIGURE_WIDTH_DECLARED": "pass",
+   "a_SCAFFOLD_FIGURES_PRODUCED": "pass",
+   "a_NOTEBOOK_IMPORTS_VANILLA": "pass",
+   "a_notebooks": [
+    {
+     "figure": "fig-sec7-mi-numbers-moabb-vs-author-defined",
+     "png": "fig_sec7_mi_numbers_moabb_vs_author_defined.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "textwrap"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "EVAL_MARKERS",
+      "FONT_PT",
+      "SPLIT_COLORS",
+      "WIDTH_IN",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec7-things-eeg-within-vs-cross-subject",
+     "png": "fig_sec7_things_eeg_within_vs_cross_subject.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "EVAL_MARKERS",
+      "FONT_PT",
+      "SPLIT_COLORS",
+      "WIDTH_IN",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec7-offline-vs-online",
+     "png": "fig_sec7_offline_vs_online.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "FONT_PT",
+      "SPLIT_COLORS",
+      "WIDTH_IN",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    }
+   ],
+   "b_CAPTION_CAVEATS": "pass",
+   "b_caveats_checked": 11,
+   "b_caveats_missing": [],
+   "c_WORD_COUNT": "pass",
+   "c_words": {
+    "target": 7500,
+    "body_prose": 7447,
+    "body_prose_pct_of_target": 99.3,
+    "total_incl_captions_admonitions_margins_tables": 8866,
+    "breakdown": {
+     "body_prose": 7447,
+     "headings": 0,
+     "pipe_tables": 0,
+     "in_margin": 183,
+     "in_admonition": 577,
+     "in_figure": 659,
+     "total": 8866,
+     "body_plus_admonitions": 8024
+    },
+    "writer_reported": 9104
+   },
+   "d_CITATION_DENSITY": "pass",
+   "d_density": {
+    "substantial_paragraphs": 44,
+    "keys_in_substantial": 275,
+    "cpp_strict": 6.25,
+    "keys_in_all_body_paragraphs": 275,
+    "cpp_lenient": 6.25,
+    "prose_paragraphs_all": 54,
+    "substantial_with_zero_cites": [
+     4
+    ],
+    "writer_reported": 5.82
+   },
+   "e_EVIDENCE_CONFLICT_ADMONITIONS": "pass",
+   "e_n_evidence_conflicts": 6,
+   "f_CITE_KEYS_IN_PACKAGE": "pass",
+   "f_unique_keys": 242,
+   "f_key_occurrences": 315,
+   "f_keys_outside_package": [],
+   "f_Roy2019deep_cited": true,
+   "g_NO_WRITER_SCRATCHPAD": "pass",
+   "opening_refs_previous_section": true,
+   "closing_refs_next_section": true,
+   "min_citations_35": "pass",
+   "unresolved_refs": [],
+   "advisory_mechanistic_verbs_without_adjacent_cite": [],
+   "section_failing_checks": [
+    "NO_BARE_AUTHOR_NAMES"
+   ],
+   "section_failing_checks_pending_coordinator_ruling": [
+    "DIRECTIVE_WHITELIST_VIOLATION"
+   ]
+  },
+  "08_cognitive_affective.md": {
+   "section_id": "section_08",
+   "md_version_id": "bc04b2bb-a4a3-4412-b8b8-ef85e9c7e590",
+   "evidence_package_vid": "ca89632a-f7d2-4729-9090-fa24c38c902d",
+   "SECTION_LABEL_LINE1": "pass",
+   "NO_LABEL_DIRECTIVE": "pass",
+   "NO_DUPLICATE_NAME": "pass",
+   "NO_ICON_COLOR": "n/a",
+   "FIGURE_DROPDOWN_MATCH": "n/a",
+   "dropdowns_present": 0,
+   "FIGURE_HAS_IMAGE_PATH": "pass",
+   "NO_PROCESS_LANGUAGE": "pass",
+   "NO_WRITER_SCRATCHPAD": "pass",
+   "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+   "MYST_FORMAT_MALFORMED (writing-skill regexes: cite, ({ref, ({numref, fig:sec, LaTeX cite)": "pass",
+   "DOUBLE_BACKTICKS": "pass",
+   "HARDCODED_SECTION_NUMBERS": "pass",
+   "MANUAL_HEADING_NUMBER": "pass",
+   "CAPTION_BOLD_TITLE": "pass",
+   "MANUAL_FIGURE_NUMBER_IN_CAPTION": "pass",
+   "ARTIFACT_MARKERS": "pass",
+   "DIRECTIVE_WHITELIST_VIOLATION": "fail",
+   "directive_kinds": {
+    "figure": 3,
+    "margin": 6,
+    "admonition": 7,
+    "fence:list-table": 1
+   },
+   "non_whitelisted_directives": [
+    "08_cognitive_affective.md:48:margin",
+    "08_cognitive_affective.md:78:margin",
+    "08_cognitive_affective.md:94:margin",
+    "08_cognitive_affective.md:115:margin",
+    "08_cognitive_affective.md:136:fence:list-table",
+    "08_cognitive_affective.md:232:margin",
+    "08_cognitive_affective.md:279:margin"
+   ],
+   "forbidden_directives_or_role_misinvocation": [],
+   "CITE_KEYS_EXIST": "pass",
+   "CITE_KEYS_EXIST_basis": "citation_key_map v2 fcfe3153 (references.bib not built until Phase 9)",
+   "NO_BARE_AUTHOR_NAMES": "pass",
+   "bare_author_hits": [],
+   "FORBIDDEN_LEXICON": "pass",
+   "forbidden_lexicon_hits_all_scoped_excluded": [],
+   "FIGURE_WIDTH_DECLARED": "pass",
+   "a_SCAFFOLD_FIGURES_PRODUCED": "pass",
+   "a_NOTEBOOK_IMPORTS_VANILLA": "pass",
+   "a_notebooks": [
+    {
+     "figure": "fig-sec8-headline-numbers-by-split",
+     "png": "fig_sec8_headline_numbers_by_split.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 3,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "os",
+      "pandas",
+      "re",
+      "shared_style",
+      "sys"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "EVAL_MARKERS",
+      "SPLIT_COLORS",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec8-same-paper-leakage-gap",
+     "png": "fig_sec8_same_paper_leakage_gap.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 2,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "os",
+      "pandas",
+      "shared_style",
+      "sys"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "METRIC_MARKERS",
+      "SPLIT_COLORS",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec8-adhd-same-dataset-by-split",
+     "png": "fig_sec8_adhd_same_dataset_by_split.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 2,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "os",
+      "pandas",
+      "shared_style",
+      "sys"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "METRIC_MARKERS",
+      "SPLIT_COLORS",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    }
+   ],
+   "b_CAPTION_CAVEATS": "pass",
+   "b_caveats_checked": 12,
+   "b_caveats_missing": [],
+   "c_WORD_COUNT": "pass",
+   "c_words": {
+    "target": 7000,
+    "body_prose": 6023,
+    "body_prose_pct_of_target": 86.0,
+    "total_incl_captions_admonitions_margins_tables": 7770,
+    "breakdown": {
+     "body_prose": 6023,
+     "headings": 0,
+     "pipe_tables": 0,
+     "in_figure": 749,
+     "in_margin": 209,
+     "in_admonition": 747,
+     "in_fence:list-table": 42,
+     "total": 7770,
+     "body_plus_admonitions": 6770
+    },
+    "writer_reported": 8083
+   },
+   "d_CITATION_DENSITY": "pass",
+   "d_density": {
+    "substantial_paragraphs": 42,
+    "keys_in_substantial": 313,
+    "cpp_strict": 7.45,
+    "keys_in_all_body_paragraphs": 370,
+    "cpp_lenient": 8.81,
+    "prose_paragraphs_all": 60,
+    "substantial_with_zero_cites": [
+     21,
+     41,
+     65,
+     134
+    ],
+    "writer_reported": 8.42
+   },
+   "e_EVIDENCE_CONFLICT_ADMONITIONS": "pass",
+   "e_n_evidence_conflicts": 7,
+   "f_CITE_KEYS_IN_PACKAGE": "pass",
+   "f_unique_keys": 238,
+   "f_key_occurrences": 415,
+   "f_keys_outside_package": [],
+   "f_Roy2019deep_cited": true,
+   "g_NO_WRITER_SCRATCHPAD": "pass",
+   "opening_refs_previous_section": true,
+   "closing_refs_next_section": true,
+   "min_citations_35": "pass",
+   "unresolved_refs": [],
+   "advisory_mechanistic_verbs_without_adjacent_cite": [],
+   "section_failing_checks": [],
+   "section_failing_checks_pending_coordinator_ruling": [
+    "DIRECTIVE_WHITELIST_VIOLATION"
+   ]
+  },
+  "09_transfer_generalisation.md": {
+   "section_id": "section_09",
+   "md_version_id": "cab918f6-d140-4415-9ff5-b5b0ac141d8d",
+   "evidence_package_vid": "b87d35fb-5c2a-4298-a99e-8ea6ca4c5d02",
+   "SECTION_LABEL_LINE1": "pass",
+   "NO_LABEL_DIRECTIVE": "pass",
+   "NO_DUPLICATE_NAME": "pass",
+   "NO_ICON_COLOR": "n/a",
+   "FIGURE_DROPDOWN_MATCH": "n/a",
+   "dropdowns_present": 0,
+   "FIGURE_HAS_IMAGE_PATH": "pass",
+   "NO_PROCESS_LANGUAGE": "pass",
+   "NO_WRITER_SCRATCHPAD": "pass",
+   "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+   "MYST_FORMAT_MALFORMED (writing-skill regexes: cite, ({ref, ({numref, fig:sec, LaTeX cite)": "pass",
+   "DOUBLE_BACKTICKS": "pass",
+   "HARDCODED_SECTION_NUMBERS": "pass",
+   "MANUAL_HEADING_NUMBER": "pass",
+   "CAPTION_BOLD_TITLE": "pass",
+   "MANUAL_FIGURE_NUMBER_IN_CAPTION": "pass",
+   "ARTIFACT_MARKERS": "pass",
+   "DIRECTIVE_WHITELIST_VIOLATION": "fail",
+   "directive_kinds": {
+    "margin": 6,
+    "figure": 3,
+    "admonition": 6,
+    "table": 1
+   },
+   "non_whitelisted_directives": [
+    "09_transfer_generalisation.md:15:margin",
+    "09_transfer_generalisation.md:31:margin",
+    "09_transfer_generalisation.md:59:margin",
+    "09_transfer_generalisation.md:82:margin",
+    "09_transfer_generalisation.md:127:margin",
+    "09_transfer_generalisation.md:136:table",
+    "09_transfer_generalisation.md:241:margin"
+   ],
+   "forbidden_directives_or_role_misinvocation": [],
+   "CITE_KEYS_EXIST": "pass",
+   "CITE_KEYS_EXIST_basis": "citation_key_map v2 fcfe3153 (references.bib not built until Phase 9)",
+   "NO_BARE_AUTHOR_NAMES": "pass",
+   "bare_author_hits": [],
+   "FORBIDDEN_LEXICON": "pass",
+   "forbidden_lexicon_hits_all_scoped_excluded": [
+    {
+     "line": 55,
+     "term": "batch"
+    },
+    {
+     "line": 230,
+     "term": "batch"
+    },
+    {
+     "line": 237,
+     "term": "batch"
+    },
+    {
+     "line": 237,
+     "term": "batch"
+    },
+    {
+     "line": 248,
+     "term": "batch"
+    },
+    {
+     "line": 251,
+     "term": "batch"
+    },
+    {
+     "line": 253,
+     "term": "batch"
+    },
+    {
+     "line": 293,
+     "term": "batch"
+    }
+   ],
+   "FIGURE_WIDTH_DECLARED": "pass",
+   "a_SCAFFOLD_FIGURES_PRODUCED": "pass",
+   "a_NOTEBOOK_IMPORTS_VANILLA": "pass",
+   "a_notebooks": [
+    {
+     "figure": "fig-sec9-leaky-vs-strict-same-paper",
+     "png": "fig_sec9_leaky_vs_strict_same_paper.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 3,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "SPLIT_COLORS",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec9-eegmat-fm-vs-baseline",
+     "png": "fig_sec9_eegmat_fm_vs_baseline.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 3,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "SPLIT_COLORS",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec9-alignment-gain-by-protocol",
+     "png": "fig_sec9_alignment_gain_by_protocol.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 3,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "SPLIT_COLORS",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    }
+   ],
+   "b_CAPTION_CAVEATS": "pass",
+   "b_caveats_checked": 13,
+   "b_caveats_missing": [],
+   "c_WORD_COUNT": "pass",
+   "c_words": {
+    "target": 7500,
+    "body_prose": 8053,
+    "body_prose_pct_of_target": 107.4,
+    "total_incl_captions_admonitions_margins_tables": 9813,
+    "breakdown": {
+     "body_prose": 8053,
+     "headings": 0,
+     "pipe_tables": 0,
+     "in_margin": 219,
+     "in_figure": 721,
+     "in_admonition": 728,
+     "in_table": 92,
+     "total": 9813,
+     "body_plus_admonitions": 8781
+    },
+    "writer_reported": 8990
+   },
+   "d_CITATION_DENSITY": "pass",
+   "d_density": {
+    "substantial_paragraphs": 64,
+    "keys_in_substantial": 372,
+    "cpp_strict": 5.81,
+    "keys_in_all_body_paragraphs": 372,
+    "cpp_lenient": 5.81,
+    "prose_paragraphs_all": 79,
+    "substantial_with_zero_cites": [],
+    "writer_reported": 5.49
+   },
+   "e_EVIDENCE_CONFLICT_ADMONITIONS": "pass",
+   "e_n_evidence_conflicts": 6,
+   "f_CITE_KEYS_IN_PACKAGE": "pass",
+   "f_unique_keys": 240,
+   "f_key_occurrences": 469,
+   "f_keys_outside_package": [],
+   "f_Roy2019deep_cited": true,
+   "g_NO_WRITER_SCRATCHPAD": "pass",
+   "opening_refs_previous_section": true,
+   "closing_refs_next_section": true,
+   "min_citations_35": "pass",
+   "unresolved_refs": [
+    {
+     "line": 317,
+     "role": "ref",
+     "target": "sec-conclusion-recommendations",
+     "pending_section": true
+    }
+   ],
+   "advisory_mechanistic_verbs_without_adjacent_cite": [
+    {
+     "paragraph_line": 132,
+     "sentence": "None of them controls for subject identity, and several are contested."
+    }
+   ],
+   "section_failing_checks": [],
+   "section_failing_checks_pending_coordinator_ruling": [
+    "DIRECTIVE_WHITELIST_VIOLATION"
+   ]
+  },
+  "10_interpretability.md": {
+   "section_id": "section_10",
+   "md_version_id": "c1d2b240-6d78-42ef-8d87-065746b3cded",
+   "evidence_package_vid": "b3a8b41e-81d0-4160-8643-bb3da5c1437c",
+   "SECTION_LABEL_LINE1": "pass",
+   "NO_LABEL_DIRECTIVE": "pass",
+   "NO_DUPLICATE_NAME": "pass",
+   "NO_ICON_COLOR": "n/a",
+   "FIGURE_DROPDOWN_MATCH": "n/a",
+   "dropdowns_present": 0,
+   "FIGURE_HAS_IMAGE_PATH": "pass",
+   "NO_PROCESS_LANGUAGE": "pass",
+   "NO_WRITER_SCRATCHPAD": "pass",
+   "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+   "MYST_FORMAT_MALFORMED (writing-skill regexes: cite, ({ref, ({numref, fig:sec, LaTeX cite)": "pass",
+   "DOUBLE_BACKTICKS": "pass",
+   "HARDCODED_SECTION_NUMBERS": "pass",
+   "MANUAL_HEADING_NUMBER": "pass",
+   "CAPTION_BOLD_TITLE": "pass",
+   "MANUAL_FIGURE_NUMBER_IN_CAPTION": "pass",
+   "ARTIFACT_MARKERS": "pass",
+   "DIRECTIVE_WHITELIST_VIOLATION": "fail",
+   "directive_kinds": {
+    "figure": 3,
+    "margin": 5,
+    "admonition": 5
+   },
+   "non_whitelisted_directives": [
+    "10_interpretability.md:47:margin",
+    "10_interpretability.md:70:margin",
+    "10_interpretability.md:95:margin",
+    "10_interpretability.md:151:margin",
+    "10_interpretability.md:168:margin"
+   ],
+   "forbidden_directives_or_role_misinvocation": [],
+   "CITE_KEYS_EXIST": "pass",
+   "CITE_KEYS_EXIST_basis": "citation_key_map v2 fcfe3153 (references.bib not built until Phase 9)",
+   "NO_BARE_AUTHOR_NAMES": "fail",
+   "bare_author_hits": [
+    {
+     "line": 58,
+     "phrase": "Farahat et al.",
+     "location": "admonition",
+     "keys_cited_same_block": [
+      "Farahat2019convolutional"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 58,
+     "phrase": "Cui et al.",
+     "location": "admonition",
+     "keys_cited_same_block": [
+      "Cui2023best"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 79,
+     "phrase": "Kong et al.",
+     "location": "body",
+     "keys_cited_same_block": [
+      "Kong2020time"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 85,
+     "phrase": "Trocellier et al.",
+     "location": "admonition",
+     "keys_cited_same_block": [
+      "Trocellier2026visual"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 132,
+     "phrase": "Hu et al.",
+     "location": "admonition",
+     "keys_cited_same_block": [
+      "Hu2025ica"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 132,
+     "phrase": "Hu et al.",
+     "location": "admonition",
+     "keys_cited_same_block": [
+      "Hu2025ica"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 158,
+     "phrase": "Lin et al.",
+     "location": "admonition",
+     "keys_cited_same_block": [
+      "Lin2026leveraging"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 173,
+     "phrase": "Tang et al.",
+     "location": "body",
+     "keys_cited_same_block": [
+      "Tang2026eeg"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 175,
+     "phrase": "Xiong et al.",
+     "location": "body",
+     "keys_cited_same_block": [
+      "Xiong2026prise"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 175,
+     "phrase": "Chen et al.",
+     "location": "body",
+     "keys_cited_same_block": [
+      "Chen2025mendr"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 179,
+     "phrase": "Dani et al.",
+     "location": "body",
+     "keys_cited_same_block": [
+      "Dani2026parameter"
+     ],
+     "exempt": null
+    },
+    {
+     "line": 179,
+     "phrase": "Johny et al.",
+     "location": "body",
+     "keys_cited_same_block": [
+      "Johny2026large"
+     ],
+     "exempt": null
+    }
+   ],
+   "FORBIDDEN_LEXICON": "pass",
+   "forbidden_lexicon_hits_all_scoped_excluded": [],
+   "FIGURE_WIDTH_DECLARED": "pass",
+   "a_SCAFFOLD_FIGURES_PRODUCED": "pass",
+   "a_NOTEBOOK_IMPORTS_VANILLA": "pass",
+   "a_notebooks": [
+    {
+     "figure": "fig-sec10-model-inspection-then-now",
+     "png": "fig_sec10_model_inspection_then_now.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 3,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "sys"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "ERA_COLORS",
+      "INSPECTION_BASELINE_COLORS",
+      "INSPECTION_CORPUS_COLORS",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec10-spectral-correspondence-heatmap",
+     "png": "fig_sec10_spectral_correspondence_heatmap.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "sys",
+      "textwrap"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "EVIDENCE_CLASS_COLORS",
+      "JUDGEMENT_COLORS",
+      "SPLIT_COLORS",
+      "SPLIT_MARKERS",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec10-confound-inflation",
+     "png": "fig_sec10_confound_inflation.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 3,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "sys",
+      "textwrap"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "DIRECTION_COLORS",
+      "SPLIT_COLORS",
+      "SPLIT_MARKERS",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    }
+   ],
+   "b_CAPTION_CAVEATS": "pass",
+   "b_caveats_checked": 10,
+   "b_caveats_missing": [],
+   "c_WORD_COUNT": "pass",
+   "c_words": {
+    "target": 7000,
+    "body_prose": 6388,
+    "body_prose_pct_of_target": 91.3,
+    "total_incl_captions_admonitions_margins_tables": 8044,
+    "breakdown": {
+     "body_prose": 6388,
+     "headings": 0,
+     "pipe_tables": 0,
+     "in_figure": 724,
+     "in_margin": 210,
+     "in_admonition": 722,
+     "total": 8044,
+     "body_plus_admonitions": 7110
+    },
+    "writer_reported": 7537
+   },
+   "d_CITATION_DENSITY": "pass",
+   "d_density": {
+    "substantial_paragraphs": 48,
+    "keys_in_substantial": 239,
+    "cpp_strict": 4.98,
+    "keys_in_all_body_paragraphs": 239,
+    "cpp_lenient": 4.98,
+    "prose_paragraphs_all": 59,
+    "substantial_with_zero_cites": [
+     4,
+     15,
+     42,
+     91,
+     121,
+     190
+    ],
+    "writer_reported": 4.85
+   },
+   "e_EVIDENCE_CONFLICT_ADMONITIONS": "pass",
+   "e_n_evidence_conflicts": 5,
+   "f_CITE_KEYS_IN_PACKAGE": "pass",
+   "f_unique_keys": 198,
+   "f_key_occurrences": 282,
+   "f_keys_outside_package": [],
+   "f_Roy2019deep_cited": true,
+   "g_NO_WRITER_SCRATCHPAD": "pass",
+   "opening_refs_previous_section": true,
+   "closing_refs_next_section": true,
+   "min_citations_35": "pass",
+   "unresolved_refs": [],
+   "advisory_mechanistic_verbs_without_adjacent_cite": [],
+   "section_failing_checks": [
+    "NO_BARE_AUTHOR_NAMES"
+   ],
+   "section_failing_checks_pending_coordinator_ruling": [
+    "DIRECTIVE_WHITELIST_VIOLATION"
+   ]
+  },
+  "11_reproducibility.md": {
+   "section_id": "section_11",
+   "md_version_id": "103ccfbf-dcc8-437b-bc88-2036767dfc9e",
+   "evidence_package_vid": "830a9382-58aa-4380-9e36-b4e4517669fb",
+   "SECTION_LABEL_LINE1": "pass",
+   "NO_LABEL_DIRECTIVE": "pass",
+   "NO_DUPLICATE_NAME": "pass",
+   "NO_ICON_COLOR": "n/a",
+   "FIGURE_DROPDOWN_MATCH": "n/a",
+   "dropdowns_present": 0,
+   "FIGURE_HAS_IMAGE_PATH": "pass",
+   "NO_PROCESS_LANGUAGE": "pass",
+   "NO_WRITER_SCRATCHPAD": "pass",
+   "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+   "MYST_FORMAT_MALFORMED (writing-skill regexes: cite, ({ref, ({numref, fig:sec, LaTeX cite)": "pass",
+   "DOUBLE_BACKTICKS": "pass",
+   "HARDCODED_SECTION_NUMBERS": "pass",
+   "MANUAL_HEADING_NUMBER": "pass",
+   "CAPTION_BOLD_TITLE": "pass",
+   "MANUAL_FIGURE_NUMBER_IN_CAPTION": "pass",
+   "ARTIFACT_MARKERS": "pass",
+   "DIRECTIVE_WHITELIST_VIOLATION": "fail",
+   "directive_kinds": {
+    "figure": 4,
+    "margin": 6,
+    "admonition": 8
+   },
+   "non_whitelisted_directives": [
+    "11_reproducibility.md:32:margin",
+    "11_reproducibility.md:56:margin",
+    "11_reproducibility.md:88:margin",
+    "11_reproducibility.md:158:margin",
+    "11_reproducibility.md:204:margin",
+    "11_reproducibility.md:225:margin"
+   ],
+   "forbidden_directives_or_role_misinvocation": [],
+   "CITE_KEYS_EXIST": "pass",
+   "CITE_KEYS_EXIST_basis": "citation_key_map v2 fcfe3153 (references.bib not built until Phase 9)",
+   "NO_BARE_AUTHOR_NAMES": "pass",
+   "bare_author_hits": [],
+   "FORBIDDEN_LEXICON": "pass",
+   "forbidden_lexicon_hits_all_scoped_excluded": [],
+   "FIGURE_WIDTH_DECLARED": "pass",
+   "a_SCAFFOLD_FIGURES_PRODUCED": "pass",
+   "a_NOTEBOOK_IMPORTS_VANILLA": "pass",
+   "a_notebooks": [
+    {
+     "figure": "fig-sec11-release-reporting-rates-then-now",
+     "png": "fig_sec11_release_reporting_rates_then_now.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "sys"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "ERA_COLORS",
+      "VERDICT_COLORS",
+      "VERDICT_HATCH",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec11-literature-audit-rates",
+     "png": "fig_sec11_literature_audit_rates.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "sys",
+      "textwrap"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "SCOPE_COLORS",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec11-independent-rerun-vs-published",
+     "png": "fig_sec11_independent_rerun_vs_published.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "pandas",
+      "shared_style",
+      "sys",
+      "textwrap"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "EVAL_MARKERS",
+      "SPLIT_COLORS",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    },
+    {
+     "figure": "fig-sec11-fm-checklist-field-audit",
+     "png": "fig_sec11_fm_checklist_field_audit.png",
+     "png_exists": true,
+     "py_exists": true,
+     "ipynb_exists": true,
+     "n_code_cells": 4,
+     "has_plot_cell": true,
+     "imports_top": [
+      "matplotlib",
+      "numpy",
+      "pandas",
+      "shared_style",
+      "sys"
+     ],
+     "import_offenders": [],
+     "shared_style_symbols_used": [
+      "COLORS",
+      "VERDICT_COLORS",
+      "VERDICT_HATCH",
+      "add_panel_label",
+      "apply_style_print",
+      "save_figure"
+     ],
+     "missing_in_own_style": []
+    }
+   ],
+   "b_CAPTION_CAVEATS": "pass",
+   "b_caveats_checked": 15,
+   "b_caveats_missing": [],
+   "c_WORD_COUNT": "pass",
+   "c_words": {
+    "target": 8000,
+    "body_prose": 8796,
+    "body_prose_pct_of_target": 110.0,
+    "total_incl_captions_admonitions_margins_tables": 11036,
+    "breakdown": {
+     "body_prose": 8796,
+     "headings": 0,
+     "pipe_tables": 0,
+     "in_figure": 1150,
+     "in_margin": 204,
+     "in_admonition": 886,
+     "total": 11036,
+     "body_plus_admonitions": 9682
+    },
+    "writer_reported": 9013
+   },
+   "d_CITATION_DENSITY": "pass",
+   "d_density": {
+    "substantial_paragraphs": 57,
+    "keys_in_substantial": 273,
+    "cpp_strict": 4.79,
+    "keys_in_all_body_paragraphs": 292,
+    "cpp_lenient": 5.12,
+    "prose_paragraphs_all": 73,
+    "substantial_with_zero_cites": [
+     6,
+     13,
+     18,
+     46,
+     110,
+     148,
+     190,
+     198,
+     200,
+     219,
+     234,
+     275
+    ],
+    "writer_reported": 4.8
+   },
+   "e_EVIDENCE_CONFLICT_ADMONITIONS": "pass",
+   "e_n_evidence_conflicts": 8,
+   "f_CITE_KEYS_IN_PACKAGE": "pass",
+   "f_unique_keys": 234,
+   "f_key_occurrences": 338,
+   "f_keys_outside_package": [],
+   "f_Roy2019deep_cited": true,
+   "g_NO_WRITER_SCRATCHPAD": "pass",
+   "opening_refs_previous_section": true,
+   "closing_refs_next_section": true,
+   "min_citations_35": "pass",
+   "unresolved_refs": [
+    {
+     "line": 4,
+     "role": "ref",
+     "target": "sec-intro-baseline-to-foundation-models",
+     "pending_section": true
+    },
+    {
+     "line": 275,
+     "role": "ref",
+     "target": "sec-conclusion-recommendations",
+     "pending_section": true
+    }
+   ],
+   "advisory_mechanistic_verbs_without_adjacent_cite": [
+    {
+     "paragraph_line": 6,
+     "sentence": "Weights with a stated licence, statistical testing, seed variance, baseline availability and architecture-matched random-initialisation controls remain uncommon"
+    },
+    {
+     "paragraph_line": 107,
+     "sentence": "(sec-11-baselines)= ## Baselines and controls"
+    },
+    {
+     "paragraph_line": 198,
+     "sentence": "The ordering, however, is stable under the restructuring: subject-identity analyses and baseline-artefact availability are the least reported items, release sta"
+    },
+    {
+     "paragraph_line": 198,
+     "sentence": "Random-initialisation controls are therefore not the least reported item in these counts."
+    },
+    {
+     "paragraph_line": 275,
+     "sentence": "Baseline availability and subject-identity analyses are the least reported items for foundation-model claims, and random-initialisation controls are reported in"
+    }
+   ],
+   "section_failing_checks": [],
+   "section_failing_checks_pending_coordinator_ruling": [
+    "DIRECTIVE_WHITELIST_VIOLATION"
+   ]
+  }
+ },
+ "structural_results": {
+  "NO_LABEL_DIRECTIVE": "pass",
+  "NO_DUPLICATE_NAME": "pass",
+  "duplicate_labels_across_content": 0,
+  "labels_defined_across_content": 152,
+  "NO_ICON_COLOR": "n/a",
+  "NO_ICON_COLOR_reason": "7V: dropdowns are injected at Phase 14 (0 dropdowns present, as required)",
+  "FIGURE_DROPDOWN_MATCH": "n/a",
+  "FIGURE_DROPDOWN_MATCH_reason": "Phase 14V/19V/20V only",
+  "FIGURE_HAS_IMAGE_PATH": "pass",
+  "NO_PROCESS_LANGUAGE": "pass",
+  "NO_WRITER_SCRATCHPAD": "pass",
+  "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+  "DIRECTIVE_WHITELIST_VIOLATION": "fail",
+  "DIRECTIVE_WHITELIST_VIOLATION_reason": "literal whitelist omits margin (60 blocks, all sections), table (sec5, sec9) and list-table (sec8); comprev-section-writing mandates ':::{margin} Provenance'. No forbidden contents/toctree/include/tableofcontents and no role-syntax misinvocations. Coordinator ruling required.",
+  "CITE_KEYS_EXIST": "pass",
+  "CITE_KEYS_EXIST_reason": "evaluated against citation_key_map v2 (1981 keys); references.bib not yet built",
+  "NO_BARE_AUTHOR_NAMES": "fail",
+  "FORBIDDEN_LEXICON": "pass",
+  "forbidden_lexicon": {
+   "scan": "scan_prose over the 10 section files, whole-token",
+   "raw_hits": [
+    {
+     "section": "section_02",
+     "file": "02_datasets_evaluation.md",
+     "line": 230,
+     "term": "prediction error"
+    },
+    {
+     "section": "section_07",
+     "file": "07_brain_computer_interfaces.md",
+     "line": 191,
+     "term": "batch"
+    },
+    {
+     "section": "section_09",
+     "file": "09_transfer_generalisation.md",
+     "line": 55,
+     "term": "batch"
+    },
+    {
+     "section": "section_09",
+     "file": "09_transfer_generalisation.md",
+     "line": 230,
+     "term": "batch"
+    },
+    {
+     "section": "section_09",
+     "file": "09_transfer_generalisation.md",
+     "line": 237,
+     "term": "batch"
+    },
+    {
+     "section": "section_09",
+     "file": "09_transfer_generalisation.md",
+     "line": 248,
+     "term": "batch"
+    },
+    {
+     "section": "section_09",
+     "file": "09_transfer_generalisation.md",
+     "line": 251,
+     "term": "batch"
+    },
+    {
+     "section": "section_09",
+     "file": "09_transfer_generalisation.md",
+     "line": 253,
+     "term": "batch"
+    },
+    {
+     "section": "section_09",
+     "file": "09_transfer_generalisation.md",
+     "line": 293,
+     "term": "batch"
+    }
+   ],
+   "scoped_exclusions": [
+    {
+     "term": "batch",
+     "files": [
+      "07_brain_computer_interfaces.md:191",
+      "09_transfer_generalisation.md:55,230,237,248,251,253,293"
+     ],
+     "justification": "deep-learning sense: 'batch normalisation', 'batch size', 'test batch', 'batch regime'; not the forbidden pipeline sense"
+    },
+    {
+     "term": "prediction error",
+     "files": [
+      "02_datasets_evaluation.md:230"
+     ],
+     "justification": "'age-prediction error (MAE and R\u00b2)', a regression metric; not the forbidden sense"
+    }
+   ]
+  },
+  "FIGURE_WIDTH_DECLARED": "pass",
+  "MYSTMD_INSTALLED": "pass",
+  "MYSTMD_INSTALLED_note": "myst v1.13.0 present in env 'myst'; requires Node 22 (env 'node22') in this sandbox",
+  "BUILD_PASSES": "fail",
+  "BUILD_PASSES_note": "run at 7V on coordinator request. 3 \u26d4 errors, none attributable to section files: references.bib stub (x2, expected until Phase 9) and template myst.yml corresponding-author email. Exit code 1 from sandbox uv_interface_addresses after content build.",
+  "ZERO_CITATION_ERRORS": "fail",
+  "ZERO_CITATION_ERRORS_note": "3636 'Could not link citation' warnings, expected at 7V (no references.bib); deferred",
+  "ZERO_IMAGE_ERRORS": "pass",
+  "BIB_CITE_KEYS_RESOLVE": "pass",
+  "BIB_CITE_KEYS_RESOLVE_note": "coordinator-specified fallback against citation_key_map v2: 0 of 2331 section-unique keys (3636 occurrences) unresolved. Sub-check 1 (bib file >=100 entries) not applicable until Phase 9.",
+  "UNRESOLVED_CITE_KEYS": 0,
+  "BROKEN_FIGURE_REFS": 0,
+  "TOC_MATCHES_FILES": "pass",
+  "TOC_MATCHES_FILES_note": "run on staged repo; all 15 toc files exist",
+  "BIBLIOGRAPHY_PATH_MATCHES_MYSTYML": "n/a",
+  "BIBLIOGRAPHY_PATH_MATCHES_MYSTYML_reason": "Phase 14V/20V; references.bib is the template stub until Phase 9",
+  "FIGURE_NOTEBOOK_MATCH": "pass",
+  "FIGURE_NOTEBOOK_MATCH_note": "31/31 figures have a notebook with >=1 non-empty code cell containing plt.subplots / fig = / ax.",
+  "FIGURE_NOTEBOOK_SELF_CONTAINED": "fail",
+  "FIGURE_NOTEBOOK_SELF_CONTAINED_note": "3 sec4 notebooks import IPython.display. Every notebook's shared_style symbols are defined in its own section's copy, but no single shared_style.py serves all 31 notebooks (see shared_style_diff).",
+  "HEADING_STYLE_CONSISTENT": "n/a",
+  "HEADING_STYLE_CONSISTENT_reason": "Phase 14/20 check (audit_headings in comprev-critic not loaded); partial 7V check: 0 manual number prefixes in headings",
+  "METHODS_LEDGER_FRESH": "n/a",
+  "METHODS_LEDGER_FRESH_reason": "Phase 20V only",
+  "EVIDENCE_JSONS_EXIST": "n/a",
+  "EVIDENCE_JSONS_EXIST_reason": "evidence/ directory populated at Phase 14",
+  "EVIDENCE_FINDINGS_ARE_OBJECTS": "n/a",
+  "EVIDENCE_FINDINGS_ARE_OBJECTS_reason": "Phase 14V/20V",
+  "EVIDENCE_PACKAGES_POPULATED": "n/a",
+  "EVIDENCE_PACKAGES_POPULATED_reason": "Phase 14V/20V",
+  "AUTHORS_YML_EXISTS": "n/a",
+  "AUTHORS_YML_EXISTS_reason": "Phase 14/20 structural check (template file present)",
+  "AUTHOR_IDENTITY_NOT_PLACEHOLDER": "n/a",
+  "AUTHOR_IDENTITY_NOT_PLACEHOLDER_reason": "Phase 14V/20V",
+  "ALL_PLUGINS_LISTED": "n/a",
+  "ALL_PLUGINS_LISTED_reason": "Phase 14/20 structural check",
+  "PLUGIN_DIRECTIVES_INVOKED": "n/a",
+  "PLUGIN_DIRECTIVES_INVOKED_reason": "Phase 14V/20V",
+  "PLUGIN_PAYLOAD_MATCHES_SOURCE": "n/a",
+  "PLUGIN_PAYLOAD_MATCHES_SOURCE_reason": "Phase 14V/19V/20V",
+  "DATA_PLUGIN_NEGATIVE_TEST": "n/a",
+  "DATA_PLUGIN_NEGATIVE_TEST_reason": "Phase 14V/19V/20V",
+  "REVIEW_REQUEST_CAPTURED": "n/a",
+  "REVIEW_REQUEST_CAPTURED_reason": "Phase 14V/20V",
+  "EVIDENCE_PARAMETERS_HONORED": "n/a",
+  "EVIDENCE_PARAMETERS_HONORED_reason": "Phase 14V/20V"
+ },
+ "coordinator_checks": {
+  "a_scaffold_figures_produced": "pass (31/31: PNG + .py + .ipynb with plotting code; names match scaffold)",
+  "a_notebook_imports": "fail (3 IPython.display imports, sec4)",
+  "b_caption_caveats": "pass (112/112 non-writer caveats present; 6 matched only after the hygiene substitution map; 31 'Phase 7 writer:' items skipped; negative control rejected)",
+  "c_word_count": "pass (all 10 >= 80% on body prose alone; lowest sec8 6023/7000 = 86.0%)",
+  "d_citation_density": "pass (strict: keys in substantial paragraphs / substantial paragraphs; min 4.69 sec3; substantial = prose paragraph with >= 2 sentences)",
+  "e_evidence_conflict_admonitions": "pass (5-8 per section)",
+  "f_cite_keys_in_package": "pass (0 keys outside findings/nested/pointers/figure_data rows/phase6 conflict resolutions + Roy2019deep)",
+  "g_forbidden_lexicon_and_scratchpad": "pass (10 lexicon hits, all scientific senses, declared as scoped exclusions; 0 scratchpad)",
+  "h_shared_style_union_merge": "NOT conflict-free (see shared_style_diff)"
+ },
+ "shared_style_diff": {
+  "copies": {
+   "section_02": {
+    "version_id": "d58770d8-420b-4ced-a357-c0f09a4d03fd",
+    "md5": "7ce6ff39"
+   },
+   "section_03": {
+    "version_id": "6297a6a8-fdaa-431f-b202-eb040ae1ecd8",
+    "md5": "047e4ed5"
+   },
+   "section_04": {
+    "version_id": "c7352702-fc20-4113-8826-d15cf26a7357",
+    "md5": "5f8e5f9d"
+   },
+   "section_05": {
+    "version_id": "4ed47bad-0054-414e-a587-7b4b9d5f2597",
+    "md5": "722a5cdf"
+   },
+   "section_06": {
+    "version_id": "0ceb355d-6a79-461a-9f56-7e9e9e134ed6",
+    "md5": "77158662"
+   },
+   "section_07": {
+    "version_id": "2704f49e-9bc1-4e6b-81a3-2092d38ddf71",
+    "md5": "c6327e8c"
+   },
+   "section_08": {
+    "version_id": "df1feb38-fc45-47f4-8c3c-84c75bcec276",
+    "md5": "19bc37be"
+   },
+   "section_09": {
+    "version_id": "286602fa-6c04-49a1-94cb-a6bf53acafb7",
+    "md5": "7e80f8c9"
+   },
+   "section_10": {
+    "version_id": "fb5eff6c-2227-467e-aa55-ccb75eb2169d",
+    "md5": "50ba037e"
+   },
+   "section_11": {
+    "version_id": "32cd549c-e00e-4149-96ec-cb61c7f94276",
+    "md5": "a922af3b"
+   },
+   "base_e18e9530": {
+    "version_id": "e18e9530-c6d9-45b6-82bd-4435131ab5c2",
+    "md5": "fe0e246d"
+   }
+  },
+  "distinct_section_copies": 10,
+  "symbols_total": 35,
+  "conflicts": [
+   {
+    "symbol": "COLORS['chance_line']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"#6B7280\"": [
+      "section_03",
+      "section_07",
+      "section_09"
+     ],
+     "\"#7F7F7F\"": [
+      "section_08"
+     ]
+    }
+   },
+   {
+    "symbol": "ERA_COLORS",
+    "kind": "key set differs (union adds keys; check semantic duplicates)",
+    "variants": {
+     "2010-2018 | 2019-2026": [
+      "section_03",
+      "section_07"
+     ],
+     "2010-2018 baseline (dl-eeg-review coding) | 2019-2026 evidence corpus": [
+      "section_06",
+      "section_10"
+     ],
+     "baseline_2010_2018 | corpus_2019_2026": [
+      "section_11"
+     ]
+    }
+   },
+   {
+    "symbol": "EVAL_MARKERS['BEETL 2021']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"^\"": [
+      "section_02",
+      "section_04",
+      "section_05",
+      "section_06",
+      "section_09",
+      "section_10"
+     ],
+     "[\"^\", true]": [
+      "section_07",
+      "section_08"
+     ]
+    }
+   },
+   {
+    "symbol": "EVAL_MARKERS['EEG Foundation Challenge 2025']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"^\"": [
+      "section_02",
+      "section_04",
+      "section_05",
+      "section_06",
+      "section_09",
+      "section_10"
+     ],
+     "[\"^\", false]": [
+      "section_07",
+      "section_08"
+     ]
+    }
+   },
+   {
+    "symbol": "EVAL_MARKERS['EEG/EMG Foundation Challenge 2026']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"^\"": [
+      "section_02",
+      "section_04",
+      "section_05",
+      "section_06",
+      "section_09",
+      "section_10",
+      "section_11"
+     ],
+     "[\"^\", true]": [
+      "section_07",
+      "section_08"
+     ]
+    }
+   },
+   {
+    "symbol": "EVAL_MARKERS['MOABB']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"o\"": [
+      "section_02",
+      "section_04",
+      "section_05",
+      "section_06",
+      "section_09",
+      "section_10",
+      "section_11"
+     ],
+     "[\"o\", true]": [
+      "section_03",
+      "section_07",
+      "section_08"
+     ]
+    }
+   },
+   {
+    "symbol": "EVAL_MARKERS['NeuroAtlas']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"D\"": [
+      "section_02",
+      "section_04",
+      "section_05",
+      "section_06",
+      "section_09",
+      "section_10",
+      "section_11"
+     ],
+     "[\"D\", true]": [
+      "section_03",
+      "section_07",
+      "section_08"
+     ]
+    }
+   },
+   {
+    "symbol": "EVAL_MARKERS['Open EEG Bench']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"s\"": [
+      "section_02",
+      "section_04",
+      "section_05",
+      "section_06",
+      "section_09",
+      "section_10",
+      "section_11"
+     ],
+     "[\"s\", true]": [
+      "section_03",
+      "section_07",
+      "section_08"
+     ]
+    }
+   },
+   {
+    "symbol": "EVAL_MARKERS['author-defined/none']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"o\"": [
+      "section_02",
+      "section_04",
+      "section_05",
+      "section_06",
+      "section_09",
+      "section_10",
+      "section_11"
+     ],
+     "[\"o\", false]": [
+      "section_03",
+      "section_07",
+      "section_08"
+     ]
+    }
+   },
+   {
+    "symbol": "EVAL_MARKERS['other named benchmark']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"v\"": [
+      "section_02",
+      "section_04",
+      "section_05",
+      "section_06",
+      "section_09",
+      "section_10",
+      "section_11"
+     ],
+     "[\"v\", true]": [
+      "section_03",
+      "section_07",
+      "section_08"
+     ]
+    }
+   },
+   {
+    "symbol": "EVAL_MARKERS",
+    "kind": "key set differs (union adds keys; check semantic duplicates)",
+    "variants": {
+     "BEETL 2021 | EEG Foundation Challenge 2025 | EEG/EMG Foundation Challenge 2026 | MOABB | NeuroAtlas | Open EEG Bench | author-defined/none | other named benchmark": [
+      "section_02",
+      "section_04",
+      "section_05",
+      "section_06",
+      "section_07",
+      "section_08",
+      "section_09",
+      "section_10"
+     ],
+     "MOABB | NeuroAtlas | Open EEG Bench | author-defined/none | other named benchmark": [
+      "section_03"
+     ],
+     "EEG/EMG Foundation Challenge 2026 | MOABB | NeuroAtlas | Open EEG Bench | author-defined/none | other named benchmark": [
+      "section_11"
+     ]
+    }
+   },
+   {
+    "symbol": "SPLIT_COLORS",
+    "kind": "key set differs (union adds keys; check semantic duplicates)",
+    "variants": {
+     "cross-subject | multiple | not_applicable | pooled | unclear | within-subject": [
+      "section_02"
+     ],
+     "cross-subject | multiple/paired | n/a | pooled | unclear | within-subject": [
+      "section_03",
+      "section_04",
+      "section_06",
+      "section_07",
+      "section_08",
+      "section_10"
+     ],
+     "cross-dataset | cross-subject | multiple/paired | n/a | pooled | unclear | within-subject": [
+      "section_09"
+     ],
+     "cross-subject | multiple | n/a | pooled | unclear | within-subject": [
+      "section_11"
+     ]
+    }
+   },
+   {
+    "symbol": "SPLIT_MARKERS['cross-subject']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"o\"": [
+      "section_06"
+     ],
+     "\"^\"": [
+      "section_10"
+     ]
+    }
+   },
+   {
+    "symbol": "SPLIT_MARKERS['n/a']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"x\"": [
+      "section_06"
+     ],
+     "\".\"": [
+      "section_10"
+     ]
+    }
+   },
+   {
+    "symbol": "SPLIT_MARKERS['pooled']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"v\"": [
+      "section_06"
+     ],
+     "\"s\"": [
+      "section_10"
+     ]
+    }
+   },
+   {
+    "symbol": "SPLIT_MARKERS['unclear']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"s\"": [
+      "section_06"
+     ],
+     "\"X\"": [
+      "section_10"
+     ]
+    }
+   },
+   {
+    "symbol": "SPLIT_MARKERS['within-subject']",
+    "kind": "dict value differs",
+    "variants": {
+     "\"^\"": [
+      "section_06"
+     ],
+     "\"o\"": [
+      "section_10"
+     ]
+    }
+   },
+   {
+    "symbol": "apply_style_print",
+    "kind": "function body differs",
+    "variants": [
+     [
+      "section_03",
+      "section_07"
+     ],
+     [
+      "section_06"
+     ],
+     [
+      "section_08"
+     ],
+     [
+      "section_09"
+     ],
+     [
+      "section_10"
+     ],
+     [
+      "section_11"
+     ]
+    ]
+   }
+  ],
+  "best_single_copy_unresolved_refs": {
+   "section_02": 66,
+   "section_03": 29,
+   "section_04": 66,
+   "section_05": 80,
+   "section_06": 30,
+   "section_07": 29,
+   "section_08": 42,
+   "section_09": 44,
+   "section_10": 31,
+   "section_11": 30,
+   "base_e18e9530": 91
+  },
+  "union_merge_conflict_free": false,
+  "merge_performed": false
+ },
+ "advisories": [
+  {
+   "section": "section_05",
+   "item": "Rendered figure text uses internal vocabulary: fig_sec5_fm_scrutiny_checklist_heatmap panel c title 'Item-verdicts ... paired verdicts' and table headers 'Batch a', 'Batch b', 'Both batches' (.py lines 118, 127). The md hygiene pass (verdict->rating) did not reach the PNG. Fix: relabel in the .py, re-execute the notebook, re-save PNG."
+  },
+  {
+   "section": "section_11",
+   "item": "fig_sec11_fm_checklist_field_audit renders 'restored coder verdicts' (panel A title) and 'Share of scored verdicts' (x-axis, panels A and B) (.py lines 76-77, 88). Same fix."
+  },
+  {
+   "section": "section_05",
+   "item": "fig_sec5_pretrained_vs_random_init labels rows with raw cite keys (e.g. 'Cui2024neuro', 'Hwang2026b', 'Liu2026hybra'), some truncated. Consider author-year labels from author_name_table."
+  },
+  {
+   "section": "all",
+   "item": "Heuristic MyST-format check 9 (mechanistic verbs with no citation in the sentence or its neighbours): 13 candidate sentences (sec3 1, sec4 1, sec5 4, sec6 1, sec9 1, sec11 5), listed per file; for the Phase 8 critic to adjudicate, not a gate failure."
+  },
+  {
+   "section": "section_02, section_03",
+   "item": "Exempt bare author names: 02:138 (verbatim source quotation in Provenance margin), 03:16 ('Roy et al.' inside a mandatory Phase 6 caveat)."
+  }
+ ],
+ "residual_items": [
+  {
+   "section": "section_02",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "02_datasets_evaluation.md:106 (figure)",
+   "fix": "Replace bare author mentions with textual citations: 'Aktar et al.' -> {cite:t}`Aktar2025balancing`; 'Tejesh et al.' -> {cite:t}`Tejesh2026sliding`; 'Li et al.' -> {cite:t}`Li2026adaptive`; 'Chen et al.' -> {cite:t}`Chen2025meta`."
+  },
+  {
+   "section": "section_07",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "07_brain_computer_interfaces.md:37 (figure)",
+   "fix": "Replace bare author mentions with textual citations: 'Ingolfsson et al.' -> {cite:t}`Ingolfsson2020eeg`."
+  },
+  {
+   "section": "section_07",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "07_brain_computer_interfaces.md:135 (figure)",
+   "fix": "Replace bare author mentions with textual citations: 'Liu et al.' -> {cite:t}`Liu2026fsdbn`; 'Yadav et al.' -> {cite:t}`Yadav2026brain`; 'Tang et al.' -> {cite:t}`Tang2026aligning`. Tang2026aligning is a plotted row of this figure but is not cited anywhere in the caption; the {cite:t} fix also adds that missing caption citation."
+  },
+  {
+   "section": "section_07",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "07_brain_computer_interfaces.md:186 (figure)",
+   "fix": "Replace bare author mentions with textual citations: 'Ma et al.' -> {cite:t}`Ma2022large`; 'Mari et al.' -> {cite:t}`Mari2023machine`."
+  },
+  {
+   "section": "section_10",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "10_interpretability.md:58 (admonition)",
+   "fix": "Replace bare author mentions with textual citations: 'Farahat et al.' -> {cite:t}`Farahat2019convolutional`; 'Cui et al.' -> {cite:t}`Cui2023best`."
+  },
+  {
+   "section": "section_10",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "10_interpretability.md:79 (body)",
+   "fix": "Replace bare author mentions with textual citations: 'Kong et al.' -> {cite:t}`Kong2020time`."
+  },
+  {
+   "section": "section_10",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "10_interpretability.md:85 (admonition)",
+   "fix": "Replace bare author mentions with textual citations: 'Trocellier et al.' -> {cite:t}`Trocellier2026visual`."
+  },
+  {
+   "section": "section_10",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "10_interpretability.md:132 (admonition)",
+   "fix": "Replace bare author mentions with textual citations: 'Hu et al.' -> {cite:t}`Hu2025ica`."
+  },
+  {
+   "section": "section_10",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "10_interpretability.md:158 (admonition)",
+   "fix": "Replace bare author mentions with textual citations: 'Lin et al.' -> {cite:t}`Lin2026leveraging`."
+  },
+  {
+   "section": "section_10",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "10_interpretability.md:173 (body)",
+   "fix": "Replace bare author mentions with textual citations: 'Tang et al.' -> {cite:t}`Tang2026eeg`."
+  },
+  {
+   "section": "section_10",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "10_interpretability.md:175 (body)",
+   "fix": "Replace bare author mentions with textual citations: 'Xiong et al.' -> {cite:t}`Xiong2026prise`; 'Chen et al.' -> {cite:t}`Chen2025mendr`."
+  },
+  {
+   "section": "section_10",
+   "check": "NO_BARE_AUTHOR_NAMES",
+   "location": "10_interpretability.md:179 (body)",
+   "fix": "Replace bare author mentions with textual citations: 'Dani et al.' -> {cite:t}`Dani2026parameter`; 'Johny et al.' -> {cite:t}`Johny2026large`."
+  },
+  {
+   "section": "section_04",
+   "check": "FIGURE_NOTEBOOK_SELF_CONTAINED (coordinator check a)",
+   "location": "figures/notebooks/fig_sec4_architecture_mix_then_now.ipynb:cell3:line2; fig_sec4_eegnet_baseline_protocol_matching.ipynb:cell2:line2; fig_sec4_architecture_gain_vs_protocol_gain.ipynb:cell2:line2",
+   "fix": "Remove 'from IPython.display import ...' (outside the stdlib/SciPy stack); save the figure with fig.savefig and drop the display call. Re-save the three .ipynb (and .py if it carries the import)."
+  },
+  {
+   "section": "all (02-11)",
+   "check": "DIRECTIVE_WHITELIST_VIOLATION",
+   "location": "60 :::{margin} blocks (every section); :::{table} in 05_foundation_models.md and 09_transfer_generalisation.md; ```{list-table} in 08_cognitive_affective.md",
+   "fix": "Coordinator ruling required (skill conflict, not a writer error): the validator whitelist (figure, dropdown, admonition, warning, evidence-explorer) omits margin/table/list-table, but comprev-section-writing mandates ':::{margin} Provenance'. All render without warnings in myst v1.13.0. Either extend the whitelist to margin, table, list-table (recommended), or have writers convert margins to admonitions and tables to figures."
+  },
+  {
+   "section": "cross-section (Phase 14)",
+   "check": "SHARED_STYLE_UNION_MERGE (coordinator check h)",
+   "location": "10 distinct figures/notebooks/shared_style.py copies (one per section) + base e18e9530",
+   "fix": "Union merge is NOT conflict-free. Resolve before merging: COLORS['chance_line'] (#6B7280 in s03/s07/s09 vs #7F7F7F in s08); EVAL_MARKERS values are str in s02/s04/s05/s06/s09/s10/s11 but (marker, filled) tuples in s03/s07/s08 (8 keys); SPLIT_MARKERS assigns different markers to all 5 splits in s06 vs s10; apply_style_print has 6 different bodies; ERA_COLORS uses 3 key schemes and SPLIT_COLORS 3+ key schemes ('n/a' vs 'not_applicable', 'multiple' vs 'multiple/paired'). Notebooks of s03/s07/s08 index EVAL_MARKERS as tuples, so a str-valued merge breaks them. No single copy serves all 31 notebooks (best copy leaves 29 symbol references undefined)."
+  },
+  {
+   "section": "section_02",
+   "check": "UNRESOLVED_NUMREF (pending section 12)",
+   "location": "02_datasets_evaluation.md:228 {numref}`fig-sec12-evaluation-ladder`",
+   "fix": "Non-failing at 7V. Section 12 must produce figure name fig-sec12-evaluation-ladder (scaffold-specified); re-check at 14V."
+  },
+  {
+   "section": "repository (not section-attributable)",
+   "check": "BUILD_PASSES",
+   "location": "myst.yml contributors[1]; content/references.bib",
+   "fix": "\u26d4 'corresponding must include email for corresponding author' comes from the template myst.yml (fix at Phase 14 assembly). \u26d4 references.bib 'format not supported' (x2) is the template stub; expected until Phase 9 builds the bibliography."
+  },
+  {
+   "section": "toolchain",
+   "check": "MYSTMD_INSTALLED / BUILD_PASSES",
+   "location": "conda env 'myst' (node v26.13.1)",
+   "fix": "myst v1.13.0 under Node 26 crashes in its HTTP client ('The onCancel handler was attached after the promise settled') while fetching the book-theme template. Under Node 22.23.5 (env 'node22', same myst.cjs) the content stage completes. Use Node 22 for later builds and record it in Methods.md toolchain versions; api.mystmd.org was added to the allowlist this phase."
+  }
+ ],
+ "deviations": [
+  "Build ran under Node 22.23.5 (conda env 'node22') executing the myst v1.13.0 bundle from env 'myst', because Node 26 in env 'myst' crashes in myst's HTTP client; the site-server stage then failed on a sandbox restriction (uv_interface_addresses) after content processing, so HTML assets were not served/exported, but all 15 pages and 31 figure images were processed.",
+  "Caption-caveat check covers the 31 scaffold figure_data entries (comparison_id = fig: label). Non-scaffold figure_data comparisons are not drawn as figures and were not checked.",
+  "Word count: own tokenizer (cite roles stripped); 'body prose' excludes captions, admonitions, margins, tables and headings. Writer-reported counts differ in scope.",
+  "Substantial paragraph = top-level prose paragraph with >= 2 sentences (lists, headings, directives excluded).",
+  "Bare-author-name detection is regex-based ('Surname et al.' / 'Surname and colleagues'); two-author 'X and Y' forms are not detected."
+ ],
+ "gate_file": "gate_sections_drafted.json",
+ "coordinator_closure": {
+  "date": "2026-12-05",
+  "residuals_resolved": {
+   "NO_BARE_AUTHOR_NAMES": "fixed by writers 02 (8da5680b), 07 (be5a5672), 10 (708a8a7d); coordinator re-grep: 0 bare 'X et al.' outside {cite:t} except 2 exempt: s02 'Wu et al., 2025' inside verbatim provenance quote; s03 'Roy et al. instrument' inside a verbatim Phase 6 mandatory caveat",
+   "FIGURE_NOTEBOOK_SELF_CONTAINED": "fixed by writer 04: IPython.display removed from 3 notebooks+3 .py (nb 34bd717e, c9d2c6ca, 96d71115; py b2ea5fc1, 5b1372d7, f9337758); PNGs pixel-identical",
+   "DIRECTIVE_WHITELIST_VIOLATION": "COORDINATOR RULING: margin, table and list-table directives are permitted (comprev-section-writing mandates :::{margin} Provenance notes; tables are needed for Phase 6 table-form restructures). Skill conflict logged for maintainers.",
+   "SHARED_STYLE_UNION_MERGE": "deferred to Phase 14 assembly: reconcile COLORS['chance_line'] and EVAL_MARKERS type conflicts into one shared_style.py and re-execute all notebooks",
+   "UNRESOLVED_NUMREF": "fig-sec12-evaluation-ladder and sec-intro/sec-conclusion targets to be produced in Phase 11; re-check at 14V",
+   "BUILD_PASSES": "template myst.yml corresponding-author email and references.bib stub fixed at Phase 14; myst v1.13.0 crashes under Node 26 -> use Node 22 env for builds"
+  },
+  "current_md_versions": {
+   "section_02": "8da5680b-a447-4d08-8198-98b312d79f5a",
+   "section_03": "db79116d-265b-4dbc-8fd0-7c41d44cc2c8",
+   "section_04": "d9508d68-797d-4a73-b0c1-9b338fd70e0f",
+   "section_05": "a2943285-25f3-44a1-8bba-b3c863816ed3",
+   "section_06": "7b72657d-9298-4ffe-9490-0cb9f6c19014",
+   "section_07": "be5a5672-f053-49d7-a295-68c49fcde680",
+   "section_08": "bc04b2bb-a4a3-4412-b8b8-ef85e9c7e590",
+   "section_09": "cab918f6-d140-4415-9ff5-b5b0ac141d8d",
+   "section_10": "708a8a7d-c806-4876-884d-e3ff53c7069f",
+   "section_11": "103ccfbf-dcc8-437b-bc88-2036767dfc9e"
+  },
+  "gate_after_closure": "pass (conditional items deferred to Phase 11/14 as listed)"
+ }
+}

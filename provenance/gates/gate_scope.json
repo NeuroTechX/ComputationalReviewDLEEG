@@ -1,0 +1,1228 @@
+{
+  "title": "Deep Learning for EEG Analysis, 2019-2026: A Critical Review Since Roy et al. (2019)",
+  "review_request_path": "provenance/review_request.md",
+  "thesis_question": "What has actually changed in deep learning for EEG since the 154-paper, 2010-2018 corpus of Roy et al. (2019), measured on that review's own seven data-item dimensions — and do the gains claimed by the EEG foundation-model wave survive random-init controls, subject-identity scrutiny and matched split protocols when evaluated under community infrastructure (MOABB, Open EEG Bench, NeuroAtlas) and the community challenges?",
+  "audience": "Researchers and engineers in machine learning for EEG, computational neuroscience and BCI — including the NeuroTechX/MOABB/braindecode open-infrastructure community — who need a critical, evidence-tagged account of the 2019-2026 literature rather than a catalogue.",
+  "length_target": {
+    "sections": 12,
+    "pages_estimate": "120-180",
+    "words_per_core_section_estimate": "6000-9000",
+    "notes": "Twelve sections; sections 1 and 12 are bookends written last and are shorter (2000-4000 words each)."
+  },
+  "anchor_paper": {
+    "citation": "Roy Y, Banville H, Albuquerque I, Gramfort A, Falk TH, Faubert J. Deep learning-based electroencephalography analysis: a systematic review. J Neural Eng 2019;16(5):051001",
+    "pmid": "31151119",
+    "arxiv": "1901.05498",
+    "retrieval_rule": "Find by database search; never type its DOI from memory.",
+    "corpus": "154 papers, 2010-2018",
+    "supplementary_data_source": "github.com/hubertjb/dl-eeg-review (MIT licence) — citable as a data source",
+    "snowball_role": {
+      "backward_citations": "the 2010-2018 baseline corpus against which all change is measured",
+      "forward_citations": "approximately 2000 works in OpenAlex — the core of this review; page through exhaustively with the configured OpenAlex API key and screen every record, never sample by top-cited or most-recent pages"
+    },
+    "comparison_frame_dimensions": [
+      "application domain",
+      "data and preprocessing",
+      "input representation",
+      "architecture",
+      "training procedure",
+      "evaluation and baselines",
+      "reproducibility"
+    ],
+    "comparison_rule": "Every section reports, on the relevant anchor dimensions, what has changed since 2018."
+  },
+  "databases_required": [
+    "arXiv",
+    "OpenAlex",
+    "Semantic Scholar",
+    "DBLP",
+    "PubMed",
+    "Europe PMC"
+  ],
+  "database_notes": {
+    "OpenAlex": "API key is configured in Credentials; use it on every request.",
+    "Semantic Scholar": "Keyword search was rate-limited in the pilot: back off and retry, and use per-paper endpoints.",
+    "DBLP": "Served a bot-check page on every request in the pilot. Do NOT circumvent it. Cover its venues via OpenAlex and Semantic Scholar venue filters (NeurIPS, ICLR, ICML, AAAI, IEEE TNSRE, IEEE TBME, J Neural Eng) and record DBLP as unavailable if it still is."
+  },
+  "evaluation_infrastructure_frame": {
+    "rule": "The evaluation sections are framed around NeuroTechX and allied community infrastructure, and every quantitative result in the review is tagged with the protocol it was measured under.",
+    "infrastructure": [
+      "MOABB — Mother of All BCI Benchmarks (github.com/NeuroTechX/moabb; Jayaram & Barachant 2018; Aristimunha et al. Zenodo release 10.5281/zenodo.10034223)",
+      "braindecode (github.com/braindecode/braindecode) and its pretrained foundation-model wrappers",
+      "Open EEG Bench (github.com/braindecode/OpenEEGBench, Zenodo 10.5281/zenodo.19698863) — parameter-efficient fine-tuning of EEG foundation models across 12 datasets",
+      "NeuroAtlas (Kontras et al., NeurIPS 2026 Datasets & Benchmarks)"
+    ],
+    "challenges": [
+      "EEG/EMG Foundation Challenge 2026 (NeurIPS 2026 Brain and Body Workshop; neural-interfaces26.github.io; github.com/neural-interfaces26/2026-competition; run with Benchopt and NeuralBench; organised with Yneuro and Meta FAIR / Meta Reality Labs)",
+      "EEG Foundation Challenge 2025",
+      "BEETL 2021"
+    ],
+    "challenge_datasets": [
+      "PROTEUS",
+      "NEMAR nm000290"
+    ],
+    "challenge_questions": [
+      "cross-subject generalisation",
+      "returning versus new participants",
+      "subject-identity shortcuts"
+    ],
+    "comparability_rule": "For every result discussed, say which protocol (if any) it was evaluated under; where a paper's numbers are not comparable to MOABB or Open EEG Bench numbers, say why."
+  },
+  "foundation_model_scrutiny_checklist": {
+    "applies_to": "every foundation-model / pretraining claim in every cluster and every section",
+    "carried_as": "per-cluster evidence requirement (clusters[].evidence_requirements and clusters[].fm_scrutiny_checklist) and a Phase 8/16 critic track",
+    "items": [
+      "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+      "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+      "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+      "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+      "release_status: are the model weights, training code and an explicit licence released?"
+    ],
+    "verdict_values": [
+      "reported",
+      "not_reported",
+      "contradicted"
+    ],
+    "inference_rule": "A checklist verdict must trace to a verbatim sentence in the paper; an inferred verdict is recorded as not_reported."
+  },
+  "non_citable_sources": [
+    {
+      "name": "NeuroTechX EEG-FM Atlas",
+      "url": "github.com/m9h/emeg-fm",
+      "rule": "Holds hands-on re-runs of these models but has no DOI: never cite as a finding; it may be named by URL in Methods or in the limitations as related work in progress."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "cluster_01",
+      "name": "Anchor corpus and the shape of the field (2010-2018 baseline vs 2019-2026)",
+      "topics": [
+        "Roy et al. 2019 systematic review (J Neural Eng 16(5):051001, PMID 31151119, arXiv 1901.05498)",
+        "backward citations of the anchor = 2010-2018 baseline corpus (154 papers)",
+        "dl-eeg-review supplementary tables (github.com/hubertjb/dl-eeg-review, MIT licence) as a data source",
+        "forward citations of the anchor (~2000 works in OpenAlex) screened exhaustively",
+        "bibliometrics: publication volume, venue mix (NeurIPS/ICLR/ICML/AAAI vs IEEE TNSRE/TBME/J Neural Eng), task mix",
+        "prior and competing review articles on deep learning for EEG since 2019",
+        "the seven data-item dimensions as a longitudinal comparison frame"
+      ],
+      "section_targets": [
+        "section_01",
+        "section_12"
+      ],
+      "required_coverage_items": [
+        "Roy et al. 2019 anchor and dl-eeg-review supplementary tables"
+      ],
+      "min_papers": 150,
+      "evidence_requirements": [
+        "Record, for every extracted paper: year, venue, dataset(s), split protocol (within-subject | pooled | cross-subject | unclear), and whether code/weights are public.",
+        "Tag every reported number with the evaluation protocol it came from (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or author-defined); flag non-comparability to MOABB / Open EEG Bench numbers with a reason.",
+        "Score the paper on each of the seven anchor data-item dimensions (application domain; data and preprocessing; input representation; architecture; training procedure; evaluation and baselines; reproducibility) so the section can state what changed since the 2010-2018 baseline.",
+        "Apply the five-point foundation-model scrutiny checklist to EVERY claim that a pretrained/foundation model beats a baseline; record each verdict as reported | not_reported | contradicted, never as an inference.",
+        "Copy source sentences verbatim for every number; DOIs and metadata come from API responses only."
+      ],
+      "fm_scrutiny_checklist": [
+        "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+        "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+        "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+        "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+        "release_status: are the model weights, training code and an explicit licence released?"
+      ]
+    },
+    {
+      "id": "cluster_02",
+      "name": "Datasets, benchmark infrastructure, challenges and evaluation protocol",
+      "topics": [
+        "TUH EEG corpora (TUAB, TUEV, TUSZ) and other large public corpora",
+        "MOABB (github.com/NeuroTechX/moabb; Jayaram & Barachant 2018; Aristimunha et al. Zenodo 10.5281/zenodo.10034223)",
+        "braindecode (github.com/braindecode/braindecode) and its pretrained foundation-model wrappers",
+        "Open EEG Bench (github.com/braindecode/OpenEEGBench, Zenodo 10.5281/zenodo.19698863; PEFT of EEG foundation models across 12 datasets)",
+        "NeuroAtlas (Kontras et al., NeurIPS 2026 Datasets & Benchmarks)",
+        "EEG/EMG Foundation Challenge 2026 (NeurIPS 2026 Brain and Body Workshop; neural-interfaces26.github.io; github.com/neural-interfaces26/2026-competition; Benchopt + NeuralBench)",
+        "EEG Foundation Challenge 2025; BEETL 2021",
+        "challenge datasets: PROTEUS, NEMAR nm000290",
+        "within-subject vs pooled vs cross-subject splits; returning vs new participants",
+        "leakage pathways: window overlap, trial-level splitting, normalisation across splits, subject-identity shortcuts",
+        "metric choice, statistical comparison across datasets, Benchopt-style reproducible harnesses"
+      ],
+      "section_targets": [
+        "section_02"
+      ],
+      "required_coverage_items": [
+        "NeuroAtlas (Kontras et al., NeurIPS 2026 Datasets & Benchmarks)",
+        "Open EEG Bench (github.com/braindecode/OpenEEGBench, Zenodo 10.5281/zenodo.19698863)",
+        "NeurIPS 2026 Neural Interfaces competition (EEG/EMG Foundation Challenge 2026)",
+        "MOABB (Jayaram & Barachant 2018; Aristimunha et al. Zenodo 10.5281/zenodo.10034223)",
+        "braindecode and its pretrained foundation-model wrappers",
+        "EEG Foundation Challenge 2025",
+        "BEETL 2021",
+        "PROTEUS dataset",
+        "NEMAR nm000290 dataset",
+        "TUH EEG corpora"
+      ],
+      "min_papers": 150,
+      "evidence_requirements": [
+        "Record, for every extracted paper: year, venue, dataset(s), split protocol (within-subject | pooled | cross-subject | unclear), and whether code/weights are public.",
+        "Tag every reported number with the evaluation protocol it came from (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or author-defined); flag non-comparability to MOABB / Open EEG Bench numbers with a reason.",
+        "Score the paper on each of the seven anchor data-item dimensions (application domain; data and preprocessing; input representation; architecture; training procedure; evaluation and baselines; reproducibility) so the section can state what changed since the 2010-2018 baseline.",
+        "Apply the five-point foundation-model scrutiny checklist to EVERY claim that a pretrained/foundation model beats a baseline; record each verdict as reported | not_reported | contradicted, never as an inference.",
+        "Copy source sentences verbatim for every number; DOIs and metadata come from API responses only."
+      ],
+      "fm_scrutiny_checklist": [
+        "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+        "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+        "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+        "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+        "release_status: are the model weights, training code and an explicit licence released?"
+      ]
+    },
+    {
+      "id": "cluster_03",
+      "name": "Input representations and preprocessing pipelines",
+      "topics": [
+        "raw time-series input vs spectrogram / time-frequency representations vs handcrafted features",
+        "filtering, artefact removal (ICA, ASR), resampling, windowing, normalisation and standardisation",
+        "channel and montage handling: fixed montage, channel-agnostic/channel-embedding models, missing or mismatched channels",
+        "electrode-space vs source-space and topographic image representations",
+        "tokenisation and patching schemes for transformer inputs",
+        "data augmentation for EEG",
+        "preprocessing reporting completeness against the 2019 data-item dimensions"
+      ],
+      "section_targets": [
+        "section_03"
+      ],
+      "required_coverage_items": [],
+      "min_papers": 150,
+      "evidence_requirements": [
+        "Record, for every extracted paper: year, venue, dataset(s), split protocol (within-subject | pooled | cross-subject | unclear), and whether code/weights are public.",
+        "Tag every reported number with the evaluation protocol it came from (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or author-defined); flag non-comparability to MOABB / Open EEG Bench numbers with a reason.",
+        "Score the paper on each of the seven anchor data-item dimensions (application domain; data and preprocessing; input representation; architecture; training procedure; evaluation and baselines; reproducibility) so the section can state what changed since the 2010-2018 baseline.",
+        "Apply the five-point foundation-model scrutiny checklist to EVERY claim that a pretrained/foundation model beats a baseline; record each verdict as reported | not_reported | contradicted, never as an inference.",
+        "Copy source sentences verbatim for every number; DOIs and metadata come from API responses only."
+      ],
+      "fm_scrutiny_checklist": [
+        "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+        "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+        "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+        "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+        "release_status: are the model weights, training code and an explicit licence released?"
+      ]
+    },
+    {
+      "id": "cluster_04",
+      "name": "Supervised architectures: convolutional, recurrent, hybrid, graph and transformer models",
+      "topics": [
+        "compact CNN baselines (EEGNet, ShallowConvNet/DeepConvNet lineage) and their continued competitiveness",
+        "recurrent and convolutional-recurrent hybrids",
+        "graph neural networks over electrode montages",
+        "transformer and attention architectures for EEG; CORTEG (arXiv 2605.10337)",
+        "state-space and long-sequence models",
+        "model capacity vs dataset size; matched training-budget comparisons",
+        "architecture ablations and whether reported gains survive protocol matching"
+      ],
+      "section_targets": [
+        "section_04"
+      ],
+      "required_coverage_items": [
+        "CORTEG (arXiv 2605.10337)"
+      ],
+      "min_papers": 150,
+      "evidence_requirements": [
+        "Record, for every extracted paper: year, venue, dataset(s), split protocol (within-subject | pooled | cross-subject | unclear), and whether code/weights are public.",
+        "Tag every reported number with the evaluation protocol it came from (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or author-defined); flag non-comparability to MOABB / Open EEG Bench numbers with a reason.",
+        "Score the paper on each of the seven anchor data-item dimensions (application domain; data and preprocessing; input representation; architecture; training procedure; evaluation and baselines; reproducibility) so the section can state what changed since the 2010-2018 baseline.",
+        "Apply the five-point foundation-model scrutiny checklist to EVERY claim that a pretrained/foundation model beats a baseline; record each verdict as reported | not_reported | contradicted, never as an inference.",
+        "Copy source sentences verbatim for every number; DOIs and metadata come from API responses only."
+      ],
+      "fm_scrutiny_checklist": [
+        "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+        "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+        "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+        "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+        "release_status: are the model weights, training code and an explicit licence released?"
+      ]
+    },
+    {
+      "id": "cluster_05",
+      "name": "Self-supervised learning and EEG foundation models",
+      "topics": [
+        "self-supervised objectives for EEG: contrastive, masked reconstruction, JEPA-style, distillation",
+        "BENDR, BIOT, LaBraM, EEGPT, CBraMod",
+        "REVE, LUNA, EEGDINO, ZUNA, CodeBrain, Uni-NTFM, NOMAD-EEG (arXiv 2610.35246)",
+        "Guetschel et al. on masking geometry and JEPA collapse (arXiv 2609.33487)",
+        "NeurIPS 2026 EEG papers: DEFT (arXiv 2610.14497), MAGE (arXiv 2611.09928), multi-teacher distillation pretraining (arXiv 2603.04478), CORTEG (arXiv 2605.10337), MindAlign (arXiv 2605.24523)",
+        "pretraining corpora, scaling behaviour and compute reporting",
+        "fine-tuning and parameter-efficient fine-tuning (LoRA, adapters, linear probing) of EEG foundation models",
+        "random-init and from-scratch controls for pretraining claims",
+        "released weights, code and licences for EEG foundation models"
+      ],
+      "section_targets": [
+        "section_05",
+        "section_01"
+      ],
+      "required_coverage_items": [
+        "FMScope \"identity trap\" (arXiv 2606.06647)",
+        "NOMAD-EEG (arXiv 2610.35246)",
+        "Guetschel et al., masking geometry and JEPA collapse (arXiv 2609.33487)",
+        "REVE",
+        "LUNA",
+        "CBraMod",
+        "LaBraM",
+        "BIOT",
+        "BENDR",
+        "EEGPT",
+        "EEGDINO",
+        "ZUNA",
+        "CodeBrain",
+        "Uni-NTFM",
+        "DEFT (arXiv 2610.14497)",
+        "MAGE (arXiv 2611.09928)",
+        "multi-teacher distillation pretraining (arXiv 2603.04478)",
+        "CORTEG (arXiv 2605.10337)",
+        "MindAlign (arXiv 2605.24523)"
+      ],
+      "min_papers": 150,
+      "evidence_requirements": [
+        "Record, for every extracted paper: year, venue, dataset(s), split protocol (within-subject | pooled | cross-subject | unclear), and whether code/weights are public.",
+        "Tag every reported number with the evaluation protocol it came from (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or author-defined); flag non-comparability to MOABB / Open EEG Bench numbers with a reason.",
+        "Score the paper on each of the seven anchor data-item dimensions (application domain; data and preprocessing; input representation; architecture; training procedure; evaluation and baselines; reproducibility) so the section can state what changed since the 2010-2018 baseline.",
+        "Apply the five-point foundation-model scrutiny checklist to EVERY claim that a pretrained/foundation model beats a baseline; record each verdict as reported | not_reported | contradicted, never as an inference.",
+        "Copy source sentences verbatim for every number; DOIs and metadata come from API responses only."
+      ],
+      "fm_scrutiny_checklist": [
+        "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+        "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+        "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+        "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+        "release_status: are the model weights, training code and an explicit licence released?"
+      ]
+    },
+    {
+      "id": "cluster_06",
+      "name": "Clinical applications: epilepsy, sleep and pathology screening",
+      "topics": [
+        "seizure detection and prediction; event-based vs epoch-based scoring conventions",
+        "automated sleep staging and agreement with expert scoring",
+        "EEG pathology/abnormality screening and triage",
+        "patient-disjoint evaluation, external validation and prospective evaluation",
+        "class imbalance, false-alarm rate per hour, calibration",
+        "clinical deployment, regulatory status and prospective clinical studies",
+        "foundation-model fine-tuning on clinical corpora vs task-specific supervised baselines"
+      ],
+      "section_targets": [
+        "section_06"
+      ],
+      "required_coverage_items": [
+        "TUH EEG corpora"
+      ],
+      "min_papers": 150,
+      "evidence_requirements": [
+        "Record, for every extracted paper: year, venue, dataset(s), split protocol (within-subject | pooled | cross-subject | unclear), and whether code/weights are public.",
+        "Tag every reported number with the evaluation protocol it came from (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or author-defined); flag non-comparability to MOABB / Open EEG Bench numbers with a reason.",
+        "Score the paper on each of the seven anchor data-item dimensions (application domain; data and preprocessing; input representation; architecture; training procedure; evaluation and baselines; reproducibility) so the section can state what changed since the 2010-2018 baseline.",
+        "Apply the five-point foundation-model scrutiny checklist to EVERY claim that a pretrained/foundation model beats a baseline; record each verdict as reported | not_reported | contradicted, never as an inference.",
+        "Copy source sentences verbatim for every number; DOIs and metadata come from API responses only."
+      ],
+      "fm_scrutiny_checklist": [
+        "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+        "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+        "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+        "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+        "release_status: are the model weights, training code and an explicit licence released?"
+      ]
+    },
+    {
+      "id": "cluster_07",
+      "name": "Brain-computer interfaces: motor imagery, ERP/P300, SSVEP and decoding speech and vision",
+      "topics": [
+        "motor imagery decoding and MOABB-protocol results",
+        "ERP/P300 spellers and single-trial ERP classification",
+        "SSVEP and code-modulated VEP decoding",
+        "speech, inner-speech and language decoding from EEG",
+        "visual stimulus decoding and image reconstruction from EEG, including leakage critiques",
+        "calibration-free, few-shot and plug-and-play BCI",
+        "online and closed-loop evaluation vs offline replay"
+      ],
+      "section_targets": [
+        "section_07"
+      ],
+      "required_coverage_items": [],
+      "min_papers": 150,
+      "evidence_requirements": [
+        "Record, for every extracted paper: year, venue, dataset(s), split protocol (within-subject | pooled | cross-subject | unclear), and whether code/weights are public.",
+        "Tag every reported number with the evaluation protocol it came from (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or author-defined); flag non-comparability to MOABB / Open EEG Bench numbers with a reason.",
+        "Score the paper on each of the seven anchor data-item dimensions (application domain; data and preprocessing; input representation; architecture; training procedure; evaluation and baselines; reproducibility) so the section can state what changed since the 2010-2018 baseline.",
+        "Apply the five-point foundation-model scrutiny checklist to EVERY claim that a pretrained/foundation model beats a baseline; record each verdict as reported | not_reported | contradicted, never as an inference.",
+        "Copy source sentences verbatim for every number; DOIs and metadata come from API responses only."
+      ],
+      "fm_scrutiny_checklist": [
+        "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+        "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+        "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+        "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+        "release_status: are the model weights, training code and an explicit licence released?"
+      ]
+    },
+    {
+      "id": "cluster_08",
+      "name": "Cognitive, affective and mental-state monitoring",
+      "topics": [
+        "emotion and affect recognition (DEAP, SEED and successors) and label validity",
+        "mental workload, vigilance, drowsiness and fatigue monitoring",
+        "attention, engagement and memory-state decoding",
+        "psychiatric and neurodevelopmental state classification from EEG",
+        "trial-level leakage and inflated within-subject accuracy in affective EEG",
+        "wearable and consumer-grade EEG for state monitoring",
+        "ecological validity of laboratory-induced states"
+      ],
+      "section_targets": [
+        "section_08"
+      ],
+      "required_coverage_items": [],
+      "min_papers": 150,
+      "evidence_requirements": [
+        "Record, for every extracted paper: year, venue, dataset(s), split protocol (within-subject | pooled | cross-subject | unclear), and whether code/weights are public.",
+        "Tag every reported number with the evaluation protocol it came from (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or author-defined); flag non-comparability to MOABB / Open EEG Bench numbers with a reason.",
+        "Score the paper on each of the seven anchor data-item dimensions (application domain; data and preprocessing; input representation; architecture; training procedure; evaluation and baselines; reproducibility) so the section can state what changed since the 2010-2018 baseline.",
+        "Apply the five-point foundation-model scrutiny checklist to EVERY claim that a pretrained/foundation model beats a baseline; record each verdict as reported | not_reported | contradicted, never as an inference.",
+        "Copy source sentences verbatim for every number; DOIs and metadata come from API responses only."
+      ],
+      "fm_scrutiny_checklist": [
+        "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+        "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+        "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+        "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+        "release_status: are the model weights, training code and an explicit licence released?"
+      ]
+    },
+    {
+      "id": "cluster_09",
+      "name": "Transfer, domain adaptation, generalisation and subject-identity confounds",
+      "topics": [
+        "cross-subject, cross-session and cross-device transfer",
+        "Riemannian and Euclidean alignment; statistical and adversarial domain adaptation",
+        "test-time and source-free adaptation; continual learning across sessions",
+        "FMScope 'identity trap' (arXiv 2606.06647) and the subject-identity shortcut literature",
+        "MindAlign (arXiv 2605.24523) and cross-subject alignment approaches",
+        "DEFT (arXiv 2610.14497) and parameter-efficient transfer of pretrained EEG models",
+        "why subject-disjoint splits do not rule out identity-driven gains",
+        "negative transfer and heterogeneous montage/device transfer"
+      ],
+      "section_targets": [
+        "section_09"
+      ],
+      "required_coverage_items": [
+        "FMScope \"identity trap\" (arXiv 2606.06647)",
+        "DEFT (arXiv 2610.14497)",
+        "MindAlign (arXiv 2605.24523)"
+      ],
+      "min_papers": 150,
+      "evidence_requirements": [
+        "Record, for every extracted paper: year, venue, dataset(s), split protocol (within-subject | pooled | cross-subject | unclear), and whether code/weights are public.",
+        "Tag every reported number with the evaluation protocol it came from (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or author-defined); flag non-comparability to MOABB / Open EEG Bench numbers with a reason.",
+        "Score the paper on each of the seven anchor data-item dimensions (application domain; data and preprocessing; input representation; architecture; training procedure; evaluation and baselines; reproducibility) so the section can state what changed since the 2010-2018 baseline.",
+        "Apply the five-point foundation-model scrutiny checklist to EVERY claim that a pretrained/foundation model beats a baseline; record each verdict as reported | not_reported | contradicted, never as an inference.",
+        "Copy source sentences verbatim for every number; DOIs and metadata come from API responses only."
+      ],
+      "fm_scrutiny_checklist": [
+        "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+        "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+        "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+        "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+        "release_status: are the model weights, training code and an explicit licence released?"
+      ]
+    },
+    {
+      "id": "cluster_10",
+      "name": "Interpretability and neurophysiological validity",
+      "topics": [
+        "saliency, gradient attribution and perturbation analyses of EEG models",
+        "learned filter and spectral analysis; correspondence with known rhythms and ERP components",
+        "topographic and source-level interpretation of learned features",
+        "probing and representation-similarity analysis of foundation-model embeddings",
+        "sanity checks and known failure modes of saliency methods",
+        "confound detection: EMG, EOG, line noise and electrode artefacts driving decoding",
+        "physiologically-informed and hybrid models"
+      ],
+      "section_targets": [
+        "section_10"
+      ],
+      "required_coverage_items": [],
+      "min_papers": 150,
+      "evidence_requirements": [
+        "Record, for every extracted paper: year, venue, dataset(s), split protocol (within-subject | pooled | cross-subject | unclear), and whether code/weights are public.",
+        "Tag every reported number with the evaluation protocol it came from (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or author-defined); flag non-comparability to MOABB / Open EEG Bench numbers with a reason.",
+        "Score the paper on each of the seven anchor data-item dimensions (application domain; data and preprocessing; input representation; architecture; training procedure; evaluation and baselines; reproducibility) so the section can state what changed since the 2010-2018 baseline.",
+        "Apply the five-point foundation-model scrutiny checklist to EVERY claim that a pretrained/foundation model beats a baseline; record each verdict as reported | not_reported | contradicted, never as an inference.",
+        "Copy source sentences verbatim for every number; DOIs and metadata come from API responses only."
+      ],
+      "fm_scrutiny_checklist": [
+        "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+        "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+        "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+        "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+        "release_status: are the model weights, training code and an explicit licence released?"
+      ]
+    },
+    {
+      "id": "cluster_11",
+      "name": "Reproducibility, reporting standards and open release practice",
+      "topics": [
+        "the 2019 reproducibility checklist: data, code and model availability and reporting completeness",
+        "model weight and licence release for EEG foundation models",
+        "hyperparameter, seed, variance and training-budget reporting",
+        "baseline availability (public code and weights) and baseline strength",
+        "statistical reporting and multiple-comparison practice across datasets",
+        "reproducible benchmarking harnesses (MOABB, Open EEG Bench, Benchopt, NeuralBench) as reporting infrastructure",
+        "independent re-run and replication efforts; NeuroTechX EEG-FM Atlas (github.com/m9h/emeg-fm) as non-citable related work in progress",
+        "preprint-only and conference-only reporting norms in ML venues"
+      ],
+      "section_targets": [
+        "section_11",
+        "section_12"
+      ],
+      "required_coverage_items": [
+        "Open EEG Bench (github.com/braindecode/OpenEEGBench, Zenodo 10.5281/zenodo.19698863)"
+      ],
+      "min_papers": 150,
+      "evidence_requirements": [
+        "Record, for every extracted paper: year, venue, dataset(s), split protocol (within-subject | pooled | cross-subject | unclear), and whether code/weights are public.",
+        "Tag every reported number with the evaluation protocol it came from (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or author-defined); flag non-comparability to MOABB / Open EEG Bench numbers with a reason.",
+        "Score the paper on each of the seven anchor data-item dimensions (application domain; data and preprocessing; input representation; architecture; training procedure; evaluation and baselines; reproducibility) so the section can state what changed since the 2010-2018 baseline.",
+        "Apply the five-point foundation-model scrutiny checklist to EVERY claim that a pretrained/foundation model beats a baseline; record each verdict as reported | not_reported | contradicted, never as an inference.",
+        "Copy source sentences verbatim for every number; DOIs and metadata come from API responses only."
+      ],
+      "fm_scrutiny_checklist": [
+        "random_init_control: was a randomly-initialised (no-pretraining) control of the same architecture reported?",
+        "subject_identity_confound: can subject identity explain the reported gain? subject-disjoint splits do NOT rule this out",
+        "split_protocol_match: does the split protocol (within-subject, pooled, cross-subject) match that of the numbers it is compared against?",
+        "baseline_artifact_availability: do the baselines it beats have public code AND public weights?",
+        "release_status: are the model weights, training code and an explicit licence released?"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "section_01",
+      "title": "Introduction: from the 2019 systematic review to EEG foundation models",
+      "cluster_ids": [
+        "cluster_01",
+        "cluster_05"
+      ],
+      "scope_notes": "Frames the review against Roy et al. 2019 (154 papers, 2010-2018): what the 2019 review found, how the corpus has grown (forward-citation count, venue shift toward NeurIPS/ICLR/ICML and IEEE), and the arc from task-specific supervised CNNs to pretrained EEG foundation models. States the seven data-item dimensions as the comparison frame used throughout. Written LAST (Phase 11); may cite only papers already in the bibliography.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    },
+    {
+      "id": "section_02",
+      "title": "Datasets, benchmarks and evaluation practice (TUH, MOABB, Open EEG Bench, NeuroAtlas; within-subject, pooled and cross-subject splits; leakage and subject identity)",
+      "cluster_ids": [
+        "cluster_02"
+      ],
+      "scope_notes": "Datasets (TUH corpora, sleep corpora, NEMAR nm000290, PROTEUS), community benchmark infrastructure (MOABB, braindecode, Open EEG Bench, NeuroAtlas) and the challenges built on it (EEG/EMG Foundation Challenge 2026 at the NeurIPS 2026 Brain and Body Workshop, EEG Foundation Challenge 2025, BEETL 2021; Benchopt and NeuralBench as the running harness). Analyses within-subject vs pooled vs cross-subject splits, leakage pathways and subject-identity shortcuts, and what the challenges show about returning vs new participants. For every quantitative result discussed, state which community protocol it was evaluated under (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or none/author-defined); where a paper's numbers are not comparable to MOABB or Open EEG Bench numbers, state why.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    },
+    {
+      "id": "section_03",
+      "title": "Input representations and preprocessing (raw signals, spectrograms, channel handling)",
+      "cluster_ids": [
+        "cluster_03"
+      ],
+      "scope_notes": "Raw time-series vs spectrogram/time-frequency vs handcrafted-feature inputs; montage and channel handling (fixed montage, channel-agnostic embedding, missing-channel robustness); filtering, artefact handling, resampling, windowing and normalisation. Reports what changed on the 'data and preprocessing' and 'input representation' dimensions since 2018, including whether preprocessing choices are reported in enough detail to reproduce.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    },
+    {
+      "id": "section_04",
+      "title": "Architectures: CNNs, recurrent and hybrid models, transformers",
+      "cluster_ids": [
+        "cluster_04"
+      ],
+      "scope_notes": "Supervised architecture families: compact convolutional baselines (EEGNet, ShallowNet/DeepNet lineage), recurrent and convolutional-recurrent hybrids, graph-based models, and transformer variants. Tracks whether architectural gains survive matched training budgets and matched splits, and whether simple baselines remain competitive. Reports what changed on the 'architecture' and 'training procedure' dimensions since 2018.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    },
+    {
+      "id": "section_05",
+      "title": "Self-supervised learning and EEG foundation models (BENDR, BIOT, LaBraM, EEGPT, CBraMod and successors)",
+      "cluster_ids": [
+        "cluster_05"
+      ],
+      "scope_notes": "Self-supervised objectives for EEG (contrastive, masked-reconstruction, JEPA-style) and the foundation-model wave: BENDR, BIOT, LaBraM, EEGPT, CBraMod, REVE, LUNA, EEGDINO, ZUNA, CodeBrain, Uni-NTFM, NOMAD-EEG, and the NeurIPS 2026 EEG papers DEFT, MAGE, multi-teacher distillation pretraining, CORTEG and MindAlign; Guetschel et al. on masking geometry and JEPA collapse. Every foundation-model claim carries the five-point scrutiny checklist verdict. For every quantitative result discussed, state which community protocol it was evaluated under (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or none/author-defined); where a paper's numbers are not comparable to MOABB or Open EEG Bench numbers, state why.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    },
+    {
+      "id": "section_06",
+      "title": "Clinical applications: epilepsy and seizure detection, sleep staging, pathology screening",
+      "cluster_ids": [
+        "cluster_06"
+      ],
+      "scope_notes": "Epilepsy and seizure detection, sleep staging, and pathology/abnormality screening: clinical evaluation practice, class imbalance and event-based scoring, patient-disjoint evaluation, external validation and regulatory-grade reporting. Reports what changed on the 'application domain' and 'evaluation and baselines' dimensions since 2018.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    },
+    {
+      "id": "section_07",
+      "title": "Brain-computer interfaces: motor imagery, ERP/P300, SSVEP, decoding speech and vision",
+      "cluster_ids": [
+        "cluster_07"
+      ],
+      "scope_notes": "Motor imagery, ERP/P300, SSVEP, and the newer decoding targets (speech/inner-speech, visual reconstruction). Calibration-free and few-shot operation, MOABB-protocol results vs author-defined protocols, and whether reported BCI gains translate to online use. For every quantitative result discussed, state which community protocol it was evaluated under (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or none/author-defined); where a paper's numbers are not comparable to MOABB or Open EEG Bench numbers, state why.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    },
+    {
+      "id": "section_08",
+      "title": "Cognitive, affective and mental-state monitoring",
+      "cluster_ids": [
+        "cluster_08"
+      ],
+      "scope_notes": "Emotion/affect recognition, workload, drowsiness, attention and other mental-state monitoring; the dataset monoculture (e.g. small affective corpora), label validity, trial-level leakage and inflated within-subject accuracies. Reports what changed on the 'application domain' and 'evaluation and baselines' dimensions since 2018.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    },
+    {
+      "id": "section_09",
+      "title": "Transfer, domain adaptation and generalisation across subjects, sessions and devices",
+      "cluster_ids": [
+        "cluster_09"
+      ],
+      "scope_notes": "Cross-subject, cross-session and cross-device generalisation: domain adaptation and alignment (Riemannian alignment, Euclidean alignment), test-time adaptation, parameter-efficient fine-tuning, and the subject-identity shortcut literature including the FMScope 'identity trap' result and MindAlign. Treats subject-identity confounds as the central threat to validity. For every quantitative result discussed, state which community protocol it was evaluated under (MOABB, Open EEG Bench, EEG/EMG Foundation Challenge 2026, EEG Foundation Challenge 2025, BEETL 2021, NeuroAtlas, or none/author-defined); where a paper's numbers are not comparable to MOABB or Open EEG Bench numbers, state why.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    },
+    {
+      "id": "section_10",
+      "title": "Interpretability and neurophysiological validity",
+      "cluster_ids": [
+        "cluster_10"
+      ],
+      "scope_notes": "Saliency/attribution, probing, ablation and perturbation methods applied to EEG models; whether learned features correspond to known neurophysiology (spectral bands, ERP components, topography) and whether interpretability claims are validated beyond visual plausibility. Reports what changed since 2018 on a dimension the 2019 review barely covered.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    },
+    {
+      "id": "section_11",
+      "title": "Reproducibility and reporting: revisiting the 2019 checklist",
+      "cluster_ids": [
+        "cluster_11"
+      ],
+      "scope_notes": "Revisits the 2019 reproducibility checklist item by item: data availability, code availability, model weights and licences, hyperparameter and training-budget reporting, baseline availability, statistical reporting and seed/variance reporting. Quantifies the change in reporting rates since the 2010-2018 baseline corpus and applies the five-point foundation-model scrutiny checklist as a field-level audit. The NeuroTechX EEG-FM Atlas (github.com/m9h/emeg-fm) has no DOI: it may be named by URL as related work in progress, never cited as a finding.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    },
+    {
+      "id": "section_12",
+      "title": "Conclusion: open problems and recommendations",
+      "cluster_ids": [
+        "cluster_01",
+        "cluster_11"
+      ],
+      "scope_notes": "Open problems and concrete recommendations: evaluation protocols that defeat subject-identity shortcuts, mandatory random-init controls, release norms for weights/code/licence, and what the community infrastructure (MOABB, Open EEG Bench, the challenges) should standardise next. Written LAST (Phase 11); may cite only papers already in the bibliography.",
+      "anchor_comparison_dimensions": [
+        "application domain",
+        "data and preprocessing",
+        "input representation",
+        "architecture",
+        "training procedure",
+        "evaluation and baselines",
+        "reproducibility"
+      ],
+      "must_report_change_since_2018": true
+    }
+  ],
+  "cluster_to_section_assignment": {
+    "cluster_01": [
+      "section_01",
+      "section_12"
+    ],
+    "cluster_02": [
+      "section_02"
+    ],
+    "cluster_03": [
+      "section_03"
+    ],
+    "cluster_04": [
+      "section_04"
+    ],
+    "cluster_05": [
+      "section_05",
+      "section_01"
+    ],
+    "cluster_06": [
+      "section_06"
+    ],
+    "cluster_07": [
+      "section_07"
+    ],
+    "cluster_08": [
+      "section_08"
+    ],
+    "cluster_09": [
+      "section_09"
+    ],
+    "cluster_10": [
+      "section_10"
+    ],
+    "cluster_11": [
+      "section_11",
+      "section_12"
+    ]
+  },
+  "evidence_parameters": {
+    "min_papers_per_cluster": 150,
+    "saturation_criterion": "<2% new unique in last 100",
+    "snowball_rounds": 2,
+    "total_bibliography_target": 1000,
+    "bibliography_target_is_hard_floor": true
+  },
+  "evidence_parameters_notes": "Both the per-cluster floor and the saturation criterion apply: a cluster exits only when it has >=150 unique papers AND the saturation criterion has fired. total_bibliography_target=1000 is a hard floor on the total bibliography; 11 clusters x 150 = 1650 minimum unique papers before dedup across clusters, giving headroom. Do not exit a cluster on reaching the paper target.",
+  "plan_content": [
+    {
+      "name": "Phase 1: Scope and Thesis",
+      "depends_on": [],
+      "delegations": [
+        {
+          "agent": "LITREVIEW",
+          "steps": [
+            {
+              "title": "Capture the request verbatim",
+              "description": "Write provenance/review_request.txt byte-for-byte as submitted and provenance/review_request.md as the three-section human-readable rendering (header, '## Verbatim user prompt' blockquote, '## Editorial note'); no unfilled template placeholder may survive in either file, as Phase 14V check REVIEW_REQUEST_CAPTURED hard-fails on any scaffold slot left unfilled."
+            },
+            {
+              "title": "Derive clusters, sections and evidence parameters",
+              "description": "Map the user's 12-item table of contents one-to-one onto sections[] with headings verbatim, define topically coherent clusters with section_targets, and parse evidence_parameters: min_papers_per_cluster=150 (hard floor), saturation_criterion='<2% new unique in last 100', snowball_rounds=2, total_bibliography_target=1000 (hard floor) from the prompt. Emit cluster_to_section_assignment consistent with both clusters[].section_targets and sections[].cluster_ids."
+            },
+            {
+              "title": "Emit scope.json and plan_content",
+              "description": "Return scope.json containing title, thesis_question, audience, length_target, clusters, sections, cluster_to_section_assignment, evidence_parameters, anchor_paper, required_coverage ownership and the 22-entry plan_content; do NOT call generate_plan. Coordinator verifies: CLUSTERS_NONEMPTY, SECTIONS_COVER_TOC, EVIDENCE_PARAMETERS_VALID, EVIDENCE_PARAMETERS_CONSISTENT, PLAN_CONTENT_PHASE_COUNT and PLAN_AGENTS_VALID before submitting the plan for user approval."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 2: Evidence Gathering",
+      "depends_on": [
+        "Phase 1: Scope and Thesis"
+      ],
+      "delegations": [
+        {
+          "agent": "LITREVIEW",
+          "steps": [
+            {
+              "title": "Anchor retrieval and snowball root",
+              "description": "Find Roy et al. 2019 (J Neural Eng 16(5):051001, PMID 31151119, arXiv 1901.05498) by database search — never by typed DOI — and use it as the snowball root: backward citations give the 2010-2018 baseline corpus, forward citations (~2000 works in OpenAlex) are the core of this review. Its dl-eeg-review supplementary tables (MIT licence) may be used as a data source."
+            },
+            {
+              "title": "Exhaustive forward-citation paging",
+              "description": "Page through ALL forward citations of the anchor with the configured OpenAlex API key (cursor paging to exhaustion) and screen every record; do NOT sample by top-cited or most-recent pages. Record the total retrieved and the total screened so the coordinator can check them against the OpenAlex cited_by_count."
+            },
+            {
+              "title": "Parallel per-cluster search across required databases",
+              "description": "Fan out one LITREVIEW agent per cluster (11 clusters) searching arXiv, OpenAlex, Semantic Scholar, DBLP, PubMed and Europe PMC; back off and retry on Semantic Scholar rate limits and use its per-paper endpoints. If DBLP serves a bot-check page, do NOT circumvent it — record DBLP as unavailable and cover its venues via OpenAlex and Semantic Scholar venue filters (NeurIPS, ICLR, ICML, AAAI, IEEE TNSRE, IEEE TBME, J Neural Eng)."
+            },
+            {
+              "title": "Snowball to saturation",
+              "description": "Run 2 rounds of forward and backward snowballing per cluster and continue until BOTH the 150-paper floor is met AND '<2% new unique in last 100' fires; do not exit on reaching the paper target. Log the saturation curve (new-unique per 100 screened) as evidence."
+            },
+            {
+              "title": "Extraction with the anchor comparison frame",
+              "description": "For each paper record the seven anchor data-item dimensions, the split protocol (within-subject, pooled, cross-subject, unclear), the evaluation protocol its numbers came from, and the five-point foundation-model scrutiny checklist verdicts. Copy source sentences verbatim for every number; DOIs and metadata from API responses only."
+            },
+            {
+              "title": "Fulltext and coverage audit",
+              "description": "Retrieve fulltext via the retrieval order (Elsevier, Springer, PMC efetch, Europe PMC OA, fetch_article_fulltext), validate by size (>15KB with a body tag = fulltext, else abstract_only), and confirm every named required-coverage item for the cluster was found by search. Coordinator verifies: >=150 unique papers per cluster, >=1000 unique papers total, >=50% fulltext per cluster (<20% is an automatic send-back), the saturation criterion logged as fired, and all required-coverage items present; sends back any cluster that fails."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 3: Citation Infrastructure",
+      "depends_on": [
+        "Phase 2: Evidence Gathering"
+      ],
+      "delegations": [
+        {
+          "agent": "DATAML",
+          "steps": [
+            {
+              "title": "Build citation_key_map and author_name_table",
+              "description": "Query CrossRef (plus arXiv and OpenAlex metadata for non-DOI conference papers) for every unique paper from Phase 2 and build citation_key_map and author_name_table; preprint-only works keep their arXiv ID as the stable key."
+            },
+            {
+              "title": "Normalise and dedupe identifiers",
+              "description": "Dedupe arXiv-preprint and journal-version pairs onto a single key, and flag every record with no DOI (workshop challenge reports, the EEG-FM Atlas repository) as non-citable-as-finding. Coordinator verifies: zero duplicate keys, zero fabricated DOIs, and every Phase 2 paper resolvable in citation_key_map before advancing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 4: Scaffold Construction",
+      "depends_on": [
+        "Phase 3: Citation Infrastructure"
+      ],
+      "delegations": [
+        {
+          "agent": "LITREVIEW",
+          "steps": [
+            {
+              "title": "Argument arc and section plans",
+              "description": "Build the argument arc from the 2019 baseline to the foundation-model era and write a plan for each of the 12 sections stating its claims, the anchor dimensions it reports change on, and its required-coverage items."
+            },
+            {
+              "title": "Figure specs and style guide",
+              "description": "Specify cross-study comparison figures (not conceptual schematics alone) — venue and year growth against the 2010-2018 baseline, split-protocol prevalence, reproducibility-checklist rates then versus now, foundation-model scrutiny-checklist compliance — and fix the style guide and terminology list. Coordinator verifies: every section has a plan with at least one cross-study comparison figure spec, and every figure spec names its data source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 5: Evidence Curation",
+      "depends_on": [
+        "Phase 4: Scaffold Construction"
+      ],
+      "delegations": [
+        {
+          "agent": "DATAML",
+          "steps": [
+            {
+              "title": "Assign clusters to sections",
+              "description": "Apply cluster_to_section_assignment from scope.json literally (cluster_01 to sections 1 and 12, cluster_05 to sections 5 and 1, cluster_11 to sections 11 and 12, the rest one-to-one) and build one evidence package per section with papers, verbatim source sentences, protocol tags and checklist verdicts."
+            },
+            {
+              "title": "Build scaffold extracts and figure_data",
+              "description": "Emit per-section scaffold extracts and the tabular figure_data backing each figure spec, carrying split protocol and evaluation protocol as columns so non-comparable numbers cannot be silently pooled. Coordinator verifies: every section package is non-empty, every required-coverage item lands in at least one section package, and no paper appears with an unresolved citation key."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 6: Figure Comparability Audit",
+      "depends_on": [
+        "Phase 5: Evidence Curation"
+      ],
+      "delegations": [
+        {
+          "agent": "LITREVIEW",
+          "steps": [
+            {
+              "title": "Blinded comparability review of figure_data",
+              "description": "Fan out blinded reviewers over the figure_data tables and check whether rows plotted together share a split protocol, dataset and metric definition; MOABB or Open EEG Bench numbers may not be pooled with author-defined numbers without an explicit caveat."
+            },
+            {
+              "title": "Issue verdicts",
+              "description": "Return PASS, CAVEAT, SPLIT or REDESIGN per figure with the reason stated in terms of the offending columns. Coordinator verifies: every figure has a verdict, REDESIGN figures return to Phase 5, and CAVEAT verdicts carry text that Phase 7 must reproduce in the caption."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 7: Section Drafting",
+      "depends_on": [
+        "Phase 6: Figure Comparability Audit"
+      ],
+      "delegations": [
+        {
+          "agent": "LITREVIEW",
+          "steps": [
+            {
+              "title": "Draft the 12 sections in parallel",
+              "description": "One writer per section (sections 1 and 12 are deferred to Phase 11), using that section's evidence package only; each body section states what changed since 2018 on its anchor dimensions and tags every number with the protocol it was measured under, saying why a number is not comparable to MOABB or Open EEG Bench results."
+            },
+            {
+              "title": "Apply the scrutiny checklist in prose",
+              "description": "Every foundation-model superiority claim is reported with its five checklist verdicts (random-init control; subject-identity confound; split-protocol match; baseline code and weights; weights, code and licence release), and unreported items are named as unreported rather than assumed."
+            },
+            {
+              "title": "Figures, notebooks and hygiene",
+              "description": "Emit MyST and LaTeX with ref cross-references (never hard-coded figure numbers), reproduce CAVEAT text in captions, insert no contents/toctree/include directives, no tooling or platform names, and no author placeholders. Coordinator verifies: >=35 citations per core section, citations_per_paragraph >= 3.0, at least one cross-study comparison figure per section, balanced braces, and at least one explicit conflict or caveat per section; sends back any section that fails."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 8: Section Critics",
+      "depends_on": [
+        "Phase 7: Section Drafting"
+      ],
+      "delegations": [
+        {
+          "agent": "LITREVIEW",
+          "steps": [
+            {
+              "title": "Blinded six-track critique",
+              "description": "Blinded critics review each drafted section on the six tracks (evidence strength, conflicts and caveats, replication status, protocol comparability, figure support, prose hygiene) and classify findings as MUST_FIX, SHOULD_CAVEAT or MINOR."
+            },
+            {
+              "title": "Foundation-model and leakage scrutiny track",
+              "description": "Check each foundation-model claim against the five-point checklist and each reported gain against the subject-identity confound; a claim whose split protocol does not match its comparison numbers is MUST_FIX. Coordinator verifies: every MUST_FIX is resolved or explicitly waived with a stated reason before Phase 9."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 9: Bibliography",
+      "depends_on": [
+        "Phase 8: Section Critics"
+      ],
+      "delegations": [
+        {
+          "agent": "DATAML",
+          "steps": [
+            {
+              "title": "Build the BibTeX file",
+              "description": "Convert citation_key_map to ASCII-only BibTeX via CrossRef (arXiv and OpenAlex metadata for conference and preprint entries), dedupe, and run the contamination scan for entries never cited in text."
+            },
+            {
+              "title": "Check the bibliography floor",
+              "description": "Confirm the total unique bibliography meets the 1000-reference hard floor and report the count. Coordinator verifies: >=1000 unique entries, zero non-ASCII characters, zero orphan keys, and zero entries lacking a resolvable identifier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 10: Integration",
+      "depends_on": [
+        "Phase 9: Bibliography"
+      ],
+      "delegations": [
+        {
+          "agent": "LITREVIEW",
+          "steps": [
+            {
+              "title": "Six integration passes",
+              "description": "Run transitions, cross-references, terminology, continuity, figures and hygiene passes across the 12 sections so the anchor comparison frame and the protocol-tagging convention read identically everywhere."
+            },
+            {
+              "title": "Resolve cross-section duplication",
+              "description": "Reconcile papers appearing in more than one section (cluster_05 in sections 1 and 5; cluster_11 in sections 11 and 12) so each is treated in depth once and cross-referenced elsewhere. Coordinator verifies: all ref targets resolve, terminology is consistent, and no section repeats another's detailed treatment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 11: Introduction and Conclusion",
+      "depends_on": [
+        "Phase 10: Integration"
+      ],
+      "delegations": [
+        {
+          "agent": "LITREVIEW",
+          "steps": [
+            {
+              "title": "Write the introduction",
+              "description": "Write section 1, 'Introduction: from the 2019 systematic review to EEG foundation models', after all body sections, framing the review against the 154-paper 2010-2018 corpus of Roy et al. 2019 and stating the seven data-item dimensions as the comparison frame."
+            },
+            {
+              "title": "Write the conclusion",
+              "description": "Write section 12, 'Conclusion: open problems and recommendations', with recommendations on evaluation protocols, random-init controls and release norms addressed to the community infrastructure (MOABB, braindecode, Open EEG Bench and the challenges). Coordinator verifies: both bookends cite ONLY papers already in the Phase 9 bibliography — any novel citation is an automatic send-back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 12: Bookend Critic",
+      "depends_on": [
+        "Phase 11: Introduction and Conclusion"
+      ],
+      "delegations": [
+        {
+          "agent": "LITREVIEW",
+          "steps": [
+            {
+              "title": "Blinded critique of introduction and conclusion",
+              "description": "A blinded critic reviews sections 1 and 12 for claims unsupported by the body, overstated synthesis, and missing caveats about subject-identity confounds and protocol non-comparability."
+            },
+            {
+              "title": "Verify novel claim-citation pairs",
+              "description": "Every claim-citation pair in the bookends that does not appear in a body section is verified against the cited paper's text. Coordinator verifies: zero unverified novel claim-citation pairs remain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 13: Methods",
+      "depends_on": [
+        "Phase 12: Bookend Critic"
+      ],
+      "delegations": [
+        {
+          "agent": "DATAML",
+          "steps": [
+            {
+              "title": "Render Methods.md from pipeline metadata",
+              "description": "Write Methods.md from the recorded search metadata: databases queried (arXiv, OpenAlex, Semantic Scholar, DBLP, PubMed, Europe PMC), DBLP availability status, the anchor snowball design, evidence parameters, per-cluster counts, saturation curves and fulltext rates; name the NeuroTechX EEG-FM Atlas (github.com/m9h/emeg-fm) by URL as related work in progress, never as a cited finding."
+            },
+            {
+              "title": "Architecture figure and environment capture",
+              "description": "Produce the pipeline architecture figure and record the captured version output of the dedicated conda environment for the MyST toolchain (node >= 22 with npm, mystmd from conda-forge). Coordinator verifies: Methods.md reports real logged counts, DBLP status is stated, and the node and mystmd version output is present."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 14: Document Assembly",
+      "depends_on": [
+        "Phase 13: Methods"
+      ],
+      "delegations": [
+        {
+          "agent": "DATAML",
+          "steps": [
+            {
+              "title": "Collect and verify files",
+              "description": "Collect the 12 section files, figures, notebooks, Methods.md and the bibliography, verify every path and image reference resolves, and build the LaTeX preamble."
+            },
+            {
+              "title": "Run assembly assertions",
+              "description": "Run the assembly assertions including REVIEW_REQUEST_CAPTURED (no unfilled template placeholder left in provenance/review_request.md or provenance/review_request.txt), section count of 12 with verbatim TOC headings, and bibliography >=1000. Coordinator verifies: all assertions pass and myst build succeeds in the dedicated node>=22 environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 15: Citation Triples",
+      "depends_on": [
+        "Phase 14: Document Assembly"
+      ],
+      "delegations": [
+        {
+          "agent": "DATAML",
+          "steps": [
+            {
+              "title": "Exhaustive triple extraction",
+              "description": "Extract one (cite_key, claim_sentence, location) triple per cite-key occurrence across the whole document — exhaustive, no sampling, no deduplication by key. Coordinator verifies: the triple count equals the counted cite-key occurrences in the assembled source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 16: Citation Verification",
+      "depends_on": [
+        "Phase 15: Citation Triples"
+      ],
+      "delegations": [
+        {
+          "agent": "LITREVIEW",
+          "steps": [
+            {
+              "title": "Five-step deep check on every triple",
+              "description": "Verify every triple in parallel with no tiering: DOI resolves, title matches, authors match, metadata (journal, year, volume) match, and the claim is supported by the paper's full text; mark VERIFIED, METADATA_MISMATCH, CLAIM_UNSUPPORTED or UNRESOLVABLE."
+            },
+            {
+              "title": "Literal checks for protocol and checklist claims",
+              "description": "Claims about split protocols, benchmark results and foundation-model checklist items must trace to a verbatim sentence in the source; an inferred verdict is CLAIM_UNSUPPORTED. Coordinator verifies: every triple carries a status and no triple was skipped."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 17: Fix Preparation",
+      "depends_on": [
+        "Phase 16: Citation Verification"
+      ],
+      "delegations": [
+        {
+          "agent": "DATAML",
+          "steps": [
+            {
+              "title": "Build fix requests",
+              "description": "For every non-VERIFIED triple build a fix request with plus or minus 10 lines of context, the failing check, and the corrected metadata where available. Coordinator verifies: one fix request per non-VERIFIED triple, each with resolvable line context."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 18: Fix Execution",
+      "depends_on": [
+        "Phase 17: Fix Preparation"
+      ],
+      "delegations": [
+        {
+          "agent": "LITREVIEW",
+          "steps": [
+            {
+              "title": "Apply bibliography and text fixes",
+              "description": "Working in parallel over fix requests, correct BibTeX entries from API responses only and rewrite or remove unsupported claims; never silently weaken a claim without saying what the source actually supports. Coordinator verifies: every fix request has a resolution and no new uncited keys were introduced."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 19: Fix Application",
+      "depends_on": [
+        "Phase 18: Fix Execution"
+      ],
+      "delegations": [
+        {
+          "agent": "DATAML",
+          "steps": [
+            {
+              "title": "Apply diffs in reverse order",
+              "description": "Apply the Phase 18 diffs in reverse line order per file, rebuild, and re-run the orphan and brace-balance checks. Coordinator verifies: zero orphan citation keys, zero broken ref targets, and a clean myst build."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 20: Repository Push",
+      "depends_on": [
+        "Phase 19: Fix Application"
+      ],
+      "delegations": [
+        {
+          "agent": "DATAML",
+          "steps": [
+            {
+              "title": "Refresh the Methods ledger before pushing",
+              "description": "Re-render Methods sections M.6 and M.5 phase outcomes from the final host.frames ledger so the recorded counts, send-backs and per-phase outcomes match the finished document; ledger-derived numbers in Methods must equal the final artifact counts before anything is pushed."
+            },
+            {
+              "title": "Push to the review-v1 branch",
+              "description": "Push all outputs to a NEW branch named review-v1 (never main) of github.com/NeuroTechX/ComputationalReviewDLEEG via git clone, copy and git push — never the GitHub Contents API. The site deploys from main and the human author merges the branch to publish. Coordinator verifies: branch review-v1 exists with every assembled file and main is untouched."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Phase 21: Deploy Polish",
+      "depends_on": [
+        "Phase 20: Repository Push"
+      ],
+      "delegations": [
+        {
+          "agent": "DATAML",
+          "steps": [
+            {
+              "title": "Tier-A static checks",
+              "description": "Run the tier-A static UX checks against the built Pages-artifact tarball: TOC completeness (12 sections with verbatim headings), figure rendering, cross-reference resolution, bibliography rendering, and no placeholder text."
+            },
+            {
+              "title": "Tier-B manual checklist fallback",
+              "description": "Because the review is pushed to review-v1 while the site deploys from main, no live URL exists: use the manual-checklist fallback for tier-B and record that this is intended, not a failure. Coordinator verifies: tier-A checks pass, the manual checklist is recorded with its rationale, and the pipeline closes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "review_request_txt_path": "provenance/review_request.txt",
+  "review_request_txt_sha256": "7b8ba41e29b488043b1ac2ed8044fdcf471993f83acc26d59198175795061d05",
+  "pipeline_version": "30",
+  "derivation_notes": [
+    "Derived mechanically from the Phase 1 LITREVIEW scope.json (v2, vd310ed63); all scientific content (title, thesis_question, clusters, sections, cluster_to_section_assignment, plan_content) is carried over unchanged.",
+    "evidence_parameters.bibliography_target_is_hard_floor set to true, as required by the comprev-scoping-validator EVIDENCE_PARAMETERS_VALID schema and supported verbatim by scope.json's evidence_parameters_notes ('total_bibliography_target=1000 is a hard floor on the total bibliography').",
+    "pipeline_version read from provenance/pipeline_version.json (value '30'); never typed by any phase.",
+    "review_request_txt_sha256 computed over provenance/review_request.txt (7056 bytes); matches the coordinator's captured hash. The two provenance files are unchanged from gate_scope.json v1.",
+    "Regenerated from scope.json v2, which removed the template scaffold token from two plan_content step descriptions and folded Phase 20a into Phase 20; no text substitution by this actor was needed on v2."
+  ]
+}

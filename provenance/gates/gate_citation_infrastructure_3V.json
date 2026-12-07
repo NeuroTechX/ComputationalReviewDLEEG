@@ -1,0 +1,433 @@
+{
+ "phase": 3,
+ "validator_phase": "3V",
+ "round": 2,
+ "gate": "pass",
+ "gate_reason": "All Phase 3 checks pass under coordinator rulings 1 and 2. Aggregates are at least 95% and there are zero collisions. Remaining per-entry failures (12/2033) are the same documented CrossRef-absent, author-absent and embargo-year cases as round 1. Two non-blocking warnings.",
+ "total_entries": 2033,
+ "unique_cite_keys": 1981,
+ "inputs": {
+  "citation_key_map": "fcfe3153 (v2)",
+  "author_name_table": "270fe551 (v2)",
+  "superseded": {
+   "citation_key_map": "6a9bbd98",
+   "author_name_table": "0b19a2da"
+  },
+  "dedupe_report": "3b06c5fa",
+  "phase2_gate": "cbc081cd",
+  "manifest": "efcd38c7",
+  "previous_3V_gate": "a02894ee"
+ },
+ "coordinator_rulings_applied": [
+  "1: KEY_FORMAT judged against AuthorYEARword with collision suffixes as in _format",
+  "2: 10.1109/thms.2026.3681097 counted as an exempted reference, not a coverage failure"
+ ],
+ "round1_failures_resolution": {
+  "KEY_FORMAT": "fixed (regenerated SurnameYEARword keys)",
+  "COVERAGE": "exempted by ruling 2; verified as the only DOI meeting the rule",
+  "CarvajalDossman12025": "fixed -> CarvajalDossman2025retraining; author table digit removed",
+  "Notice_of_Removal": "not addressed (warning persists)"
+ },
+ "checks": {
+  "KEY_FORMAT": {
+   "result": "pass",
+   "rule": "AuthorYEARword (coordinator ruling 1), collision suffixes a/b/c... allowed per _format",
+   "pass": 2033,
+   "fail": 0,
+   "pass_pct": 100.0,
+   "word_is_token_of_registry_title": 2033,
+   "non_ascii_keys": 0,
+   "stoplist_consistency": "actor's implicit stoplist (27 function words skipped before the chosen word) is never chosen as a leading word elsewhere: consistent",
+   "notice_of_removal_prefix_skipped": "Derakhshesh2026cueless",
+   "suffix_check": {
+    "collision_bases": 12,
+    "suffix_errors": 0,
+    "rule": "suffix present iff base collides; a,b,c by canonical DOI"
+   },
+   "first_word_vs_validator_reimplementation_mismatch": 14,
+   "mismatch_note": "The 14 differences come from my simpler stoplist and from JATS <scp> markup in titles. In every case the actor's word is a title token and follows its documented rule."
+  },
+  "KEY_UNIQUE": {
+   "result": "pass",
+   "pass": 2033,
+   "fail": 0,
+   "collisions": 0,
+   "case_insensitive_collisions": 0,
+   "keys_shared_by_multiple_dois": 52,
+   "shared_keys_equal_merge_groups": true
+  },
+  "AUTHOR_MATCH": {
+   "result": "pass",
+   "pass": 2032,
+   "fail": 1,
+   "pass_pct": 99.95,
+   "unstructured_datacite_names_accepted": [
+    "Li2026benchmarks ('Yuxuan Li')",
+    "Dreyer2026proteus ('Dreyer Pauline')"
+   ],
+   "prompt_surname_contamination": 0,
+   "CarvajalDossman_fixed": "CarvajalDossman2025retraining"
+  },
+  "YEAR_MATCH": {
+   "result": "pass",
+   "pass": 2032,
+   "fail": 1,
+   "pass_pct": 99.95
+  },
+  "CROSSREF_RESOLVES": {
+   "result": "pass",
+   "pass": 2023,
+   "fail": 10,
+   "pass_pct": 99.51,
+   "crossref_200": 1313,
+   "datacite_amended_200": 710
+  },
+  "COVERAGE": {
+   "result": "pass",
+   "n_in_scope": 2034,
+   "keyed": 2033,
+   "exempted": [
+    "10.1109/thms.2026.3681097"
+   ],
+   "exemptions_declared": 1,
+   "exemption_rule_tested": "quarantined DOI, all own findings quarantined, only in-scope references are replication_evidence_dois of non-quarantined findings",
+   "dois_meeting_exemption_rule": [
+    "10.1109/thms.2026.3681097"
+   ],
+   "only_exemption": true,
+   "exemption_facts_verified": true,
+   "consistency": "The 3 other replication-only in-scope DOIs (not quarantined) are keyed. The 6 other quarantined DOIs with replication pointers are keyed through their own non-quarantined findings (rule 3).",
+   "ruling": "coordinator ruling 2"
+  },
+  "QUARANTINE": {
+   "result": "pass",
+   "dois_referenced_only_by_excluded_entries": 14,
+   "of_which_keyed": 0,
+   "quarantined_dois_keyed": 11,
+   "all_keyed_quarantined_have_nonquarantined_finding": true,
+   "rule2_recomputed": {
+    "figure_rows_excluded": 22,
+    "figure_rows_kept_verbatim": 7,
+    "conflict_sides_excluded": 12,
+    "conflict_sides_kept_verbatim": 6
+   }
+  },
+  "NO_FABRICATED_DOI": {
+   "result": "pass",
+   "registered": 2033,
+   "of": 2033,
+   "crossref": 1313,
+   "datacite": 719,
+   "handle_only": [
+    "10.13140/rg.2.2.22845.63204"
+   ]
+  },
+  "MERGES": {
+   "result": "pass",
+   "n_groups": 52,
+   "sample_size": 10,
+   "seed": 20261204,
+   "same_work": 10,
+   "members_share_key": true,
+   "sample": [
+    {
+     "group_index": 46,
+     "members": [
+      "10.13140/rg.2.2.22845.63204",
+      "10.48550/arxiv.2605.26910"
+     ],
+     "key": "Wang2026eegc",
+     "same_key": true,
+     "title_jaccard": 1.0,
+     "first_author_match": true,
+     "years": [
+      2026,
+      2026
+     ]
+    },
+    {
+     "group_index": 31,
+     "members": [
+      "10.1109/tbiom.2025.3634273",
+      "10.48550/arxiv.2501.09700"
+     ],
+     "key": "Derakhshesh2026cueless",
+     "same_key": true,
+     "title_jaccard": 1.0,
+     "first_author_match": true,
+     "years": [
+      2026,
+      2025
+     ]
+    },
+    {
+     "group_index": 0,
+     "members": [
+      "10.1007/978-981-92-8146-6_9",
+      "10.48550/arxiv.2609.22092"
+     ],
+     "key": "Wang2026leakagea",
+     "same_key": true,
+     "title_jaccard": 1.0,
+     "first_author_match": true,
+     "years": [
+      2026,
+      2026
+     ]
+    },
+    {
+     "group_index": 22,
+     "members": [
+      "10.1109/jbhi.2023.3303197",
+      "10.48550/arxiv.2301.03441"
+     ],
+     "key": "Phan2023l",
+     "same_key": true,
+     "title_jaccard": 0.833,
+     "first_author_match": true,
+     "years": [
+      2023,
+      2023
+     ]
+    },
+    {
+     "group_index": 5,
+     "members": [
+      "10.1038/s41746-026-02970-2",
+      "10.21203/rs.3.rs-9044150/v2"
+     ],
+     "key": "Coon2026sleep",
+     "same_key": true,
+     "title_jaccard": 1.0,
+     "first_author_match": true,
+     "years": [
+      2026,
+      2026
+     ]
+    },
+    {
+     "group_index": 13,
+     "members": [
+      "10.1088/1741-2552/aea4f7",
+      "10.48550/arxiv.2605.00865"
+     ],
+     "key": "Li2026leakage",
+     "same_key": true,
+     "title_jaccard": 1.0,
+     "first_author_match": true,
+     "years": [
+      2026,
+      2026
+     ]
+    },
+    {
+     "group_index": 11,
+     "members": [
+      "10.1088/1741-2552/ae4455",
+      "10.48550/arxiv.2507.11783"
+     ],
+     "key": "Kuruppu2026eeg",
+     "same_key": true,
+     "title_jaccard": 1.0,
+     "first_author_match": true,
+     "years": [
+      2026,
+      2025
+     ]
+    },
+    {
+     "group_index": 6,
+     "members": [
+      "10.1088/1741-2552/aadea0",
+      "10.48550/arxiv.1805.06427"
+     ],
+     "key": "Jayaram2018moabb",
+     "same_key": true,
+     "title_jaccard": 1.0,
+     "first_author_match": true,
+     "years": [
+      2018,
+      2018
+     ]
+    },
+    {
+     "group_index": 33,
+     "members": [
+      "10.1109/tbme.2026.3683482",
+      "10.48550/arxiv.2603.26716"
+     ],
+     "key": "Tegon2026femba",
+     "same_key": true,
+     "title_jaccard": 1.0,
+     "first_author_match": true,
+     "years": [
+      2026,
+      2026
+     ]
+    },
+    {
+     "group_index": 35,
+     "members": [
+      "10.1109/tnsre.2024.3360194",
+      "10.48550/arxiv.2402.09438"
+     ],
+     "key": "Sartipi2024subject",
+     "same_key": true,
+     "title_jaccard": 1.0,
+     "first_author_match": true,
+     "years": [
+      2024,
+      2024
+     ]
+    }
+   ],
+   "note": "Same groups and seed as round 1. Group 22 (Jaccard 0.833) differs only in Modeling/Modelling with an identical author list. Group 31 has Jaccard 1.0 once the 'Notice of Removal:' prefix is stripped, and has DataCite IsVersionOf plus arXiv journal-DOI links (round 1)."
+  },
+  "FLOOR": {
+   "result": "pass",
+   "unique_keys": 1981,
+   "floor": 1000
+  },
+  "AUTHOR_NAME_TABLE_CONSISTENCY": {
+   "result": "pass",
+   "n_keys": 1981,
+   "key_set_equal_to_map": true,
+   "issues": 0,
+   "old_cite_key_field_consistent": true
+  },
+  "OLD_TO_NEW_KEY_BIJECTION": {
+   "result": "pass",
+   "n": 1981,
+   "covers_all_v1_keys": true,
+   "values_equal_v2_keys": true,
+   "injective": true,
+   "per_doi_consistent": true
+  }
+ },
+ "per_entry_failures": [
+  {
+   "doi": "10.13121/polito/porto/2999508",
+   "cite_key": "Natalizio2025measurement",
+   "check": "CROSSREF_RESOLVES",
+   "result": "fail",
+   "detail": "CrossRef 404; DataCite-registered (DataCite REST 200); prefix not covered by the arXiv/Zenodo DataCite amendment. Registered, so NO_FABRICATED_DOI passes. Unchanged from round 1."
+  },
+  {
+   "doi": "10.13140/rg.2.2.22845.63204",
+   "cite_key": "Wang2026eegc",
+   "check": "CROSSREF_RESOLVES",
+   "result": "fail",
+   "detail": "CrossRef 404; DataCite-registered (DataCite REST 404, doi.org Handle responseCode 1); prefix not covered by the arXiv/Zenodo DataCite amendment. Registered, so NO_FABRICATED_DOI passes. Unchanged from round 1."
+  },
+  {
+   "doi": "10.13140/rg.2.2.26733.14569",
+   "cite_key": "Tates2026unpacking",
+   "check": "CROSSREF_RESOLVES",
+   "result": "fail",
+   "detail": "CrossRef 404; DataCite-registered (DataCite REST 200); prefix not covered by the arXiv/Zenodo DataCite amendment. Registered, so NO_FABRICATED_DOI passes. Unchanged from round 1."
+  },
+  {
+   "doi": "10.17605/osf.io/2ca9w",
+   "cite_key": "Kartic2026interpretability",
+   "check": "CROSSREF_RESOLVES",
+   "result": "fail",
+   "detail": "CrossRef 404; DataCite-registered (DataCite REST 200); prefix not covered by the arXiv/Zenodo DataCite amendment. Registered, so NO_FABRICATED_DOI passes. Unchanged from round 1."
+  },
+  {
+   "doi": "10.17605/osf.io/k792a",
+   "cite_key": "Li2026benchmarks",
+   "check": "CROSSREF_RESOLVES",
+   "result": "fail",
+   "detail": "CrossRef 404; DataCite-registered (DataCite REST 200); prefix not covered by the arXiv/Zenodo DataCite amendment. Registered, so NO_FABRICATED_DOI passes. Unchanged from round 1."
+  },
+  {
+   "doi": "10.3217/978-3-85125-682-6-02",
+   "cite_key": "Congedo2019riemannian",
+   "check": "CROSSREF_RESOLVES",
+   "result": "fail",
+   "detail": "CrossRef 404; DataCite-registered (DataCite REST 200); prefix not covered by the arXiv/Zenodo DataCite amendment. Registered, so NO_FABRICATED_DOI passes. Unchanged from round 1."
+  },
+  {
+   "doi": "10.3217/978-3-99161-014-4-057",
+   "cite_key": "Thielen2024exploring",
+   "check": "CROSSREF_RESOLVES",
+   "result": "fail",
+   "detail": "CrossRef 404; DataCite-registered (DataCite REST 200); prefix not covered by the arXiv/Zenodo DataCite amendment. Registered, so NO_FABRICATED_DOI passes. Unchanged from round 1."
+  },
+  {
+   "doi": "10.3929/ethz-c-000790426",
+   "cite_key": "Kastrati2025eeg",
+   "check": "CROSSREF_RESOLVES",
+   "result": "fail",
+   "detail": "CrossRef 404; DataCite-registered (DataCite REST 200); prefix not covered by the arXiv/Zenodo DataCite amendment. Registered, so NO_FABRICATED_DOI passes. Unchanged from round 1."
+  },
+  {
+   "doi": "10.6094/unifr/275607",
+   "cite_key": "Kiessner2025multi",
+   "check": "CROSSREF_RESOLVES",
+   "result": "fail",
+   "detail": "CrossRef 404; DataCite-registered (DataCite REST 200); prefix not covered by the arXiv/Zenodo DataCite amendment. Registered, so NO_FABRICATED_DOI passes. Unchanged from round 1."
+  },
+  {
+   "doi": "10.82901/nemar.nm000290",
+   "cite_key": "Dreyer2026proteus",
+   "check": "CROSSREF_RESOLVES",
+   "result": "fail",
+   "detail": "CrossRef 404; DataCite-registered (DataCite REST 200); prefix not covered by the arXiv/Zenodo DataCite amendment. Registered, so NO_FABRICATED_DOI passes. Unchanged from round 1."
+  },
+  {
+   "doi": "10.31661/jbpe.v0i0.2108-1380",
+   "cite_key": "Mafi2022high",
+   "check": "AUTHOR_MATCH",
+   "result": "fail",
+   "detail": "CrossRef author list is empty; surname from OpenAlex (Majid Mafi, 2022, confirmed in round 1). Not contamination. Unchanged from round 1."
+  },
+  {
+   "doi": "10.17605/osf.io/2ca9w",
+   "cite_key": "Kartic2026interpretability",
+   "check": "YEAR_MATCH",
+   "result": "fail",
+   "detail": "DataCite publicationYear 2030 is an embargo Available date (Created 2026-06-29). Key year 2026 is factually supported but fails the literal check. Unchanged from round 1."
+  }
+ ],
+ "cross_check_failures": [],
+ "warnings": [
+  {
+   "check": "REMOVED_OR_RETRACTED_RECORD",
+   "result": "warning",
+   "status": "unchanged from round 1, not addressed in v2",
+   "cite_key": "Derakhshesh2026cueless",
+   "canonical_doi": "10.1109/tbiom.2025.3634273",
+   "live_version": "10.48550/arxiv.2501.09700",
+   "detail": "The canonical record is IEEE 'Notice of Removal: ...'. The key still resolves to the removed article. Needs a citation decision before Phase 9."
+  },
+  {
+   "check": "SINGLE_LETTER_TITLE_WORD",
+   "result": "warning",
+   "n": 8,
+   "keys": [
+    "Huang2020s",
+    "Hwang2026b",
+    "Li2026l",
+    "Park2026q",
+    "Perslev2019u",
+    "Perslev2021u",
+    "Phan2023l",
+    "Yokoyama2024m"
+   ],
+   "detail": "A hyphenated leading title token yields a 1-letter word (e.g. 'L-SeqSleepNet' -> Phan2023l). This conforms to the _format rule, but these keys look like AuthorYEAR+collision suffix. 35 keys have words of 2 characters or fewer."
+  }
+ ],
+ "method_notes": [
+  "Registry metadata (CrossRef 1313x200, DataCite 719x200 of 720) reused from round-1 caches written about 20 min earlier, because the v2 DOI set is identical to v1. The Handle API and OpenAlex were re-queried for 10.13140/rg.2.2.22845.63204.",
+  "Evidence scope fully recomputed from the 11 manifest evidence files; results identical to round 1.",
+  "Merged members evaluated against the canonical record."
+ ],
+ "deviations": [
+  "Registry responses reused from round-1 cache (same DOI set, about 20 min old) rather than re-queried; a record change in that window would be missed.",
+  "MERGES verified on the seeded 10/52 sample only (as specified); the other 42 groups are provisional.",
+  "CROSSREF_RESOLVES treats arXiv/Zenodo DataCite DOIs per the amendment as stated in the task brief; no Phase 3 amendment artifact was among the inputs.",
+  "Independence note: per a recalled memory row, this frame produced Phase 2 cluster_10/11 evidence earlier; it produced no Phase 3 artifact, and memory was not used in any check."
+ ],
+ "written_utc": "2026-12-04T18:11:02Z"
+}

@@ -1,0 +1,8 @@
+era,instrument,category,n,denominator
+2010-2018,"dl-eeg-review data_items.csv column ""Model inspection (clean)""",no_inspection,119,156
+2010-2018,"dl-eeg-review data_items.csv column ""Model inspection (clean)""",some_inspection,37,156
+2019-2026,cluster_10 paper_data_items.physiology_correspondence (interpretability cluster; not a field-wide sample),None,112,182
+2019-2026,cluster_10 paper_data_items.physiology_correspondence (interpretability cluster; not a field-wide sample),partially,23,182
+2019-2026,cluster_10 paper_data_items.physiology_correspondence (interpretability cluster; not a field-wide sample),matches_known_physiology,21,182
+2019-2026,cluster_10 paper_data_items.physiology_correspondence (interpretability cluster; not a field-wide sample),yes,11,182
+2019-2026,cluster_10 paper_data_items.physiology_correspondence (interpretability cluster; not a field-wide sample),not_assessed,15,182

@@ -1,0 +1,8 @@
+{
+ "pipeline_version": "30",
+ "template_repository": "https://github.com/NeuroTechX/ComputationalReviewDLEEG",
+ "template_commit": "d31b516274c64705b8e95c23ef587766fa928ea7",
+ "template_tag": null,
+ "skill_count": 21,
+ "source": "skills/manifest.json at the template commit (written by the coordinator at Phase 13 because the session-setup copy was not present)"
+}

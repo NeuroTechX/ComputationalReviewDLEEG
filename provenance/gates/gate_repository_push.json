@@ -1,0 +1,52 @@
+{
+  "phase": 20,
+  "repo": "NeuroTechX/ComputationalReviewDLEEG",
+  "branch": "review-v1",
+  "base_commit": "d31b516274c64705b8e95c23ef587766fa928ea7",
+  "content_commit": "ad6558dcac2cfeef9b70fb040bbfe7cafa4d4b36",
+  "main_untouched": true,
+  "main_head_after_push": "d31b516274c64705b8e95c23ef587766fa928ea7",
+  "released_at": "2026-12-06T22:34:51Z",
+  "files_in_tree": 286,
+  "files_changed_in_content_commit": 225,
+  "sections_pushed": 16,
+  "figures_pushed": 38,
+  "notebooks_pushed": 38,
+  "signature_checks": {
+    "png_magic": "38/38 pass",
+    "bib_has_entries": "1/1 pass",
+    "content_md_first_line": "16/16 pass (heading, front matter, or MyST label followed by heading)",
+    "tex": "no manuscript .tex; latex/template/template.tex is the unchanged upstream template from the base commit"
+  },
+  "pre_push_checks": {
+    "myst_build_html": "16 pages, 0 errors (site-server stage blocked by sandbox network-interface query)",
+    "toc_entries_equal_content_md": "16 = 16",
+    "secret_scan": "0 hits",
+    "large_files_over_50MB": 0
+  },
+  "push_method": "git commit on new branch from template commit, push of refs/heads/review-v1 only",
+  "deploy": {
+    "workflows_trigger_on": "main only",
+    "pages_enable_step": "not run: push targets review-v1 by user instruction; no repository settings changed",
+    "consequence": "no Pages deployment from this branch; Phase 21 tier-A checks run on a locally built site"
+  },
+  "methods_ledger_refresh": {
+    "phase": "20a",
+    "methods_artifact": "d726a165-7c06-42f6-92d2-14a5d87c71b6",
+    "note": "'All 21 pipeline phases completed' added only after Phase 21 completes"
+  },
+  "gate": "pass",
+  "fix_commits": [
+    {
+      "commit": "cc27a78d0e402900b7bd88de74d22dcbe2ccbf56",
+      "reason": "20V round 1: PLUGIN_DIRECTIVES_INVOKED (authorship-tables never invoked) -> added :::{authorship-tables} to 00_frontmatter.md; front matter cited-work counts 1787 -> 1785 after Phase 18; Methods Phase 9 sentence notes 1,785 after fixes"
+    }
+  ],
+  "validation": {
+    "20V_round1": {
+      "gate": "fail",
+      "artifact": "731bd26e-e5c6-4ae4-acaa-e8fda4bfc000",
+      "failure": "PLUGIN_DIRECTIVES_INVOKED"
+    }
+  }
+}

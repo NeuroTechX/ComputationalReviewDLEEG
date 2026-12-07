@@ -1,0 +1,73 @@
+{
+ "phase": 18,
+ "gate": "pass",
+ "tracks": {
+  "TextA": {
+   "results": "3bd4edc4-849d-495f-866c-461efbb00c5b",
+   "frame": "d38770f1-1647-45ab-95a7-c6cf2411363d",
+   "n_fix_requests": 105,
+   "n_diffs": 82,
+   "unresolved": 3
+  },
+  "TextB": {
+   "results": "a0f6d03c-5c62-4a66-9336-13e8bb31e71a",
+   "frame": "95392283-d334-4cc0-a7dc-1244f90ae472",
+   "n_fix_requests": 128,
+   "n_diffs": 115,
+   "unresolved": 0
+  },
+  "TextC": {
+   "results": "d361df8f-1391-4bfe-bf83-12b6aea68f06",
+   "frame": "99f0600b-3bf3-4242-ae90-410de0c11f55",
+   "n_fix_requests": 143,
+   "n_diffs": 115,
+   "unresolved": 3
+  },
+  "Figures": {
+   "results": "48a644f8-300a-4b10-b6fe-3774c06706c9",
+   "frame": "5e3ae0d4-7540-4c1f-8d54-400b5f28a90b",
+   "n_fix_requests": 68,
+   "n_diffs": 63,
+   "unresolved": 0,
+   "figures_regenerated": 25,
+   "assets": 98
+  },
+  "Aggregates": {
+   "results": "716487e5-1dad-4a13-b84b-5c3e8025231e",
+   "frame": "95b1e1e1-a486-450f-9986-2091934197f1",
+   "n_diffs": 35,
+   "assets": 16,
+   "figures_regenerated": 3,
+   "cells_corrected": 20
+  }
+ },
+ "coordinator": {
+  "rulings_and_followups": "ac4ff5ce-acad-4627-84d0-ab2ec9bfaf5e",
+  "follow_up_diffs": 3,
+  "no_edit_rulings": 6,
+  "reclassified_verified": [
+   "T00698",
+   "T00947",
+   "T00784",
+   "T03075",
+   "T03974",
+   "T04267"
+  ]
+ },
+ "totals": {
+  "fix_requests": 444,
+  "text_diffs": 412,
+  "bib_fixes": 1,
+  "needs_review_flags": 17,
+  "figure_assets": 114,
+  "new_citations": 0,
+  "keys_dropped_from_prose": [
+   "Awais2024graphical",
+   "Song2022eeg"
+  ],
+  "citation_added_within_existing_bib": [
+   "Han2025divera (values checked in cached full text)"
+  ]
+ },
+ "every_fix_id_accounted": true
+}

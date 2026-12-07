@@ -1,6 +1,11 @@
 version: 1
 
 project:
+  # Byline: references the contributor ids below. The AI tool stays in
+  # contributors (CRediT tables) and the disclosure, not the byline.
+  authors:
+    - morgan-hough
+
   affiliations:
     - id: anthropic
       name: Anthropic
@@ -32,7 +37,7 @@ project:
           description: "Built structured evidence JSONs, citation_key_map, author_name_table from database APIs"
         - role: "Writing – Original Draft"
           level: lead
-          description: "Drafted all sections following scaffold, evidence packages, and style guide"
+          description: "Drafted all sections following the section plan, curated evidence and style guide"
         - role: Visualization
           level: equal
           description: "Generated publication-quality figures from evidence data"
@@ -41,12 +46,13 @@ project:
           description: "Ran blinded figure audits, blinded text criticism, and citation verification"
       section_contributions:
         - section: all-sections
-          description: Drafted all sections from evidence packages under orchestrator constraints
+          description: Drafted all sections from curated evidence under coordinator constraints
           effort: lead
 
     - id: morgan-hough
       name: Morgan Hough
       corresponding: true
+      email: mhough@neurotechx.org
       roles:
         - Conceptualization
         - Methodology

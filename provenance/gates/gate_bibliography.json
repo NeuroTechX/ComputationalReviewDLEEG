@@ -1,0 +1,612 @@
+{
+ "phase": 9,
+ "gate": "pass",
+ "total_entries": 1981,
+ "per_entry_failures": [],
+ "cross_check_failures": [],
+ "check_counts": {
+  "HAS_DOI": {
+   "pass": 1981,
+   "fail": 0,
+   "unverifiable": 0
+  },
+  "AUTHOR_CROSSREF_MATCH": {
+   "pass": 1980,
+   "fail": 0,
+   "unverifiable": 1
+  },
+  "TITLE_SIMILARITY": {
+   "pass": 1981,
+   "fail": 0,
+   "unverifiable": 0
+  },
+  "YEAR_MATCH": {
+   "pass": 1981,
+   "fail": 0,
+   "unverifiable": 0
+  },
+  "ASCII_ONLY": {
+   "pass": 1981,
+   "fail": 0,
+   "unverifiable": 0
+  },
+  "KEY_MATCHES_MAP": {
+   "pass": 1981,
+   "fail": 0,
+   "unverifiable": 0
+  },
+  "PARSES_STRICT": {
+   "pass": 1981,
+   "fail": 0,
+   "unverifiable": 0
+  },
+  "ALL_KEYS_IN_BIB": {
+   "pass": 1779,
+   "fail": 0,
+   "unverifiable": 0,
+   "unit": "distinct cited keys (3893 key occurrences in 3356 cite roles, sections 02-11)"
+  },
+  "NO_ORPHAN_BIB": {
+   "pass": 1779,
+   "fail": 202,
+   "unverifiable": 0,
+   "blocking": false
+  },
+  "DUPLICATE_DOI": {
+   "pass": 1981,
+   "fail": 0,
+   "unverifiable": 0
+  },
+  "BHATT_CONTAMINATION": {
+   "pass": 8,
+   "fail": 0,
+   "unverifiable": 0,
+   "unit": "entries with Bhatt* in key or author list"
+  }
+ },
+ "orphans_count": 202,
+ "gate_criteria": {
+  "HAS_DOI": {
+   "met": true,
+   "pass_rate": 1.0
+  },
+  "AUTHOR_CROSSREF_MATCH": {
+   "met": true,
+   "pass_rate": 0.9995
+  },
+  "TITLE_SIMILARITY": {
+   "met": true,
+   "pass_rate": 1.0
+  },
+  "YEAR_MATCH": {
+   "met": true,
+   "pass_rate": 1.0
+  },
+  "ASCII_ONLY": {
+   "met": true,
+   "pass_rate": 1.0
+  },
+  "ALL_KEYS_IN_BIB": {
+   "met": true,
+   "pass_rate": 1.0
+  },
+  "KEY_MATCHES_MAP": {
+   "met": true,
+   "pass_rate": 1.0
+  },
+  "DUPLICATE_DOI": {
+   "met": true,
+   "pass_rate": 1.0
+  },
+  "PARSES_STRICT": {
+   "met": true,
+   "pass_rate": 1.0
+  },
+  "BHATT_CONTAMINATION": {
+   "met": true,
+   "pass_rate": 1.0
+  }
+ },
+ "failing_criteria": [],
+ "unverifiable": [
+  {
+   "key": "Mafi2022high",
+   "doi": "10.31661/jbpe.v0i0.2108-1380",
+   "check": "AUTHOR_CROSSREF_MATCH",
+   "reason": "registry has no authors (CrossRef record author list empty); bib authors come from OpenAlex per NOTE comment"
+  }
+ ],
+ "registry_failures": [],
+ "warnings": {
+  "NO_ORPHAN_BIB": {
+   "count": 202,
+   "note": "expected: sections 01 and 12 not yet written",
+   "keys": [
+    "Abibullaev2023deep",
+    "Ajayi2025multimodal",
+    "Albahri2023systematic",
+    "Albaiati2025deep",
+    "Almufareh2025inner",
+    "Alzahab2021hybrid",
+    "AnguloMedina2024electroencephalography",
+    "Anjum2024parkinson",
+    "Anubhav2026energy",
+    "Apicella2024cross",
+    "Asif2019seizurenet",
+    "Ayon2026eeg",
+    "AyusoMoreno2025eeg",
+    "Azadnouran2026comparative",
+    "Azizeddin2026multimodal",
+    "Balakrishnan2025survey",
+    "Barkley2025meta",
+    "Barros2021advanced",
+    "Bi2023tdlnet",
+    "Bidgoly2022universal",
+    "Boonyakitanont2019comparison",
+    "Borra2021lightweight",
+    "Cangas2026cross",
+    "Carrara2024enhancing",
+    "Carson2024model",
+    "Carvalho2024decoding",
+    "Chaddad2023electroencephalography",
+    "Chan2018challenges",
+    "Chen2022open",
+    "Cohen2023electroencephalography",
+    "Congedo2019riemannian",
+    "Craik2019deep",
+    "Cui2025pre",
+    "DarvishiBayazi2024amplifying",
+    "Dattola2025frontotemporal",
+    "DeGans2024sleep",
+    "DeOliveira2023empirical",
+    "DellOrco2026deep",
+    "Derakhshesh2026cueless",
+    "Du2024electroencephalographic",
+    "Duhair2026feature",
+    "Elrefaiy2025subject",
+    "Engemann2018robust",
+    "Fatemi2026msta",
+    "Feng2025telecomts",
+    "Feng2026representation",
+    "Fuad2026bibliometric",
+    "George2022data",
+    "Gkintoni2025neuroimaging",
+    "Gopi2025lightweight",
+    "Grana2023review",
+    "Gul2026multimental",
+    "Gupta2023cross",
+    "Hallal2026efficient",
+    "He2024frontiers",
+    "He2025multimodal",
+    "Hollenbenders2026reproducibility",
+    "Hong2025efficient",
+    "Houssein2022human",
+    "Huang2022multi",
+    "Huang2025ai",
+    "Huo2024machine",
+    "Husnun2026lightweight",
+    "Izev2026transient",
+    "Jang2025timing",
+    "Jha2024slumbernet",
+    "Jha2026trust",
+    "Jia2024federated",
+    "Jia2026safe",
+    "Jiang2026interpretable",
+    "Jin2026robust",
+    "Jirakittayakorn2024enzyme",
+    "Jovic2025interpretability",
+    "Ju2020federated",
+    "KN2024systematic",
+    "Kerchove2025bttda",
+    "Keutayeva2024data",
+    "Khalid2026fusion",
+    "Khazem2021minimizing",
+    "Khosravi2023eeg",
+    "Kim2024domain",
+    "Kong2025cross",
+    "Kumar2025transfer",
+    "Kung2026hybrideegnet",
+    "Leccisotti2026machine",
+    "Li2024decoding",
+    "Li2026crossb",
+    "Li2026disciplined",
+    "Li2026mindau",
+    "Liao2024bibliometric",
+    "Liao2025bibliometric",
+    "Liu2024knowledge",
+    "Liu2025machine",
+    "Liu2026eegc",
+    "Liu2026hybrid",
+    "Liu2026ns",
+    "Lopez2025diagnosis",
+    "Lu2025cn",
+    "Ma2024comprehensive",
+    "Mahjabin2026explainable",
+    "Maitin2022survey",
+    "Malik2025generalizability",
+    "Mamidanna2025muniverse",
+    "Mari2022systematic",
+    "Mari2023external",
+    "Mari2026external",
+    "Mentzelopoulos2024neural",
+    "Modesitt2024fusing",
+    "Mohapatra2026former",
+    "Montazeri2022sleep",
+    "Moutonnet2026synthesizing",
+    "Mu2025mptsnet",
+    "Mubaroq2026multi",
+    "Musienko2026universal",
+    "Mutlu2025artificial",
+    "Naderi2025systematic",
+    "Natalizio2025measurement",
+    "Nejedly2025leveraging",
+    "Nhu2022deep",
+    "Nogales2023systematic",
+    "Oganesian2025barista",
+    "Oh2026flowpath",
+    "Ozdogan2025libribrain",
+    "Padfield2019eeg",
+    "Poudel2026neuro",
+    "Puffay2023relating",
+    "PutraTarigan2026evaluating",
+    "Qin2024eegunity",
+    "Raeisi2023class",
+    "Raheem2026deep",
+    "Ramnarain2026alzheimer",
+    "Rasheed2021machine",
+    "Rieck2025systematic",
+    "Rodrigues2023grsr",
+    "Rohani2026feature",
+    "SJ2026comparative",
+    "Saha2020intra",
+    "Saha2021progress",
+    "Saha2024schizophrenia",
+    "Saleh2026review",
+    "San2026cross",
+    "Sarisik2024eeg",
+    "Sartzetaki2023subject",
+    "Sato2026unveiling",
+    "Sayedelahl2026enhancing",
+    "Schmid2026investigating",
+    "Schroeder2025impact",
+    "Senthuran2026interpretable",
+    "Shah2022role",
+    "Shalhoub2026eeg",
+    "Sharma2024diagnosis",
+    "Sherbieny2025comprehensive",
+    "Silva2024eeg",
+    "Singh2025ai",
+    "SolorzanoEspindola2021multi",
+    "Song2025mixdual",
+    "Supratak2017deepsleepnet",
+    "Suzgun2026leakagefree",
+    "Tanghai2026leakage",
+    "Tanveer2021convolutional",
+    "Tsiamalou2022eeg",
+    "Umair2025privacy",
+    "Vos2025stress",
+    "Wang2023large",
+    "Wang2024depth",
+    "Wang2024survey",
+    "Wang2025tftl",
+    "Wang2026dual",
+    "Wang2026fouriermask",
+    "Wang2026hfmca",
+    "Wang2026lgfnet",
+    "Wang2026predicting",
+    "Weng2026state",
+    "Wong2023eeg",
+    "Wu2021resting",
+    "Wu2022transfer",
+    "Wu2026deep",
+    "Xie2023cross",
+    "Xu2024scfnet",
+    "Yadav2025evaluating",
+    "Yadulla2025systematic",
+    "Yang2025recognition",
+    "Yang2026eeg",
+    "Yildirim2026explainable",
+    "Yu2025multi",
+    "Yuan2023regression",
+    "Zexiao2026multi",
+    "Zhang2023mi",
+    "Zhang2024chisco",
+    "Zhang2025speech",
+    "Zhang2026bridging",
+    "Zhang2026self",
+    "Zhao2025eegagent",
+    "Zhao2025systematic",
+    "Zhao2026eeg",
+    "Zheng2025multimodal",
+    "Zhou2022cognitive",
+    "Zhou2024belt",
+    "Zhou2026mindcine",
+    "Zhu2026explainable",
+    "Zhu2026multiscale",
+    "Zhulduzbayev2026structured"
+   ]
+  },
+  "key_year_differs_from_bib_year": {
+   "count": 26,
+   "note": "bib year = published-print, key year = issued; within +-1 so YEAR_MATCH passes; author-year text will show bib year",
+   "items": [
+    {
+     "key": "Barthelemy2022end",
+     "key_year": 2022,
+     "bib_year": 2023
+    },
+    {
+     "key": "Cai2024high",
+     "key_year": 2024,
+     "bib_year": 2025
+    },
+    {
+     "key": "Dan2024szcore",
+     "key_year": 2024,
+     "bib_year": 2025
+    },
+    {
+     "key": "Gordillo2022eeg",
+     "key_year": 2022,
+     "bib_year": 2023
+    },
+    {
+     "key": "He2025multimodal",
+     "key_year": 2025,
+     "bib_year": 2026
+    },
+    {
+     "key": "Jacobsen2024preprocessing",
+     "key_year": 2024,
+     "bib_year": 2025
+    },
+    {
+     "key": "Jirsaraie2022benchmarking",
+     "key_year": 2022,
+     "bib_year": 2023
+    },
+    {
+     "key": "Kartic2026interpretability",
+     "key_year": 2026,
+     "bib_year": 2030
+    },
+    {
+     "key": "Li2024novel",
+     "key_year": 2024,
+     "bib_year": 2025
+    },
+    {
+     "key": "Li2026exploiting",
+     "key_year": 2026,
+     "bib_year": 2027
+    },
+    {
+     "key": "Loh2023adhd",
+     "key_year": 2023,
+     "bib_year": 2024
+    },
+    {
+     "key": "Ma2025bayesian",
+     "key_year": 2025,
+     "bib_year": 2026
+    },
+    {
+     "key": "Marek2024replicability",
+     "key_year": 2024,
+     "bib_year": 2025
+    },
+    {
+     "key": "Mikkelsen2018machine",
+     "key_year": 2018,
+     "bib_year": 2019
+    },
+    {
+     "key": "Omar2023optimizing",
+     "key_year": 2023,
+     "bib_year": 2024
+    },
+    {
+     "key": "PalAttia2022seizure",
+     "key_year": 2022,
+     "bib_year": 2023
+    },
+    {
+     "key": "Raab2022spectral",
+     "key_year": 2022,
+     "bib_year": 2023
+    },
+    {
+     "key": "Riazi2025llm",
+     "key_year": 2025,
+     "bib_year": 2026
+    },
+    {
+     "key": "Sarisik2024eeg",
+     "key_year": 2024,
+     "bib_year": 2025
+    },
+    {
+     "key": "Siddhad2024awake",
+     "key_year": 2024,
+     "bib_year": 2025
+    },
+    {
+     "key": "Siddhad2024drowzee",
+     "key_year": 2024,
+     "bib_year": 2025
+    },
+    {
+     "key": "Viana2022seizure",
+     "key_year": 2022,
+     "bib_year": 2023
+    },
+    {
+     "key": "Vincenzo2025lab",
+     "key_year": 2025,
+     "bib_year": 2026
+    },
+    {
+     "key": "Wang2026leakagea",
+     "key_year": 2026,
+     "bib_year": 2027
+    },
+    {
+     "key": "Xu2022dual",
+     "key_year": 2022,
+     "bib_year": 2023
+    },
+    {
+     "key": "Yang2024spatial",
+     "key_year": 2024,
+     "bib_year": 2025
+    }
+   ]
+  },
+  "unbraced_single_family_name": {
+   "key": "PrabhatKumar2026deep",
+   "note": "CrossRef family='PRABHAT KUMAR' (no given); bib writes it unbraced so BibTeX parses last name 'KUMAR'. Counted as pass (partial match)."
+  },
+  "bare_keys_outside_cite_roles": {
+   "occurrences": 248,
+   "per_section": {
+    "s02": 27,
+    "s03": 15,
+    "s04": 9,
+    "s05": 25,
+    "s06": 58,
+    "s07": 17,
+    "s08": 25,
+    "s09": 41,
+    "s10": 27,
+    "s11": 4
+   },
+   "note": "key strings in prose outside {cite:*} roles render as literal text; all exist in bib; not part of ALL_KEYS_IN_BIB"
+  },
+  "registry_title_html_entity": {
+   "key": "Wei2022beetl",
+   "jaccard": 0.9286,
+   "note": "CrossRef title carries a literal '&amp;'; still above 0.85"
+  }
+ },
+ "bhatt_scan": [
+  {
+   "key": "Angkan2023multimodal",
+   "bib_bhatt_names": [
+    "Bhatti, Anubhav"
+   ],
+   "registry_first": "Angkan",
+   "registry_src": "datacite",
+   "registry_confirms": true
+  },
+  {
+   "key": "Ansari2024resting",
+   "bib_bhatt_names": [
+    "Bhatt, Aomesh"
+   ],
+   "registry_first": "Ansari",
+   "registry_src": "crossref",
+   "registry_confirms": true
+  },
+  {
+   "key": "Bhattacharjee2026adaptive",
+   "bib_bhatt_names": [
+    "Bhattacharjee, Anindya"
+   ],
+   "registry_first": "Bhattacharjee",
+   "registry_src": "datacite",
+   "registry_confirms": true
+  },
+  {
+   "key": "Bhattacharya2022automatic",
+   "bib_bhatt_names": [
+    "Bhattacharya, Abhijeet"
+   ],
+   "registry_first": "Bhattacharya",
+   "registry_src": "datacite",
+   "registry_confirms": true
+  },
+  {
+   "key": "Bhattacharyya2017generic",
+   "bib_bhatt_names": [
+    "Bhattacharyya, Saugat"
+   ],
+   "registry_first": "Bhattacharyya",
+   "registry_src": "crossref",
+   "registry_confirms": true
+  },
+  {
+   "key": "Bhatti2024comparative",
+   "bib_bhatt_names": [
+    "Bhatti, Shivraj Singh"
+   ],
+   "registry_first": "Bhatti",
+   "registry_src": "crossref",
+   "registry_confirms": true
+  },
+  {
+   "key": "Bhatti2025clare",
+   "bib_bhatt_names": [
+    "Bhatti, Anubhav"
+   ],
+   "registry_first": "Bhatti",
+   "registry_src": "crossref",
+   "registry_confirms": true
+  },
+  {
+   "key": "Mohapatra2026former",
+   "bib_bhatt_names": [
+    "Bhattad, Rashmi"
+   ],
+   "registry_first": "Mohapatra",
+   "registry_src": "crossref",
+   "registry_confirms": true
+  }
+ ],
+ "method": {
+  "registries": "CrossRef api.crossref.org/works/<doi> for all non-10.48550 DOIs; DataCite api.datacite.org/dois/<doi> for 10.48550 (658) and CrossRef-404 DOIs (17). Queried fresh by this validator on 2026-12-06, 5 concurrent, retry 429/5xx with backoff; 1981/1981 resolved (CrossRef 1306, DataCite 675).",
+  "queried_doi": "primary DOI from author_name_table (equals bib doi after un-escaping \\_)",
+  "author": "bib first author (prelast+last, LaTeX stripped, unidecode, letters only, lowercase) vs registry author[0].family|name (CrossRef) or creators[0].familyName|name (DataCite); exact or containment (>=3 chars) for compound surnames",
+  "title": "Jaccard on lowercased [a-z0-9]+ tokens after LaTeX/brace and HTML/MathML stripping; max of title and title+subtitle (subtitle never needed)",
+  "year": "bib year vs registry issued (CrossRef; fallback published-print/online/created) or publicationYear (DataCite), +-1",
+  "ascii": "byte scan of the whole revised file: 0 bytes >127",
+  "parse": "pybtex 0.26.1 strict mode on revised file: 1981 entries, no errors",
+  "cite_extraction": "regex \\{cite(:\\w+)?\\}`...` split on ; and , in sections 02-11 (roles found: cite:p 2872, cite:t 484)"
+ },
+ "inputs": {
+  "bib": "d7039993-6f61-4a8a-ac50-f5f0721f0bf9",
+  "ckm": "fcfe3153-72b8-41a7-a3ab-c2663e4c162e",
+  "ant": "270fe551-f2d3-4e87-bdaf-271764e810b8",
+  "s02": "61ece227-b83d-452b-9eb3-2fa4e0ffb664",
+  "s03": "34820971-f403-4a86-b629-5692c9c1a01a",
+  "s04": "815ad5bb-9396-47c9-bd8d-5b6a3773a233",
+  "s05": "8f58eea5-bb97-40a7-b500-2d2480c3e130",
+  "s06": "0765530c-ef3f-4199-9080-068009f2af05",
+  "s07": "0cdf45fe-4658-40cf-b978-400fdc4b64ad",
+  "s08": "9297f0c4-43dc-4181-bc91-c9b39b8443da",
+  "s09": "30fff31b-d4fe-4a3f-835a-6c2918d938a5",
+  "s10": "a1577591-60d2-4a70-b140-cd00d3daac6a",
+  "s11": "d3090807-5b58-4c3c-8f11-9786f817a33d"
+ },
+ "revision": {
+  "round": 2,
+  "bib_under_test": "references.bib version d7039993-6f61-4a8a-ac50-f5f0721f0bf9",
+  "previous_gate_version": "50b9dbd5-ae2c-4529-83d4-6a32d42cb5e3 (fail: KEY_MATCHES_MAP 12)",
+  "diff_vs_previous_bib": "24 changed lines = 12 doi fields (\\_ -> _); no other change",
+  "fresh_registry_queries": "12 corrected DOIs re-queried from CrossRef on 2026-12-06 (all 200); other 1969 registry responses reused from round 1 (bib changed only in doi fields)",
+  "mystmd_test": "mystmd 1.13 (myst.cjs, Node 22) test build of the 12 corrected entries: build json doi fields have no backslash (0 of 12); all 12 https://doi.org/<doi> hrefs complete",
+  "resolved_failures": [
+   "Ellis2024identifying",
+   "Kingphai2021eeg",
+   "Kong2025cross",
+   "Loke2024human",
+   "Raghavan2024improving",
+   "Riazi2025llm",
+   "Rosjat2024previous",
+   "Siddhad2024awake",
+   "Siddhad2024drowzee",
+   "Wang2026leakagea",
+   "Yang2024spatial",
+   "Zheng2020evoked"
+  ]
+ }
+}

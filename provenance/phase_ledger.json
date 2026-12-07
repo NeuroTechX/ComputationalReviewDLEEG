@@ -1,0 +1,475 @@
+{
+ "phase_1": {
+  "status": "complete",
+  "gate_artifact_id": "c7978cb4-03f7-404b-a664-723c28fd159e",
+  "child_ids": [
+   "8c91ca49-7b90-4965-a5ad-8a53c7344175",
+   "cde21b09-e612-417f-9c1d-74fe4387aa4c",
+   "c0ecc1cd-e99b-4041-8b56-1088a667945f"
+  ],
+  "validation_report": "589ffd99-2ec3-4050-b6de-29d6a4b3de59"
+ },
+ "phase_2": {
+  "status": "complete_with_user_signoff",
+  "gate_artifact_id": "6e598c70-0708-43e5-a48d-91bcff5aedf9",
+  "child_ids": [],
+  "manifest_artifact_id": "af932772-748f-4cd7-821d-97284c6c728f"
+ },
+ "phase_3": {
+  "status": "complete",
+  "gate_artifact_id": "2cfe2425-db8f-4252-bbf2-c7cdb5d23c77",
+  "citation_key_map": "fcfe3153-72b8-41a7-a3ab-c2663e4c162e",
+  "author_name_table": "270fe551-f2d3-4e87-bdaf-271764e810b8",
+  "child_ids": [
+   "9e522e0d-6194-4d00-97cc-48e64d05ccb9",
+   "ffdc25b1-705c-46dc-8a3a-839a313cd567"
+  ],
+  "rulings": [
+   "cite-key format AuthorYEARword governs (skill conflict recorded in 7e2c8877)",
+   "10.1109/thms.2026.3681097 exempt: quarantined, referenced only via replication_evidence_dois of cluster_01 #158"
+  ],
+  "carry_forward": [
+   "Derakhshesh2026cueless resolves to an IEEE 'Notice of Removal' record: the work was withdrawn by the publisher; cite only with the removal stated, or exclude",
+   "Drop the replication_evidence_dois pointer to 10.1109/thms.2026.3681097 from cluster_01 #158 at curation"
+  ]
+ },
+ "phase_4": {
+  "status": "complete",
+  "gate_artifact_id": "eae6e897-6864-41a8-b485-8b5e4d718585",
+  "scaffold": "9de432c2-dd13-4980-8d1e-fd858ec41072",
+  "child_ids": [
+   "0d21ae87-bf16-40e3-a37a-798293727562"
+  ],
+  "coordinator_inspection": "pass: 12 sections, 37 figure specs all with data sources, 3-4 figs/section with >=1 cross-study each, 4-6 conflicts/section, 45 cross-refs + 21 callbacks; section 11 reports change on the reproducibility dimension only (topic-appropriate)",
+  "carry_forward": [
+   "MOABB Zenodo release has no verified DOI/key; cite via Jayaram2018moabb and Chevallier2024largest",
+   "No EEG/EMG Foundation Challenge 2026 results in evidence; only the PROTEUS dataset record",
+   "80 'review-level:' values in cluster_01 (29 records) excluded from all counts/figures"
+  ]
+ },
+ "phase_5": {
+  "status": "complete",
+  "gate_artifact_id": "69b2c1ea-06d6-42c8-b506-a0f77e13dec9",
+  "actor_gate": "31b3bdc0-be1f-4010-9c48-5f548b65f5aa",
+  "section_packages": {
+   "section_01": "bc01a826-4f89-484e-8759-92c9449a9d0a",
+   "section_02": "e830f3ee-4a2b-4599-9b9d-613e2784eb5a",
+   "section_03": "8252910c-2266-4f1b-bb4a-7c5726ab8701",
+   "section_04": "2018537b-da76-40fd-bf9b-9ef09e4e9fde",
+   "section_05": "4ca0f739-aa15-4808-adb5-9e930d9220c6",
+   "section_06": "fd6f6be3-5e6c-4b20-a47b-bbd457aa7641",
+   "section_07": "0da9c2d8-4da9-4b4e-9cf3-264feb66df78",
+   "section_08": "7f91c242-5cad-48cc-b23e-a374aa1f7286",
+   "section_09": "4e8c59ea-c5e4-4726-ae47-4acb3fc50033",
+   "section_10": "51b9f8fe-3173-4949-b623-acfb804c28fd",
+   "section_11": "c2ef63e3-fb33-40d5-ad2b-9b8ef12dd7fa",
+   "section_12": "12b01cb5-b98d-4b71-bd8d-2814103baaf0"
+  },
+  "figure_csvs": {
+   "sec2": "095edfc3-611a-4eb4-a748-09259a3bea5e",
+   "sec3": "a7a77dc8-7093-4a1e-8c99-2a4ce8a3efc5",
+   "sec4": "16172865-8814-4c6c-980a-31f7b3cdc51c",
+   "sec10": "5a6c04e5-3d66-4523-b69b-3e8bb5cf63a2",
+   "sec11_rates": "2352e846-c32b-4cf1-9887-a42c1abff5ab",
+   "sec11_fm": "c11a4da4-8691-4bcf-b7f7-7d0b07dcdb41",
+   "direction_checks": "6936e0c8-7cea-4759-b13f-61cc062c9498"
+  },
+  "child_ids": [
+   "7f2090c7-3bdb-434d-8b69-18ab828d39d3",
+   "c9fed094-73f3-4537-9c95-17818bf648ad"
+  ],
+  "validation_rounds": 4,
+  "validator_history": [
+   "a773c7b5 fail",
+   "186f8c4f fail",
+   "52904225 fail",
+   "69b2c1ea pass"
+  ],
+  "summary": "3,403 non-quarantined findings held in full exactly once (2 excluded under rule 2: cluster_04#66, cluster_11#182 re-carried quarantined NSR sentence); 1,535 pointers; 240 conflicts assigned, 14 excluded under rule 2; 1,234 value_source_sentences added (abstract/sibling/own-field/figure_data); ~495 claims narrowed with claim_original preserved byte-identical; 81 findings critic_review_required (Phase 8).",
+  "carry_forward": [
+   "13 figure arguments flagged (direction) -> Phase 6",
+   "Two scaffold conflicts (FM vs specialist; scaling) lost quarantine-clean sides -> re-source or drop in Phase 6/7",
+   "81 critic_review_required findings -> Phase 8 critics",
+   "Advisories A1,A3,A4 (cluster_07#67 Notice-of-Removal preprint: do-not-use),A10 (cluster_05#128 REVE preprint sentences labelled with NeurIPS DOI),A11",
+   "replication_status relabel on 2,560 findings (originals preserved)",
+   "Methods: claim narrowing used Opus-class rewrite + Sonnet-class independent check; 59 hand rewrites; host.llm token cap hit"
+  ]
+ },
+ "phase_6": {
+  "status": "complete",
+  "gate_artifact_id": "47b96c5d-7152-4538-b729-100340240391",
+  "section_packages": {
+   "section_01": "396d1e0a-6f74-42da-a376-f10546c217a3",
+   "section_02": "23e4d483-5317-42c7-8e47-0a688f384bf1",
+   "section_03": "a2c3c3af-52f2-43ab-88ab-68d1db3982b7",
+   "section_04": "0b47a82c-b477-489c-aa17-0a2bff6446d0",
+   "section_05": "bb8987ec-57ca-40f3-8c01-cdce04f04191",
+   "section_06": "5e910e72-e4fa-425e-8275-321ec0972c35",
+   "section_07": "7bee3b33-e440-4a2b-a919-1b7fd2e54aa0",
+   "section_08": "ca89632a-f7d2-4729-9090-fa24c38c902d",
+   "section_09": "b87d35fb-5c2a-4298-a99e-8ea6ca4c5d02",
+   "section_10": "b3a8b41e-81d0-4160-8643-bb3da5c1437c",
+   "section_11": "830a9382-58aa-4380-9e36-b4e4517669fb",
+   "section_12": "045e97ef-d1dd-4920-8f64-b27cea2e412b"
+  },
+  "child_ids": [
+   "6bf83d6d-f7f5-424f-9091-9ee6f7a905f1",
+   "4e1a8f9d-cb3e-4d14-be3a-f8c663c8ccc4",
+   "4d32cdf4-895b-492a-8080-ccbab8d5a349",
+   "e8bd5f7b-c3af-4490-9a9d-661ecac8bfd4",
+   "7103401f-6a0d-4548-8500-e7689a61477f",
+   "cd3a8cbc-372e-47d2-b5ca-15ed06b2bb5b",
+   "36cc3367-100b-4b6c-93bd-7e6a879c404a",
+   "142ce979-8098-4e41-bebd-aeadc519cf82",
+   "27a2a21e-e85e-4785-8ecb-ffd48f045d4c",
+   "18cdc144-e0d1-4cc6-9b4a-cdeca0927ef6",
+   "79dcee9c-3557-4b83-bce4-d40ca6e5b778",
+   "5bc48b09-88ae-4ee1-8cb7-7b0636d16d24",
+   "f96e29a6-5804-487b-8bec-c38c4e2f9a59"
+  ],
+  "summary": "219 comparisons blinded (C001-C219) audited by 11 fresh auditors + 1 re-auditor: original PASS 0, CAVEAT 13, SPLIT 98, REDESIGN 108; post-resolution CAVEAT 13, CAVEAT_FORCED_FROM_SPLIT 99, CAVEAT_FORCED_FROM_REDESIGN 107, 0 remaining. C007 Route-1 rebuild (610 works) re-audited SPLIT->forced. Row integrity: 687 rows (29 corrected, 181 excluded_from_plot, 477 flag_only). Two lost conflicts re-sourced (verified vs canonical quarantine list). Label check 1952 pairs, 0 real mismatches.",
+  "limitations": [
+   "abstracts truncated ~1000 chars by auditors; 36 DOIs no abstract (arXiv/S2 429)",
+   "big tables: abstracts sampled 40/table",
+   "694 of 1188 issue triages by LLM classifier (provisional)",
+   "C007 keyword applicability screen heuristic (~5% FN, ~10% FP, sampled); manual re-screen recommended, deferred"
+  ],
+  "decision": "Phase 7 output = MyST markdown single source; LaTeX produced by myst build at Phase 14 (no separate .tex per section)"
+ },
+ "phase_7": {
+  "status": "complete",
+  "gate_artifact_id": "87af5214-f1b4-46c8-b33a-67573e5c83cd",
+  "validator_frame": "fc85c777-5536-4746-bb96-b89e80853558",
+  "writer_frames": {
+   "section_03": "2a6d4524-9cc2-4f61-97ec-e8c1c76150a9",
+   "section_04": "bffc79c4-9812-4d3e-a546-13114797dab0",
+   "section_02": "720384b2-b504-40c3-873b-ec8bbfd4c7c3",
+   "section_05": "f745e03a-e35c-4106-a257-1e2a87c34327",
+   "section_06": "e794746f-174a-4664-8a0a-9fa2b1d03bc2",
+   "section_07": "24743bbc-2cb0-43c1-8471-dc1c98697205",
+   "section_08": "e9612fc6-e93f-48c9-9f66-940b86a87423",
+   "section_10": "cb7a1f6c-baa9-44a7-9654-6ad85d40e79f",
+   "section_11": "4f3acdd5-6476-4503-bbc7-4be4fbb09b94",
+   "section_09": "61c7e612-088e-4fc2-85f1-9090050601a5"
+  },
+  "section_md_versions": {
+   "section_02": "8da5680b-a447-4d08-8198-98b312d79f5a",
+   "section_03": "db79116d-265b-4dbc-8fd0-7c41d44cc2c8",
+   "section_04": "d9508d68-797d-4a73-b0c1-9b338fd70e0f",
+   "section_05": "a2943285-25f3-44a1-8bba-b3c863816ed3",
+   "section_06": "7b72657d-9298-4ffe-9490-0cb9f6c19014",
+   "section_07": "be5a5672-f053-49d7-a295-68c49fcde680",
+   "section_08": "bc04b2bb-a4a3-4412-b8b8-ef85e9c7e590",
+   "section_09": "cab918f6-d140-4415-9ff5-b5b0ac141d8d",
+   "section_10": "708a8a7d-c806-4876-884d-e3ff53c7069f",
+   "section_11": "103ccfbf-dcc8-437b-bc88-2036767dfc9e"
+  },
+  "manifest": "59f4142c-1ace-413d-9921-21fcd6f442ee",
+  "summary": "10 sections (02-11), 8k-11k words each, 198-243 unique cites, density >=4.69 strict; 31/31 figures w/ PNG+py+executed notebook; 112/112 caveats; myst build (node22) zero non-citation content errors.",
+  "decisions": [
+   "MyST single source (no per-section .tex)",
+   "margin/table/list-table directives permitted",
+   "coordinator hygiene substitution map (verdict->rating etc.) applied to prose and caveats"
+  ],
+  "deferred": [
+   "shared_style.py merge (Phase 14)",
+   "Node22 for myst builds",
+   "template myst.yml email + references.bib (Phase 14/9)",
+   "sec1/sec12 xref targets (Phase 11)"
+  ],
+  "limitations": [
+   "notebooks executed in-process (Jupyter kernels blocked in sandbox)"
+  ]
+ },
+ "phase_8": {
+  "status": "complete",
+  "gate_artifact_file": "gate_critic_complete.json",
+  "conflict_precheck": "5e205bdc-21e6-4d7d-a04f-04a6cb4f5aee",
+  "abstracts": "cc41bed3-077c-4318-a849-47895eaa8384",
+  "critic_frames": {
+   "02": "1e17a272-577b-4545-8939-c8434700b6fb",
+   "03": "ef5d00e8-ad69-4f35-a0af-54255907786d",
+   "04": "3c4bfd48-ff1b-49c7-abc7-ac734771139e",
+   "05": "cbbfad1f-577f-4de2-8db6-bbeb33cc8a12",
+   "06": "39175711-8380-4103-bdc1-311da69b8155",
+   "07": "218a5af8-411d-4b7e-8dda-35c7ba43122f",
+   "08": "a2982431-7ece-4939-9412-b22a0cdabdc2",
+   "09": "285e1289-c8a4-48aa-babd-fa85a763212f",
+   "10": "4d539c19-af20-420f-bc5e-e9c2af909483",
+   "11": "9b376482-a350-4da1-bc98-652d72312198"
+  },
+  "final_section_md_versions": {
+   "section_02": "61ece227-b83d-452b-9eb3-2fa4e0ffb664",
+   "section_03": "34820971-f403-4a86-b629-5692c9c1a01a",
+   "section_04": "815ad5bb-9396-47c9-bd8d-5b6a3773a233",
+   "section_05": "8f58eea5-bb97-40a7-b500-2d2480c3e130",
+   "section_06": "0765530c-ef3f-4199-9080-068009f2af05",
+   "section_07": "0cdf45fe-4658-40cf-b978-400fdc4b64ad",
+   "section_08": "9297f0c4-43dc-4181-bc91-c9b39b8443da",
+   "section_09": "30fff31b-d4fe-4a3f-835a-6c2918d938a5",
+   "section_10": "a1577591-60d2-4a70-b140-cd00d3daac6a",
+   "section_11": "d3090807-5b58-4c3c-8f11-9786f817a33d"
+  },
+  "coordinator_edits": "1515eea1-ba2d-4f95-b3f0-2c2c6cafb9c1",
+  "summary": "129 first-pass MUST_FIX + 7 new at re-pass + 1 new at verification, all closed; 0 rebuttals; primary conflict survival 100% in all 10 sections; 10 cluster_01 conflicts carried to Phase 11 (primary in s01/s12)",
+  "gate_artifact_id": "4e4b3fcf-976f-4df9-846d-b51bf09c35c3"
+ },
+ "phase_9": {
+  "status": "complete",
+  "gate_artifact_id": "06001b9f-94b6-4f0d-a442-2fe4d2a5f67c",
+  "references_bib": "d7039993-6f61-4a8a-ac50-f5f0721f0bf9",
+  "validator_frame": "6d799742-450d-42f4-a43d-5e5ec77110a7",
+  "summary": "1981 entries (CrossRef 1306, DataCite 675); 1779 cited keys resolve; 202 orphans (non-blocking; sections 01/12 pending); round 1 failed KEY_MATCHES_MAP on 12 escaped-underscore DOIs, fixed; Mafi2022high authors from OpenAlex (CrossRef empty)",
+  "meta_cache": "7417fdca-fac4-49b0-b2fa-10bd1e39b5bc"
+ },
+ "phase_10": {
+  "status": "complete",
+  "gate_artifact_id": "257a5a04-5cd1-4ffa-8060-9b7602e2670e",
+  "edit_log": "f15b1a4f-34ba-4465-9e1f-e3ac7f6a6e84",
+  "bookend_notes": "687f63bf-9235-475d-9d22-e7d983418aae",
+  "integrator_frame": "5efe1df9-2a70-48f2-8370-b74115eb9ca0",
+  "coordinator_edits": "42981d95-5a2c-4875-9e89-15d4a8e991bd",
+  "final_section_md_versions": {
+   "section_02": "281dc6ad-8173-44fb-a0e6-05e0b0057097",
+   "section_03": "433b547c-887f-46f8-8ff5-87fdd75a2302",
+   "section_04": "1bad6ff1-cd0a-4301-8b5f-f0e347fa639d",
+   "section_05": "406076bf-6c03-4843-ad91-ba8a426b55ce",
+   "section_06": "66959986-909d-4cbb-b5bc-dc585c327b7c",
+   "section_07": "fb881c75-de05-4281-85dd-e2ce6a8c91fe",
+   "section_08": "9acf06aa-7ff7-4a5c-9210-4e822ee948c7",
+   "section_09": "5ffe8d87-a756-4810-b746-24b1756bd24e",
+   "section_10": "74245932-51cc-4aff-b6c9-72471e380851",
+   "section_11": "5d156ad1-b04e-4fcc-aef5-ec2434ff2544"
+  },
+  "summary": "381 integration edits; boundary paragraphs changed in all 10 sections; numbers unchanged; 7 permitted conflict keys + Wang2026dual added; all 230 conflicts now two-sided somewhere; only Phase 11 labels unresolved; master 1787 keys"
+ },
+ "phase_11": {
+  "status": "complete",
+  "introduction_md": "c0e26801-2a63-4154-9533-6a48ef3deb45",
+  "conclusion_md": "025863c9-ce54-4146-b057-bacaa7259dc1",
+  "writer_frames": {
+   "section_01": "88e710fb-70d2-4da5-84bf-308b7e73e544",
+   "section_12": "34855c97-4431-42e3-ab4f-0f17fb095651"
+  },
+  "notes": "section_02 superseded during Phases 11-12: 01197ee5 (CBraMod) then 281dc6ad (NeuralBench rating aligned to section 04)",
+  "gate_artifact_id": "fa215ce3-aab6-4e69-ba40-52a15c7422e5",
+  "abstract": "9d6b8696-77c3-42b0-83c0-69ae5c14896e",
+  "frontmatter": "21f8fcf3-b4bc-481f-8031-7128bda017b6"
+ },
+ "phase_12": {
+  "status": "complete",
+  "critic_frames": {
+   "introduction": "12180230-80c0-4de5-83c8-2487f73845a2",
+   "conclusion": "07aba44b-f5a9-4ad6-9c20-330eb341d701"
+  },
+  "findings": {
+   "introduction": "a5840a8a-7168-4685-a3bc-2797175dc7f8",
+   "conclusion": "84228cc8-0d9f-4857-a90f-fce4111b7115"
+  },
+  "gate_file": "gate_bookend_critic.json",
+  "gate_artifact_id": "23aeeaeb-cba1-4e2b-867c-ae11717b25c4"
+ },
+ "phase_13": {
+  "status": "complete",
+  "gate_artifact_id": "a9ea7ded-ab4c-416f-a8c4-b4dbbac3e551",
+  "methods_md": "c738b485-7eb9-4dd5-81e5-f2da5fdb2283",
+  "pipeline_metrics": "370db9f2-cec0-40c9-bcf5-8bf6055edfb7",
+  "figure_png": "8be6b842-be2d-4cb3-8b97-e45d282f1f53",
+  "notebook": "ff706e56-4220-4909-97f2-f1eb4a65003b",
+  "toolchain_versions": "6d526b80-973b-4406-85f8-b4d437b1ba0a",
+  "writer_frame": "d13a5632-690f-4a67-82cf-e0c7187409f7",
+  "scoped_lexicon_exclusions": [
+   "skills table filenames (orchestrator, scaffold)",
+   "verbatim review request (orchestrator, sub-agent)"
+  ]
+ },
+ "phase_14": {
+  "status": "complete",
+  "gate_artifact_id": "031a8649-b42b-4b7c-87e2-c584cd9d9e24",
+  "gate_note": "artifact a99b0d30 latest version c6e9912f is a stale round-1 copy; 031a8649 is canonical",
+  "repo_tar": "3cc7091b-6aa1-44a1-9858-7ab604837953",
+  "pdf": "6bdba0a6-2c0f-4c8c-a886-9dc53137e0a6",
+  "tex": "11831b94-4c3d-4c67-8e56-77ee7db0f6cd",
+  "assembler_frame": "d9c74770-9ed0-45b5-bb0a-3617c17d2582",
+  "coordinator_edits": "e98112e5-3866-4766-8bb1-d6a1b029c270",
+  "section_md_vids_final": {
+   "00_frontmatter.md": "cb062bb7-7e56-45a3-bc19-f21d238bfada",
+   "01_introduction.md": "cdb689c0-6098-4ac6-80be-921847632742",
+   "02_datasets_evaluation.md": "f1869d76-d474-41c0-8ca0-aedfaf64d1c6",
+   "03_input_representations.md": "6da04ed8-abda-4da6-a505-1274bca3602a",
+   "04_architectures.md": "b2685a77-202a-446f-b409-354e1ffae3aa",
+   "05_foundation_models.md": "d45e3a98-0218-4f52-adcd-c1cd7b626e59",
+   "06_clinical_applications.md": "3e49fb88-672b-4712-8339-8705b068bfee",
+   "07_brain_computer_interfaces.md": "505599de-346b-4f34-88a9-a08e3353d0c0",
+   "08_cognitive_affective.md": "a3f8e6d4-fd09-47c7-aa6d-70c11ff57cbf",
+   "09_transfer_generalisation.md": "87d5882c-1822-46f3-8b36-d17677a74fa2",
+   "10_interpretability.md": "e279d503-2ce7-4579-b843-ea88be014427",
+   "11_reproducibility.md": "c5b9e442-6135-4eb3-a1d3-72211afa7b75",
+   "12_conclusion.md": "6dccee32-d19f-4619-8a7b-3f92f63a99ff",
+   "Methods.md": "e3c937d8-7b5d-4f50-9f45-4b584eab46e9",
+   "evidence_database.md": "5e7313ac-688b-4847-ae7e-b1656a4bc9c8",
+   "provenance.md": "dc2e4862-72dc-408b-8519-aad6cd3d8cae"
+  },
+  "advisories": [
+   "PDF lacks margin notes, abstract/frontmatter and author line (MyST tex export/template limits)",
+   "HTML site-server stage blocked by sandbox (uv_interface_addresses); anywidget marker check deferred"
+  ],
+  "validation_gate": "019ff86b-7bc7-4efb-b183-a16c708df808",
+  "validator_frame": "a9c80b42-473f-4617-a2b9-d757bc6cd21a",
+  "validation_deviations": [
+   "notebooks not re-executed by validator (assembler 38/38 + sha256 match)",
+   "rendered-HTML anywidget marker not checked (site-server sandbox block); verified in site JSON",
+   "existing mystmd 1.13.0 bundle under Node 22",
+   "coordinator acknowledged: 09:568-573 'batch' = scientific sense (test-time adaptation) under scoped exclusion"
+  ]
+ },
+ "phase_15": {
+  "status": "complete",
+  "gate_artifact_id": "124e1782-4900-4ed4-ac49-5ef8fbb9ae9d",
+  "child_ids": [
+   "13c1a62f-8cc8-4ef0-af82-c2e1ed66786e"
+  ],
+  "triples": "fa32b8f1-981d-449f-b033-7be308ddf66c",
+  "n_triples": 4555,
+  "n_batches": 259,
+  "unique_keys": 1787,
+  "rounds": 2,
+  "round1_failures": "13 list-table {cite:t} keys untripled; 1 author format"
+ },
+ "phase_16": {
+  "status": "complete",
+  "gate_artifact_id": "f873cc71-abfa-499d-ab32-78c92f934067",
+  "child_ids": [
+   "1ce69a7a-cd30-484a-8c9a-c33ed725eec2",
+   "9e473639-f748-4aaa-bf36-cbf42e5e8871",
+   "fbaa25f2-589d-4fc2-88a6-3187aefca349",
+   "412804b2-b1c8-4f95-a0ab-f896d5e7b3ec",
+   "a9313f5a-b7e5-45bf-900f-504f3640a3d6",
+   "b7eaf1bb-1e03-4ae7-aab0-307fc0c04b73",
+   "44a9d7ed-bbd0-4953-8cd3-41fa4366e0ee",
+   "cb400169-5267-4028-883e-ac6bf91ef744",
+   "340b982f-f08e-43c2-acd3-68d5a532a46f",
+   "968ca9a0-f6b1-4748-b893-f11d35cffe72",
+   "1ee02bfc-034a-459e-a008-f90f24f7ae43"
+  ],
+  "inputs": {
+   "steps1_4": "1abcac2f-ce75-46d5-b24c-3f89470e809a",
+   "groups": "58deab99-7d79-45c4-9946-00f40196f6ac",
+   "hints": "cf6109ad-4d73-4995-bd26-055597e04d16"
+  },
+  "bhatt_scan": "0 fabricated; Ansari2024resting Bhatt, Aomesh legitimate",
+  "verification_results": "ec1aaba7-406d-48f5-8ee6-d3ad8b5d7a2c",
+  "figure_verification": "44f23f2d-53f5-42b7-ae4f-f1fd501c7fe9",
+  "consistency": "18eda07d-71b8-442c-b892-ad5a1fbaabc0",
+  "counts": {
+   "VERIFIED": 4154,
+   "MINOR": 282,
+   "MISATTRIBUTED": 119,
+   "CHIMERIC": 0,
+   "HALLUCINATED": 0,
+   "fulltext": 4147,
+   "abstract_only": 408
+  },
+  "incidents": [
+   "G2 retrieval script sent user contact email in User-Agent header to all fetched domains (reviewer finding 0aef0e93); disclosed to user"
+  ]
+ },
+ "phase_17": {
+  "status": "complete",
+  "gate_artifact_id": "b99b5607-c816-4f50-bb2b-5d3168b2bc86",
+  "child_ids": [
+   "68e04d61-529a-4949-8640-ddc408921816",
+   "788d0c71-4d1d-4848-88a2-351a0df83787"
+  ],
+  "fix_requests": "4a3d4f00-6ebf-451c-a0cc-3263ca0928a4",
+  "residual_critic": "c255226e-6dc3-4400-a957-30f49d5f05ba",
+  "n_fix_requests": 444,
+  "rounds": 2
+ },
+ "phase_18": {
+  "status": "complete",
+  "gate_artifact_id": "3169ab3f-2d25-4cbc-b6f5-6dc2eb666f1e",
+  "child_ids": [
+   "d38770f1-1647-45ab-95a7-c6cf2411363d",
+   "95392283-d334-4cc0-a7dc-1244f90ae472",
+   "99f0600b-3bf3-4242-ae90-410de0c11f55",
+   "5e3ae0d4-7540-4c1f-8d54-400b5f28a90b",
+   "95b1e1e1-a486-450f-9986-2091934197f1"
+  ],
+  "coordinator_rulings": "ac4ff5ce-acad-4627-84d0-ab2ec9bfaf5e",
+  "text_diffs": 412,
+  "figure_assets": 114,
+  "bib_fixes": 1
+ },
+ "phase_19": {
+  "status": "complete",
+  "gate_artifact_id": "4288ff13-05eb-472e-b4c5-e9514cdbcd85",
+  "child_ids": [
+   "4207ded5-9126-46d5-a3ad-26108743b9c7"
+  ],
+  "application_record": "a7a2ee3d",
+  "applied_diffs": "bf162c6d-b814-4e11-a843-606a49a1df67",
+  "rounds": 4,
+  "round_failures": [
+   "r1: stale dropdowns, registry sha, phase labels in printed strings",
+   "r2: phase-numbered column names in figure data and code",
+   "r3: pipeline term in three code comments"
+  ],
+  "coordinator_record_correction": "Round-4 message to 19V said the coordinator pre-scan excluded Methods.md and provenance.md; the scan excluded only Methods.md. Its provenance.md hits (phase, gate, ledger) are process-disclosure text on a page the validator scoped as a designated process-disclosure page."
+ },
+ "phase_20": {
+  "status": "complete",
+  "gate_artifact_id": "a609b505-4cd7-4652-87fe-e8fff07da59a",
+  "child_ids": [
+   "167e9d09-f01b-403b-b210-fe62a580cf30"
+  ],
+  "branch": "review-v1",
+  "base_commit": "d31b516274c64705b8e95c23ef587766fa928ea7",
+  "push_gate": "provenance/gates/gate_repository_push.json",
+  "rounds": 2,
+  "commits": [
+   "ad6558d",
+   "ba7a8c8",
+   "cc27a78",
+   "6459f5f"
+  ]
+ },
+ "phase_21": {
+  "status": "tier_a_pass_tier_b_awaiting_user_check",
+  "gate_artifact_id": "4419e561-ef42-4712-b4d3-bc114dd02d25",
+  "child_ids": [
+   "18c2adb9-7615-42f2-9447-e727162834ea",
+   "bc60335d-6f6b-419c-b0ff-ee67888647ad",
+   "2a5eefcf-5e3d-481d-affb-2e85616b896d"
+  ],
+  "verdict": "PASS_WITH_BLOCKED_TIER_B",
+  "attempt_1": "9f873dab-0124-40f4-b145-83f0ed8e6d8c (FAIL_REQUIRES_FIX: 2 relative links)",
+  "fix_iteration": {
+   "actor": "bc60335d-6f6b-419c-b0ff-ee67888647ad",
+   "commit": "a73d4d6"
+  },
+  "input_source": "local_myst_site_build_substitute",
+  "manual_checklist": "provenance/manual_phase21_checklist.md"
+ },
+ "phase_20a": {
+  "status": "complete",
+  "gate_artifact_id": null,
+  "child_ids": [],
+  "methods_refreshed_from_frames": {
+   "n": 158,
+   "first": "2026-11-27T06:55:01.338Z",
+   "last": "2026-12-06T21:10:53.498Z",
+   "hours": 230.2644888888889,
+   "now": "2026-12-06T21:51:37.237064Z"
+  }
+ },
+ "scoped_lexicon_exclusions_global": [
+  "scientific 'batch' in test-time adaptation sense (09_transfer_generalisation 568-573)"
+ ],
+ "post_push_pdf": {
+  "artifact": "41d8125c-b08e-4d88-acf2-9d3067c4ef82",
+  "pages": 393,
+  "built_from": "6459f5f",
+  "frame": "754f53ba-76e4-40b1-af92-ad4c1e33413e"
+ }
+}

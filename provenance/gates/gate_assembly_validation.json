@@ -1,0 +1,628 @@
+{
+ "phase": 14,
+ "gate_name": "gate_assembly_validation",
+ "validator": "14V (comprev-myst-validator 315b9c3f, Phase 14 spec ce97d0fa)",
+ "gate": "pass",
+ "gate_passed": true,
+ "deferred_checks": [],
+ "tool_probe": {
+  "which_node": "/home/mhough/.claude-science/conda/envs/node22/bin/node",
+  "node_version": "v22.23.5",
+  "npm_version": "10.9.9 (reported by myst CLI)",
+  "myst_bundle": "/home/mhough/.claude-science/conda/envs/myst/lib/python3.12/site-packages/mystmd_py/myst.cjs",
+  "myst_version": "v1.13.0",
+  "command": "node <myst env>/lib/python3.12/site-packages/mystmd_py/myst.cjs build --html (on a copy of the extracted repo)"
+ },
+ "inputs": {
+  "repo_tar": "3cc7091b-6aa1-44a1-9858-7ab604837953",
+  "gate_assembly": "031a8649-b42b-4b7c-87e2-c584cd9d9e24",
+  "pdf": "6bdba0a6-2c0f-4c8c-a886-9dc53137e0a6",
+  "tex": "11831b94-4c3d-4c67-8e56-77ee7db0f6cd",
+  "latex_build_bundle": "a2c41677",
+  "gate_scope": "c7978cb4-03f7-404b-a664-723c28fd159e",
+  "phase_ledger": "34f6f175-e943-44ca-8cb5-d92ae5f6290e",
+  "skill": "315b9c3f-e11a-490b-9f6b-9b70e0bb738d",
+  "spec": "ce97d0fa-b0f5-427e-add4-0367d4a2d32a"
+ },
+ "section_md_vids_final_verified": true,
+ "section_md_vids_final_detail": {
+  "00_frontmatter.md": {
+   "vid": "cb062bb7-7e56-45a3-bc19-f21d238bfada",
+   "repo_path": "content/00_frontmatter.md",
+   "bytes": 5108,
+   "byte_identical": true
+  },
+  "01_introduction.md": {
+   "vid": "cdb689c0-6098-4ac6-80be-921847632742",
+   "repo_path": "content/01_introduction.md",
+   "bytes": 55575,
+   "byte_identical": true
+  },
+  "02_datasets_evaluation.md": {
+   "vid": "f1869d76-d474-41c0-8ca0-aedfaf64d1c6",
+   "repo_path": "content/02_datasets_evaluation.md",
+   "bytes": 103091,
+   "byte_identical": true
+  },
+  "03_input_representations.md": {
+   "vid": "6da04ed8-abda-4da6-a505-1274bca3602a",
+   "repo_path": "content/03_input_representations.md",
+   "bytes": 101221,
+   "byte_identical": true
+  },
+  "04_architectures.md": {
+   "vid": "b2685a77-202a-446f-b409-354e1ffae3aa",
+   "repo_path": "content/04_architectures.md",
+   "bytes": 92639,
+   "byte_identical": true
+  },
+  "05_foundation_models.md": {
+   "vid": "d45e3a98-0218-4f52-adcd-c1cd7b626e59",
+   "repo_path": "content/05_foundation_models.md",
+   "bytes": 110126,
+   "byte_identical": true
+  },
+  "06_clinical_applications.md": {
+   "vid": "3e49fb88-672b-4712-8339-8705b068bfee",
+   "repo_path": "content/06_clinical_applications.md",
+   "bytes": 101408,
+   "byte_identical": true
+  },
+  "07_brain_computer_interfaces.md": {
+   "vid": "505599de-346b-4f34-88a9-a08e3353d0c0",
+   "repo_path": "content/07_brain_computer_interfaces.md",
+   "bytes": 93726,
+   "byte_identical": true
+  },
+  "08_cognitive_affective.md": {
+   "vid": "a3f8e6d4-fd09-47c7-aa6d-70c11ff57cbf",
+   "repo_path": "content/08_cognitive_affective.md",
+   "bytes": 92562,
+   "byte_identical": true
+  },
+  "09_transfer_generalisation.md": {
+   "vid": "87d5882c-1822-46f3-8b36-d17677a74fa2",
+   "repo_path": "content/09_transfer_generalisation.md",
+   "bytes": 109984,
+   "byte_identical": true
+  },
+  "10_interpretability.md": {
+   "vid": "e279d503-2ce7-4579-b843-ea88be014427",
+   "repo_path": "content/10_interpretability.md",
+   "bytes": 86041,
+   "byte_identical": true
+  },
+  "11_reproducibility.md": {
+   "vid": "c5b9e442-6135-4eb3-a1d3-72211afa7b75",
+   "repo_path": "content/11_reproducibility.md",
+   "bytes": 115083,
+   "byte_identical": true
+  },
+  "12_conclusion.md": {
+   "vid": "6dccee32-d19f-4619-8a7b-3f92f63a99ff",
+   "repo_path": "content/12_conclusion.md",
+   "bytes": 51147,
+   "byte_identical": true
+  },
+  "Methods.md": {
+   "vid": "e3c937d8-7b5d-4f50-9f45-4b584eab46e9",
+   "repo_path": "content/Methods.md",
+   "bytes": 56037,
+   "byte_identical": true
+  },
+  "evidence_database.md": {
+   "vid": "5e7313ac-688b-4847-ae7e-b1656a4bc9c8",
+   "repo_path": "content/evidence_database.md",
+   "bytes": 479,
+   "byte_identical": true
+  },
+  "provenance.md": {
+   "vid": "dc2e4862-72dc-408b-8519-aad6cd3d8cae",
+   "repo_path": "content/provenance.md",
+   "bytes": 3862,
+   "byte_identical": true
+  }
+ },
+ "coordinator_rulings_applied": [
+  "EVIDENCE_PARAMETERS_HONORED -> pass_with_user_signoff: only shortfalls are Phase 2 saturation (user sign-off, phase_2 complete_with_user_signoff) and section 12 synthesis floor 45 (observed 46)",
+  "FORBIDDEN_LEXICON scoped exclusions: Methods skills-table skill filenames; verbatim review request included in Methods; scientific 'batch normalisation' and 'age-prediction error'",
+  "uv_interface_addresses system-error line after a complete content stage treated as environmental",
+  "PDF missing margin notes / abstract / author line = advisory (template limit), not a 14V failure"
+ ],
+ "build_result": {
+  "myst_errors": 0,
+  "myst_warnings": 12
+ },
+ "build_counts": {
+  "could_not_link_citation": 0,
+  "cross_reference_target_not_found": 0,
+  "cannot_find_image": 0,
+  "unknown_directive": 0,
+  "stop_sign_lines": 0,
+  "warning_lines_⚠": 12,
+  "pages_built": 16,
+  "system_error_lines": [
+   "A system error occurred: uv_interface_addresses returned Unknown system error 1 (Unknown system error 1)"
+  ],
+  "exit_code": 1,
+  "log_lines": 50,
+  "site_json_cite_nodes": 4555,
+  "site_json_cite_errors": 0,
+  "site_json_xref_unresolved": 0,
+  "site_json_anywidgets": {
+   "authorship-explorer": 1,
+   "evidence-explorer": 1,
+   "figure-lightbox": 13
+  },
+  "site_json_evidence_payload": {
+   "sections": 12,
+   "findings": 3296,
+   "conflicts": 991,
+   "figure_data": 273
+  },
+  "warning_detail": "12 x 'myst.yml contributors.N extra key ignored / no given name' (authorship-plugin metadata in content/authors.yml; benign)"
+ },
+ "per_file_results": {
+  "00_frontmatter.md": {
+   "figures": 0,
+   "dropdowns": 0,
+   "figure_code_dropdowns": 0,
+   "cite_keys": 0
+  },
+  "01_introduction.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "figure_code_dropdowns": 3,
+   "cite_keys": 158
+  },
+  "02_datasets_evaluation.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "figure_code_dropdowns": 3,
+   "cite_keys": 432
+  },
+  "03_input_representations.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "figure_code_dropdowns": 3,
+   "cite_keys": 428
+  },
+  "04_architectures.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "figure_code_dropdowns": 3,
+   "cite_keys": 363
+  },
+  "05_foundation_models.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "figure_code_dropdowns": 3,
+   "cite_keys": 456
+  },
+  "06_clinical_applications.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "figure_code_dropdowns": 3,
+   "cite_keys": 440
+  },
+  "07_brain_computer_interfaces.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "figure_code_dropdowns": 3,
+   "cite_keys": 358
+  },
+  "08_cognitive_affective.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "figure_code_dropdowns": 3,
+   "cite_keys": 468
+  },
+  "09_transfer_generalisation.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "figure_code_dropdowns": 3,
+   "cite_keys": 525
+  },
+  "10_interpretability.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "figure_code_dropdowns": 3,
+   "cite_keys": 332
+  },
+  "11_reproducibility.md": {
+   "figures": 4,
+   "dropdowns": 4,
+   "figure_code_dropdowns": 4,
+   "cite_keys": 362
+  },
+  "12_conclusion.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "figure_code_dropdowns": 3,
+   "cite_keys": 224
+  },
+  "Methods.md": {
+   "figures": 1,
+   "dropdowns": 1,
+   "figure_code_dropdowns": 1,
+   "cite_keys": 9
+  },
+  "evidence_database.md": {
+   "figures": 0,
+   "dropdowns": 0,
+   "figure_code_dropdowns": 0,
+   "cite_keys": 0
+  },
+  "provenance.md": {
+   "figures": 0,
+   "dropdowns": 0,
+   "figure_code_dropdowns": 0,
+   "cite_keys": 0
+  }
+ },
+ "structural_results": {
+  "NO_LABEL_DIRECTIVE": "pass",
+  "NO_DUPLICATE_NAME": "pass",
+  "NO_ICON_COLOR": "pass",
+  "FIGURE_DROPDOWN_MATCH": "pass",
+  "FIGURE_HAS_IMAGE_PATH": "pass",
+  "NO_PROCESS_LANGUAGE": "pass",
+  "NO_WRITER_SCRATCHPAD": "pass",
+  "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+  "DIRECTIVE_WHITELIST_VIOLATION": "n/a",
+  "DIRECTIVE_WHITELIST_VIOLATION_reason": "skill scopes this check to 7V/19V. For the record: directive counts {'authorship-explorer': 1, 'admonition': 71, 'margin': 70, 'figure': 38, 'dropdown': 38, 'table': 2, 'evidence-explorer': 1}; colon-fenced contents/toctree/include/tableofcontents: []; backtick include (Methods review-request block, required by check 23): ['content/Methods.md:247']",
+  "CITE_KEYS_EXIST": "pass",
+  "UNRESOLVED_CITE_KEYS": 0,
+  "BROKEN_FIGURE_REFS": 0,
+  "NO_BARE_AUTHOR_NAMES": "pass",
+  "NO_BARE_AUTHOR_NAMES_note": "3 pattern hits, all exempt: 00_frontmatter.md:2 and :6 are the user-fixed review title ('Since Roy et al. (2019)'); 02_datasets_evaluation.md:343 is a verbatim quoted source sentence inside a Provenance margin note followed by {cite:p}`Dan2025quantifying`",
+  "TOC_MATCHES_FILES": "pass",
+  "BIBLIOGRAPHY_PATH_MATCHES_MYSTYML": "pass",
+  "BIB_CITE_KEYS_RESOLVE": "pass",
+  "BIB_CITE_KEYS_RESOLVE_note": "fallback not required (real myst build executed); run anyway as supplementary: 3 sub-checks pass (bib 1981 entries/884,869 B; 0 unresolved of 1787 cited keys; latex/manuscript.tex absent from repo, Phase 14 tex artifact checked separately)",
+  "EVIDENCE_JSONS_EXIST": "pass",
+  "EVIDENCE_FINDINGS_ARE_OBJECTS": "pass",
+  "EVIDENCE_PACKAGES_POPULATED": "pass",
+  "FIGURE_NOTEBOOK_MATCH": "pass",
+  "FIGURE_NOTEBOOK_SELF_CONTAINED": "pass",
+  "AUTHORS_YML_EXISTS": "pass",
+  "AUTHOR_IDENTITY_NOT_PLACEHOLDER": "pass",
+  "ALL_PLUGINS_LISTED": "pass",
+  "HEADING_STYLE_CONSISTENT": "pass",
+  "METHODS_LEDGER_FRESH": "n/a",
+  "METHODS_LEDGER_FRESH_reason": "skill scopes this check to Phase 20V only (Methods is the Phase 13 snapshot; Methods.md:380 'Phases complete at snapshot time: 1 to 12' must be refreshed in Phase 20a)",
+  "PLUGIN_PAYLOAD_MATCHES_SOURCE": "pass",
+  "DATA_PLUGIN_NEGATIVE_TEST": "pass",
+  "PLUGIN_DIRECTIVES_INVOKED": "pass",
+  "REVIEW_REQUEST_CAPTURED": "pass",
+  "FIGURE_WIDTH_DECLARED": "pass",
+  "EVIDENCE_PARAMETERS_HONORED": "pass_with_user_signoff",
+  "EVIDENCE_PARAMETERS_HONORED_note": "Coordinator ruling applied. min_papers_per_cluster=150: sections 01-11 unique DOIs 01=261, 02=293, 03=228, 04=226, 05=227, 06=233, 07=234, 08=234, 09=234, 10=195, 11=219; section 12 (synthesis section, floor 45) = 46. total_bibliography_target=1000: 2024 unique DOIs across evidence packages, 1981 bib entries. saturation_criterion '<2% new unique in last 100': per-cluster saturation_log.json artifacts exist; criterion fired only in cluster_10, clusters 01-09/11 exited on the sanity cap (>=200 papers each) -> documented exit SATURATION_LOGGED accepted by user sign-off in Phase 2 gate 6e598c70 (ledger phase_2 status complete_with_user_signoff). Only shortfalls are those covered by the ruling.",
+  "MYSTMD_INSTALLED": "pass",
+  "BUILD_PASSES": "pass",
+  "ZERO_CITATION_ERRORS": "pass",
+  "ZERO_IMAGE_ERRORS": "pass",
+  "ZERO_XREF_NOT_FOUND": "pass",
+  "ZERO_UNKNOWN_DIRECTIVE": "pass",
+  "BUILD_PASSES_note": "content stage reported 'Built 16 pages for project'; 0 ⛔ lines; the single error line 'A system error occurred: uv_interface_addresses returned Unknown system error 1' is the sandbox site-server stage after content -> environmental per coordinator ruling; process exit 1 attributable to that line only",
+  "MYSTMD_INSTALLED_note": "mystmd 1.13.0 bundle (conda env myst) executed under Node v22.23.5 (conda env node22); `npm install -g mystmd` not re-run because a working install exists and the build executed",
+  "FORBIDDEN_LEXICON": "pass",
+  "FORBIDDEN_LEXICON_note": "scan_prose over content/*.md, content/*.yml, myst.yml, provenance/*.md (latex/manuscript.tex not in repo; Phase 14 tex 11831b94 scanned: orchestrator 5, scaffold 2, batch 9, prediction error 1 = same source lines). 17 raw hits, all under scoped_exclusions; content/authors.yml 0 hits",
+  "NO_PROCESS_LANGUAGE_note": "5 raw hits, all in Methods.md:425-427 skills table (coordinator-ruled exclusion)"
+ },
+ "check_details": {
+  "NO_DUPLICATE_NAME": {
+   "names_total": 41,
+   "cross_file_dups": []
+  },
+  "NO_PROCESS_LANGUAGE_raw_hits": [
+   "content/Methods.md:425: 'orchestrator'",
+   "content/Methods.md:425: 'orchestrator'",
+   "content/Methods.md:426: 'orchestrator'",
+   "content/Methods.md:427: 'scaffold'",
+   "content/Methods.md:427: 'scaffold'"
+  ],
+  "CITE_KEYS_EXIST": {
+   "cited_unique": 1787,
+   "bib": {
+    "content/references.bib": {
+     "exists": true,
+     "bytes": 884869,
+     "entries": 1981,
+     "unique": 1981,
+     "dup_keys": []
+    }
+   },
+   "cite_roles": {
+    "{cite:t}": 831,
+    "{cite:p}": 3107
+   }
+  },
+  "TOC_MATCHES_FILES": {
+   "toc_entries": 16,
+   "content_md": 16
+  },
+  "BIBLIOGRAPHY_PATH_MATCHES_MYSTYML": {
+   "content/references.bib": {
+    "exists": true,
+    "bytes": 884869,
+    "entries": 1981,
+    "unique": 1981,
+    "dup_keys": []
+   }
+  },
+  "FIGURE_NOTEBOOK_MATCH": {
+   "figures": 38,
+   "notebooks_ok": 38
+  },
+  "FIGURE_NOTEBOOK_SELF_CONTAINED": {
+   "shared_style_symbols": 41,
+   "notebooks": 38
+  },
+  "AUTHOR_IDENTITY_NOT_PLACEHOLDER": {
+   "names": [
+    [
+     ".project.affiliations[0].name",
+     "Anthropic"
+    ],
+    [
+     ".project.contributors[0].name",
+     "Claude"
+    ],
+    [
+     ".project.contributors[0].first_name",
+     "Claude"
+    ],
+    [
+     ".project.contributors[1].name",
+     "Morgan Hough"
+    ],
+    [
+     ".project.contributors[1].first_name",
+     "Morgan"
+    ],
+    [
+     ".project.contributors[1].last_name",
+     "Hough"
+    ]
+   ]
+  },
+  "ALL_PLUGINS_LISTED": {
+   "local": [
+    "plugins/evidence-explorer-plugin.mjs",
+    "plugins/figure-lightbox-plugin.mjs"
+   ],
+   "declared": [
+    "https://github.com/AllenNeuralDynamics/AuthorshipExtractor/releases/latest/download/authorship-plugin.mjs",
+    "plugins/evidence-explorer-plugin.mjs",
+    "plugins/figure-lightbox-plugin.mjs"
+   ]
+  },
+  "HEADING_STYLE_CONSISTENT": {
+   "problems": 0
+  },
+  "PLUGIN_PAYLOAD_MATCHES_SOURCE": {
+   "options": {
+    "evidence-dir": "../evidence",
+    "height": "800px",
+    "sections": 12
+   },
+   "node_type": "anywidget",
+   "warnings": [],
+   "payload": {
+    "sections": 12,
+    "findings": 3296,
+    "conflicts": 991,
+    "figure_data": 273
+   },
+   "findings_all_objects": true,
+   "esm": "./evidence-explorer-widget.mjs",
+   "source": {
+    "sections": 12,
+    "findings": 3296,
+    "conflicts": 991,
+    "figure_data": 273
+   },
+   "equal": true
+  },
+  "DATA_PLUGIN_NEGATIVE_TEST": {
+   "command": "node scripts/test_evidence_explorer.mjs (Node v22)",
+   "result": "8/8 passed, exit 0",
+   "mutation_control": "plugin copy with all 4 `throw new EvidenceLoadError` replaced by early return -> 6/8, exit 1 (cases 'unmatched JSON is fatal', 'missing directory is fatal' fail): suite can fail"
+  },
+  "PLUGIN_DIRECTIVES_INVOKED": {
+   "registered": {
+    "plugins/evidence-explorer-plugin.mjs": [
+     "evidence-explorer"
+    ],
+    "plugins/figure-lightbox-plugin.mjs": [],
+    "remote AuthorshipExtractor": [
+     "authorship-explorer"
+    ]
+   },
+   "invocations": {
+    "evidence-explorer": [
+     "content/evidence_database.md"
+    ],
+    "authorship-explorer": [
+     "content/00_frontmatter.md"
+    ]
+   },
+   "role_syntax_misuse": 0,
+   "note": "'evidence-data-loader' and 'figure-lightbox-installer' are transform names, not directives"
+  },
+  "REVIEW_REQUEST_H2": {
+   "include_line": 247,
+   "enclosing_h2": "## Review Request",
+   "first_h2": "## Review Request",
+   "h2s_head": [
+    "## Review Request",
+    "## Search Strategy",
+    "## Inclusion and Exclusion Criteria",
+    "## Full-Text Retrieval",
+    "## Evidence Extraction",
+    "## Citation Verification"
+   ]
+  },
+  "REVIEW_REQUEST_txt_sha256_matches_scope": true,
+  "FIGURE_WIDTH_DECLARED": {
+   "widths": {
+    ":width: 100%": 37,
+    ":width: 85%": 1
+   },
+   "figures_missing_width": []
+  },
+  "FIGURE_NOTEBOOK_SELF_CONTAINED_note": "AST import scan: only stdlib/scientific-stack modules plus shared_style; every shared_style.<NAME> and from-import resolves to a top-level definition in figures/notebooks/shared_style.py (an initial regex pass matched the comment text 'shared_style.py' in 3 sec4 notebooks; superseded by AST)"
+ },
+ "forbidden_lexicon": {
+  "scope": "content/*.md, content/*.yml, myst.yml, provenance/*.md (scan_prose); Phase 14 tex artifact (raw)",
+  "scoped_exclusions": [
+   {
+    "file": "content/Methods.md",
+    "lines": [
+     425,
+     426,
+     427
+    ],
+    "terms": [
+     "orchestrator",
+     "scaffold"
+    ],
+    "hits": 5,
+    "ruling": "coordinator: skill filenames in the Methods skills table",
+    "note": "line 426 'orchestrator' is in the verbatim skill description cell of the comprev-reviewer-agent.md row of the same table (not a filename); treated as within the skills-table exclusion"
+   },
+   {
+    "file": "provenance/review_request.md (included into content/Methods.md:247)",
+    "lines": [
+     23,
+     25
+    ],
+    "terms": [
+     "orchestrator"
+    ],
+    "hits": 2,
+    "ruling": "coordinator: verbatim review request included in Methods"
+   },
+   {
+    "file": "content/02_datasets_evaluation.md",
+    "lines": [
+     435
+    ],
+    "terms": [
+     "prediction error"
+    ],
+    "hits": 1,
+    "ruling": "coordinator: scientific use 'age-prediction error'"
+   },
+   {
+    "file": "content/07_brain_computer_interfaces.md:459; content/09_transfer_generalisation.md:160,550,557(x2),613",
+    "terms": [
+     "batch"
+    ],
+    "hits": 6,
+    "ruling": "coordinator: scientific use 'batch normalisation'"
+   },
+   {
+    "file": "content/09_transfer_generalisation.md",
+    "lines": [
+     568,
+     571,
+     573
+    ],
+    "terms": [
+     "batch"
+    ],
+    "hits": 3,
+    "ruling": "NOT covered by the coordinator ruling list ('batch regime', 'batch size', 'test batch' in test-time adaptation)",
+    "justification": "scientific ML sense; skill #9 flags only the explicit forbidden (process) senses and these were declared under scoped_exclusions in gate_assembly 031a8649; passed on the skill's term-sense rule - coordinator acknowledgement requested"
+   }
+  ],
+  "unexcluded_hits": []
+ },
+ "evidence_parameters": {
+  "per_section_unique_doi": {
+   "01": 261,
+   "02": 293,
+   "03": 228,
+   "04": 226,
+   "05": 227,
+   "06": 233,
+   "07": 234,
+   "08": 234,
+   "09": 234,
+   "10": 195,
+   "11": 219,
+   "12": 46
+  },
+  "total_unique_doi": 2024,
+  "bib_entries": 1981
+ },
+ "phase14_quality_checklist": {
+  "all_sections_present_in_order": "pass (12 body sections, toc order = gate_scope order, H1s verbatim)",
+  "all_figure_files_present_and_referenced": "pass (38 refs, 38 PNGs, 0 orphan, 0 missing; registry sha256 = on-disk PNG for 38/38; registry data CSVs all present)",
+  "all_refs_resolve": "pass (tex: 40 \\ref targets, 0 unresolved; site JSON: 92 crossReference nodes, 0 unresolved; PDF text: 0 '??'/'[?]')",
+  "bibliography_contains_all_cited": "pass (1787 cited keys in md and tex, 0 unresolved; 1981 bib entries; main.bib in LaTeX bundle has all 1787)",
+  "every_section_>=2_figures_with_>=1_type_B": "pass (every body section has 3-4 figures, each with >=2 multi-study comparison figures by distinct cite/DOI count in figure data)",
+  "cross_study_figures_present": "pass",
+  "no_process_language": "pass (see NO_PROCESS_LANGUAGE / FORBIDDEN_LEXICON exclusions)",
+  "dropdown_embedding_mechanical": "pass (38/38 dropdown bodies equal the notebook code cells joined with '# ---'; max code line 197 <= 200; no :icon:/:color:)",
+  "myst_yml_preserved": "pass (git diff vs template commit d31b516: only toc entries added; site/extends/plugins/bibliography/exports intact)",
+  "authorship_explorer_frontmatter_only_./authors.yml": "pass (1 invocation, content/00_frontmatter.md, :authors: ./authors.yml; built widget model carries both contributors)",
+  "evidence_split_required_keys": "pass (12/12 files carry section_id, section_title, findings, argument_groups, conflicts, figure_data, unique_papers, total_findings)",
+  "phase11_abstract_in_frontmatter": "pass (## Abstract present in content/00_frontmatter.md)",
+  "latex_assertions": {
+   "thebibliography_count": 0,
+   "documentclass_count": 1,
+   "bibliography_cmd_count": 1,
+   "microtype_expansion_false": true,
+   "abbrvnat": true,
+   "natbib_round_authoryear": true,
+   "tex_cite_keys": 1787,
+   "tex_cite_unresolved": [],
+   "ref_unresolved": [],
+   "n_refs": 40,
+   "n_includegraphics": 38,
+   "bare_figure_without_placement": 0,
+   "packages_missing": [],
+   "section_count": 15,
+   "forbidden_lexicon_tex": [
+    [
+     "scaffold",
+     2
+    ],
+    [
+     "orchestrator",
+     5
+    ],
+    [
+     "batch",
+     9
+    ],
+    [
+     "prediction error",
+     1
+    ]
+   ],
+   "graphics_resolve_in_latex_bundle": true,
+   "graphics_identical_to_repo_pngs": 38,
+   "tex_matches_bundle": true
+  },
+  "prerequisite_gates_present": "pass (ledger phases 1-13 complete/complete_with_user_signoff; all 13 gate artifacts resolve; 13 gate copies in provenance/gates)",
+  "pdf": {
+   "pages": 377,
+   "embedded_images": 38,
+   "figure_captions": 38,
+   "unresolved_markers": 0
+  }
+ },
+ "failures": [],
+ "advisories": [
+  "FORBIDDEN_LEXICON: content/09_transfer_generalisation.md:568 ('batch regime'), :571 ('batch size'), :573 ('test batch') are outside the coordinator's enumerated exclusions; passed as scientific (test-time adaptation) senses per skill #9 and the assembler's declared exclusion - coordinator acknowledgement requested",
+  "PDF (377 pp) lacks the 70 margin notes, the abstract/AI-disclosure front matter and the author line (MyST tex export/jtex template limits) - advisory per coordinator ruling",
+  "HTML static output not produced (site-server stage blocked by sandbox); rendered-widget presence verified instead in _build/site/content JSON (authorship 1, evidence-explorer 1 with full 12/3296/991/273 payload, lightbox 13). Rendered-HTML anywidget marker to be re-checked at 19V/21",
+  "Repository provenance/phase_ledger.json snapshot shows phase_14 'in_progress' (ledger artifact 34f6f175 says complete_pending_14V); Methods.md:380 'Phases complete at snapshot time: 1 to 12' - both expected at 14V, must be refreshed in Phase 20a (METHODS_LEDGER_FRESH at 20V)",
+  "Repo working tree: detached HEAD at template commit d31b516 with uncommitted assembly changes (expected before Phase 20 branch push); figures/notebooks/__pycache__/shared_style.cpython-311.pyc present but gitignored",
+  "Notebooks not re-executed by this validator (not a 14V check); reproducibility evidence = assembler re-execution 38/38 and registry sha256 matching on-disk PNGs 38/38"
+ ]
+}

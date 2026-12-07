@@ -1,0 +1,1028 @@
+{
+ "artifact": "gate_evidence_curated_5V.json",
+ "round": 4,
+ "phase": 5,
+ "phase_name": "Evidence Curation \u2014 independent validation (5V)",
+ "agent": "DATAML validator",
+ "pipeline_version": "30",
+ "skill": "comprev-curation-validator (v93cecab3)",
+ "written_utc": "2026-12-04T21:58:08Z",
+ "gate": "pass",
+ "sections_checked": 12,
+ "inputs": {
+  "section_packages": {
+   "section_01": "bc01a826-4f89-484e-8759-92c9449a9d0a",
+   "section_02": "e830f3ee-4a2b-4599-9b9d-613e2784eb5a",
+   "section_03": "8252910c-2266-4f1b-bb4a-7c5726ab8701",
+   "section_04": "2018537b-da76-40fd-bf9b-9ef09e4e9fde",
+   "section_05": "4ca0f739-aa15-4808-adb5-9e930d9220c6",
+   "section_06": "fd6f6be3-5e6c-4b20-a47b-bbd457aa7641",
+   "section_07": "0da9c2d8-4da9-4b4e-9cf3-264feb66df78",
+   "section_08": "7f91c242-5cad-48cc-b23e-a374aa1f7286",
+   "section_09": "4e8c59ea-c5e4-4726-ae47-4acb3fc50033",
+   "section_10": "51b9f8fe-3173-4949-b623-acfb804c28fd",
+   "section_11": "c2ef63e3-fb33-40d5-ad2b-9b8ef12dd7fa",
+   "section_12": "12b01cb5-b98d-4b71-bd8d-2814103baaf0"
+  },
+  "actor_gate_rev6": "f496bee1/v31b3bdc0 (context only)",
+  "figure_csvs": {
+   "sec2": "v13dbddd8_figure_data_sec2-split-protocol-prevalence.csv",
+   "sec3": "v991c84a4_figure_data_sec3-preprocessing-reporting-then-now.csv",
+   "sec4": "ve32a2878_figure_data_sec4-architecture-mix-then-now.csv",
+   "sec10": "v5a6c04e5_figure_data_sec10-model-inspection-then-now.csv",
+   "sec11rel": "v2352e846_figure_data_sec11-release-reporting-rates-then-now.csv",
+   "sec11fm": "vc11a4da4_figure_data_sec11-fm-checklist-field-audit.csv"
+  }
+ },
+ "per_section_results": {
+  "section_01": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 27,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 557,
+    "full_here": 265,
+    "pointer_here": 285,
+    "coverage": 0.9874
+   },
+   "conflicts_held": 146
+  },
+  "section_02": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 32,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 304,
+    "full_here": 293,
+    "pointer_here": 11,
+    "coverage": 1.0
+   },
+   "conflicts_held": 92
+  },
+  "section_03": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 31,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 303,
+    "full_here": 298,
+    "pointer_here": 5,
+    "coverage": 1.0
+   },
+   "conflicts_held": 67
+  },
+  "section_04": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 24,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 239,
+    "full_here": 226,
+    "pointer_here": 13,
+    "coverage": 1.0
+   },
+   "conflicts_held": 76
+  },
+  "section_05": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 25,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 241,
+    "full_here": 229,
+    "pointer_here": 12,
+    "coverage": 1.0
+   },
+   "conflicts_held": 92
+  },
+  "section_06": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 25,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 238,
+    "full_here": 233,
+    "pointer_here": 5,
+    "coverage": 1.0
+   },
+   "conflicts_held": 70
+  },
+  "section_07": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 25,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 239,
+    "full_here": 235,
+    "pointer_here": 4,
+    "coverage": 1.0
+   },
+   "conflicts_held": 54
+  },
+  "section_08": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 25,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 236,
+    "full_here": 234,
+    "pointer_here": 2,
+    "coverage": 1.0
+   },
+   "conflicts_held": 56
+  },
+  "section_09": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 24,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 239,
+    "full_here": 234,
+    "pointer_here": 5,
+    "coverage": 1.0
+   },
+   "conflicts_held": 61
+  },
+  "section_10": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 20,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 197,
+    "full_here": 195,
+    "pointer_here": 2,
+    "coverage": 1.0
+   },
+   "conflicts_held": 37
+  },
+  "section_11": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 76,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 851,
+    "full_here": 752,
+    "pointer_here": 99,
+    "coverage": 1.0
+   },
+   "conflicts_held": 98
+  },
+  "section_12": {
+   "preflight_shape": {
+    "result": "pass"
+   },
+   "TRACEABLE": {
+    "result": "pass"
+   },
+   "NO_INTRA_SECTION_DUPLICATES": {
+    "result": "pass"
+   },
+   "CROSS_SECTION_DIFFERENTIATION": {
+    "result": "pass"
+   },
+   "CITE_KEY_ASSIGNED": {
+    "result": "pass"
+   },
+   "HAS_DOI": {
+    "result": "pass"
+   },
+   "TEXT_ACCESS_VALID": {
+    "result": "pass"
+   },
+   "FINDINGS_ARE_OBJECTS": {
+    "result": "pass"
+   },
+   "KEYS": {
+    "result": "pass"
+   },
+   "ZERO_LOSS_attribution": {
+    "result": "pass"
+   },
+   "POINTER_INTEGRITY": {
+    "result": "pass"
+   },
+   "QUARANTINE": {
+    "result": "pass"
+   },
+   "SHARED_KEY_SOURCE_UNION": {
+    "result": "pass"
+   },
+   "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+    "result": "pass"
+   },
+   "FIELD_FIDELITY": {
+    "result": "pass",
+    "seed": 20261204,
+    "sample": 12,
+    "mismatches": 0
+   },
+   "ANTI_COMPRESSION": {
+    "result": "pass",
+    "source": 1167,
+    "full_here": 105,
+    "pointer_here": 1052,
+    "coverage": 0.9914
+   },
+   "conflicts_held": 142
+  }
+ },
+ "aggregate_results": {
+  "ANTI_COMPRESSION": {
+   "result": "pass",
+   "min_section_coverage": 0.9874
+  },
+  "ZERO_LOSS": {
+   "result": "pass",
+   "target": 3403,
+   "missing": 0,
+   "multi": 0,
+   "heldQ": [],
+   "coordinator_exclusions": [
+    "cluster_04#66",
+    "cluster_11#182"
+   ]
+  },
+  "ALL_CONFLICTS_ASSIGNED": {
+   "result": "pass",
+   "phase2": 252,
+   "rule2_excluded": 14,
+   "unassigned": 0,
+   "content_mismatch": 0
+  },
+  "POINTER_INTEGRITY": {
+   "result": "pass",
+   "pointers": 1535,
+   "problems": 0
+  },
+  "QUARANTINE": {
+   "result": "pass",
+   "conflict_sides_on_quarantined_dois": 24,
+   "non_exempt": 0,
+   "figure_rows": 9373,
+   "rows_on_quarantined_dois": 14,
+   "non_exempt_rows": 0,
+   "id_mentions_outside_exclusions": 0,
+   "thms": "dropped",
+   "review_level": {
+    "rows_counted": 0,
+    "review_level_strings_in_figure_values": 0,
+    "A5_rows_removed": {
+     "section_03": 22,
+     "section_04": 20,
+     "all_removed_dois_review_marked": true,
+     "recomputed_counts_match_rows": true
+    }
+   },
+   "figure_csvs_vs_packages": {
+    "sec2": {
+     "section": "02",
+     "rows_csv": 27,
+     "rows_pkg": 27,
+     "mismatching_cells": {},
+     "quarantined_doi_rows": null,
+     "review_level_cells": 0
+    },
+    "sec3": {
+     "section": "03",
+     "rows_csv": 1920,
+     "rows_pkg": 1920,
+     "mismatching_cells": {
+      "n": 1912
+     },
+     "quarantined_doi_rows": 0,
+     "review_level_cells": 0
+    },
+    "sec4": {
+     "section": "04",
+     "rows_csv": 1922,
+     "rows_pkg": 1922,
+     "mismatching_cells": {
+      "n": 1912
+     },
+     "quarantined_doi_rows": 0,
+     "review_level_cells": 0
+    },
+    "sec10": {
+     "section": "10",
+     "rows_csv": 7,
+     "rows_pkg": 7,
+     "mismatching_cells": {
+      "category": 1
+     },
+     "quarantined_doi_rows": null,
+     "review_level_cells": 0
+    },
+    "sec11rel": {
+     "section": "11",
+     "rows_csv": 18,
+     "rows_pkg": 18,
+     "mismatching_cells": {},
+     "quarantined_doi_rows": null,
+     "review_level_cells": 0
+    },
+    "sec11fm": {
+     "section": "11",
+     "rows_csv": 3170,
+     "rows_pkg": 3170,
+     "mismatching_cells": {},
+     "quarantined_doi_rows": 0,
+     "review_level_cells": 0
+    }
+   },
+   "csv_note": "cell differences are NaN/empty/'None' rendering only"
+  },
+  "FIELD_FIDELITY": {
+   "result": "pass",
+   "census": {
+    "claim_original_present": 495,
+    "claim_original_identical_to_phase2": 495,
+    "effect_size_original_present": 75,
+    "effect_size_original_identical_to_phase2_effect_size": 74,
+    "effect_size_original_equal_to_phase2_own_field_with_effect_size_unchanged": [
+     "cluster_05#146"
+    ],
+    "changed_claims_without_original": 0,
+    "changed_effect_sizes_without_original": 0,
+    "R1_fixed": {
+     "cluster_05#1": true,
+     "cluster_05#19": true,
+     "cluster_05#48": true,
+     "cluster_05#77": true,
+     "cluster_05#83": true,
+     "cluster_05#92": true,
+     "cluster_05#132": true,
+     "cluster_05#134": true
+    },
+    "phase2_effect_size_original_field_preserved_as_effect_size_prior_value": true
+   }
+  },
+  "KEYS": {
+   "result": "pass"
+  },
+  "RULING_B_SECTION_12": {
+   "result": "pass",
+   "not_in_12": [],
+   "papers": 46
+  }
+ },
+ "cross_package_results": {
+  "DOI_ATTRIBUTE_COHERENCE": {
+   "result": "pass",
+   "species_conflicts": 0
+  },
+  "SHARED_KEY_SOURCE_UNION": {
+   "result": "pass",
+   "values": 9872,
+   "classes": {
+    "own": 9862,
+    "none": 6,
+    "derived": 3,
+    "sibling": 1
+   },
+   "screen_flags_parse_artefacts": [
+    "cluster_01#35 'Eighty-six'",
+    "cluster_04#238 Mamba-2",
+    "cluster_08#86 ResNet-18",
+    "cluster_08#166 Resnet-18",
+    "cluster_10#29 'Figure 3'",
+    "cluster_11#466 Covid-19"
+   ],
+   "derived_values_verified": [
+    "cluster_03#255",
+    "cluster_07#126",
+    "cluster_11#368"
+   ]
+  },
+  "CLAIM_DOES_NOT_EXCEED_SOURCE": {
+   "result": "pass",
+   "nested_partners_of_narrowed_parents_read_in_full": [
+    "cluster_11#194",
+    "cluster_05#3",
+    "cluster_06#169",
+    "cluster_06#2",
+    "cluster_01#13",
+    "cluster_01#61",
+    "cluster_02#262",
+    "cluster_11#562",
+    "cluster_11#58",
+    "cluster_02#101",
+    "cluster_11#61",
+    "cluster_09#177",
+    "cluster_11#508",
+    "cluster_01#275",
+    "cluster_11#523",
+    "cluster_06#168"
+   ],
+   "exceed": 0,
+   "swap": 0,
+   "invert": 0,
+   "claims_changed_since_round3": [
+    "cluster_11#194",
+    "cluster_05#3",
+    "cluster_06#169",
+    "cluster_06#2",
+    "cluster_01#13",
+    "cluster_01#61",
+    "cluster_11#562",
+    "cluster_11#61",
+    "cluster_09#177",
+    "cluster_11#508",
+    "cluster_01#275",
+    "cluster_11#523",
+    "cluster_06#168"
+   ],
+   "all_changed_claims_read": true,
+   "R2_resolved": [
+    "cluster_01#13",
+    "cluster_06#169",
+    "cluster_09#177",
+    "cluster_11#523"
+   ],
+   "A2_resolved": [
+    "cluster_11#194",
+    "cluster_06#2",
+    "cluster_01#61"
+   ],
+   "screens": {
+    "pattern1": [
+     "cluster_05#198",
+     "cluster_06#60"
+    ],
+    "numeric_proxy": [
+     "cluster_03#255",
+     "cluster_07#126",
+     "cluster_11#466"
+    ],
+    "low_overlap": 32,
+    "note": "all screen hits unchanged since round 3 and adjudicated in rounds 2-3"
+   },
+   "narrowed_numbers_verbatim_in_own_sentences": "all (2 flags are parse artefacts: 'Eighty-six', 'Resnet-18')",
+   "critic_review_required": 81
+  }
+ },
+ "round4_items": {
+  "1_R1_R2_A2_A5": "all resolved",
+  "2_originals_byte_identical": "pass (495 claim_original; 74 effect_size_original equal Phase 2 effect_size, cluster_05#146 carries the Phase 2 record's own field with effect_size unchanged)",
+  "3_nested_partners_read": 16,
+  "4_mechanical_rerun": "no regression",
+  "value_source_sentences": {
+   "entries": 1234,
+   "valid": 1232,
+   "provenance_label_issue": "A10"
+  }
+ },
+ "residual_items": [],
+ "advisories": [
+  {
+   "id": "A1",
+   "finding_id": "cluster_05#175",
+   "note": "'each quantisation component contributes' rests on one ablation; borderline, unchanged"
+  },
+  {
+   "id": "A3",
+   "finding_id": "cluster_05#7",
+   "note": "'held-out patients' implied, not stated"
+  },
+  {
+   "id": "A4",
+   "finding_id": "cluster_07#67",
+   "note": "sibling sentence from preprint of a Notice-of-Removal paper; finding do_not_use_as_evidence"
+  },
+  {
+   "id": "A6",
+   "note": "two scaffold-planned conflicts rule-2 excluded; prose plans need re-sourcing in Phase 6"
+  },
+  {
+   "id": "A7",
+   "note": "section_12 holds 46 papers vs documented top-up target 45"
+  },
+  {
+   "id": "A8",
+   "note": "81 critic_review_required claims carry reduced findings; Phase 8 re-sourcing"
+  },
+  {
+   "id": "A9",
+   "note": "replication_status relabel on 2560 findings (originals preserved)"
+  },
+  {
+   "id": "A10",
+   "finding_id": "cluster_05#128",
+   "note": "value_source_sentences[1],[2] (sibling cluster_05#9, arXiv 10.48550/arXiv.2510.21585) record source_doi as the finding's own NeurIPS DOI 10.52202/085713-0760 and carry no same_work_confirmation; same work by title, so sourcing holds; present since round 3 and missed by the round-3 validity rule"
+  },
+  {
+   "id": "A11",
+   "note": "For the 8 R1 findings the Phase 2 field named effect_size_original is now stored under effect_size_prior_value (value preserved, key renamed to free effect_size_original)"
+  }
+ ],
+ "independence_statement": "Validator did not produce or edit the packages. Same skill, checks and operationalisations as rounds 1-3. Same pipeline root frame as the actor (procedural independence only).",
+ "deviations": [
+  "Unchanged Phase 2 claims (about 2,900) were covered by automated screens; every hit had been read in rounds 2-3 and none changed since. CLAIM is therefore a screen-plus-read verdict, not a full read of every claim.",
+  "SHARED_KEY_SOURCE_UNION uses the regex matcher from earlier rounds plus a loose substring test; the 6 remaining flags were read and classed as parse artefacts."
+ ]
+}

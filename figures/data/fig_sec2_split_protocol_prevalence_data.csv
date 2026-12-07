@@ -1,0 +1,28 @@
+panel,era,instrument,category,plot_category,n,denominator,share
+A: 2019-2026 split-protocol class,2019-2026,"Phase 2 paper records (split_protocol_class, normalised)",not_applicable,not_applicable,90,1948,0.0462
+A: 2019-2026 split-protocol class,2019-2026,"Phase 2 paper records (split_protocol_class, normalised)",unclear,unclear,683,1948,0.3506
+A: 2019-2026 split-protocol class,2019-2026,"Phase 2 paper records (split_protocol_class, normalised)",cross-subject,cross-subject,737,1948,0.3783
+A: 2019-2026 split-protocol class,2019-2026,"Phase 2 paper records (split_protocol_class, normalised)",within-subject,within-subject,274,1948,0.1407
+A: 2019-2026 split-protocol class,2019-2026,"Phase 2 paper records (split_protocol_class, normalised)",pooled,pooled,92,1948,0.0472
+A: 2019-2026 split-protocol class,2019-2026,"Phase 2 paper records (split_protocol_class, normalised)",multiple,multiple,72,1948,0.037
+B: 2010-2018 Intra/Inter subject,2010-2018,"dl-eeg-review Intra/Inter subject (training-population coding, not test disjointness)",Intra,Intra,40,156,0.2564
+B: 2010-2018 Intra/Inter subject,2010-2018,"dl-eeg-review Intra/Inter subject (training-population coding, not test disjointness)",Inter,Inter,97,156,0.6218
+B: 2010-2018 Intra/Inter subject,2010-2018,"dl-eeg-review Intra/Inter subject (training-population coding, not test disjointness)",Both,Both,13,156,0.0833
+B: 2010-2018 Intra/Inter subject,2010-2018,"dl-eeg-review Intra/Inter subject (training-population coding, not test disjointness)",N/M,N/M,6,156,0.0385
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Leave-One-Session-Out,Leave-One-Session-Out,3,156,0.0192
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),No,No,65,156,0.4167
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Train-Valid-Test,Train-Valid-Test,15,156,0.0962
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),k-fold,k-fold,40,156,0.2564
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Holdout,Holdout,2,156,0.0128
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),k-fold; Holdout,multiple (multi-label),1,156,0.0064
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Leave-One-Subject-Out,Leave-One-Subject-Out,16,156,0.1026
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),k-fold; Leave-One-Subject-Out,multiple (multi-label),1,156,0.0064
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Leave-N-Subjects-Out,Leave-N-Subjects-Out,2,156,0.0128
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Leave-One-Session-Out; Leave-One-Subject-Out,multiple (multi-label),1,156,0.0064
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Leave-One-Sample-Out,Leave-One-Sample-Out,2,156,0.0128
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Yes (no detail),Yes (no detail),2,156,0.0128
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),k-fold; Leave-N-Subjects-Out,multiple (multi-label),1,156,0.0064
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Leave-N-Samples-Out,Leave-N-Samples-Out,2,156,0.0128
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Leave-One-Subject-Out; Leave-N-Samples-Out,multiple (multi-label),1,156,0.0064
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Leave-One-Sample-Out; Leave-One-Subject-Out,multiple (multi-label),1,156,0.0064
+C: 2010-2018 cross-validation scheme,2010-2018,dl-eeg-review Cross validation (clean),Leave-One-Subject-Out; Leave-One-Session-Out,multiple (multi-label),1,156,0.0064

@@ -1,0 +1,96 @@
+table,corpus,year,n_papers,coding_instrument,venue_bucket
+publications_per_year,forward_2019_2026_all_retrieved,2013.0,1,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_all_retrieved,2019.0,30,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_all_retrieved,2020.0,129,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_all_retrieved,2021.0,212,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_all_retrieved,2022.0,202,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_all_retrieved,2023.0,234,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_all_retrieved,2024.0,222,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_all_retrieved,2025.0,373,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_all_retrieved,2026.0,534,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_all_retrieved,,1,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_screened_include,2019.0,23,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_screened_include,2020.0,112,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_screened_include,2021.0,180,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_screened_include,2022.0,175,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_screened_include,2023.0,185,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_screened_include,2024.0,180,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_screened_include,2025.0,321,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_screened_include,2026.0,470,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,forward_2019_2026_screened_include,,1,OpenAlex venue bucket rule (anchor_bibliometrics),
+publications_per_year,baseline_2010_2018_dleeg_corpus,2010.0,4,dl-eeg-review human coding,
+publications_per_year,baseline_2010_2018_dleeg_corpus,2011.0,2,dl-eeg-review human coding,
+publications_per_year,baseline_2010_2018_dleeg_corpus,2012.0,1,dl-eeg-review human coding,
+publications_per_year,baseline_2010_2018_dleeg_corpus,2013.0,3,dl-eeg-review human coding,
+publications_per_year,baseline_2010_2018_dleeg_corpus,2014.0,7,dl-eeg-review human coding,
+publications_per_year,baseline_2010_2018_dleeg_corpus,2015.0,12,dl-eeg-review human coding,
+publications_per_year,baseline_2010_2018_dleeg_corpus,2016.0,26,dl-eeg-review human coding,
+publications_per_year,baseline_2010_2018_dleeg_corpus,2017.0,42,dl-eeg-review human coding,
+publications_per_year,baseline_2010_2018_dleeg_corpus,2018.0,55,dl-eeg-review human coding,
+publications_per_year,baseline_2010_2018_dleeg_corpus,2019.0,3,dl-eeg-review human coding,
+venue_mix_by_year,forward_2019_2026_screened_include,2019.0,19,OpenAlex venue bucket rule (anchor_bibliometrics),other
+venue_mix_by_year,forward_2019_2026_screened_include,2019.0,1,OpenAlex venue bucket rule (anchor_bibliometrics),ml_conference_NeurIPS_ICLR_ICML_AAAI
+venue_mix_by_year,forward_2019_2026_screened_include,2019.0,2,OpenAlex venue bucket rule (anchor_bibliometrics),preprint_server
+venue_mix_by_year,forward_2019_2026_screened_include,2019.0,1,OpenAlex venue bucket rule (anchor_bibliometrics),unknown_or_unindexed_venue
+venue_mix_by_year,forward_2019_2026_screened_include,2020.0,94,OpenAlex venue bucket rule (anchor_bibliometrics),other
+venue_mix_by_year,forward_2019_2026_screened_include,2020.0,3,OpenAlex venue bucket rule (anchor_bibliometrics),unknown_or_unindexed_venue
+venue_mix_by_year,forward_2019_2026_screened_include,2020.0,5,OpenAlex venue bucket rule (anchor_bibliometrics),domain_venue_TNSRE_TBME_JNE
+venue_mix_by_year,forward_2019_2026_screened_include,2020.0,10,OpenAlex venue bucket rule (anchor_bibliometrics),preprint_server
+venue_mix_by_year,forward_2019_2026_screened_include,2021.0,159,OpenAlex venue bucket rule (anchor_bibliometrics),other
+venue_mix_by_year,forward_2019_2026_screened_include,2021.0,14,OpenAlex venue bucket rule (anchor_bibliometrics),domain_venue_TNSRE_TBME_JNE
+venue_mix_by_year,forward_2019_2026_screened_include,2021.0,1,OpenAlex venue bucket rule (anchor_bibliometrics),ml_conference_NeurIPS_ICLR_ICML_AAAI
+venue_mix_by_year,forward_2019_2026_screened_include,2021.0,5,OpenAlex venue bucket rule (anchor_bibliometrics),preprint_server
+venue_mix_by_year,forward_2019_2026_screened_include,2021.0,1,OpenAlex venue bucket rule (anchor_bibliometrics),unknown_or_unindexed_venue
+venue_mix_by_year,forward_2019_2026_screened_include,2022.0,149,OpenAlex venue bucket rule (anchor_bibliometrics),other
+venue_mix_by_year,forward_2019_2026_screened_include,2022.0,21,OpenAlex venue bucket rule (anchor_bibliometrics),domain_venue_TNSRE_TBME_JNE
+venue_mix_by_year,forward_2019_2026_screened_include,2022.0,2,OpenAlex venue bucket rule (anchor_bibliometrics),ml_conference_NeurIPS_ICLR_ICML_AAAI
+venue_mix_by_year,forward_2019_2026_screened_include,2022.0,3,OpenAlex venue bucket rule (anchor_bibliometrics),preprint_server
+venue_mix_by_year,forward_2019_2026_screened_include,2023.0,165,OpenAlex venue bucket rule (anchor_bibliometrics),other
+venue_mix_by_year,forward_2019_2026_screened_include,2023.0,11,OpenAlex venue bucket rule (anchor_bibliometrics),domain_venue_TNSRE_TBME_JNE
+venue_mix_by_year,forward_2019_2026_screened_include,2023.0,1,OpenAlex venue bucket rule (anchor_bibliometrics),ml_conference_NeurIPS_ICLR_ICML_AAAI
+venue_mix_by_year,forward_2019_2026_screened_include,2023.0,8,OpenAlex venue bucket rule (anchor_bibliometrics),preprint_server
+venue_mix_by_year,forward_2019_2026_screened_include,2024.0,1,OpenAlex venue bucket rule (anchor_bibliometrics),ml_conference_NeurIPS_ICLR_ICML_AAAI
+venue_mix_by_year,forward_2019_2026_screened_include,2024.0,151,OpenAlex venue bucket rule (anchor_bibliometrics),other
+venue_mix_by_year,forward_2019_2026_screened_include,2024.0,12,OpenAlex venue bucket rule (anchor_bibliometrics),domain_venue_TNSRE_TBME_JNE
+venue_mix_by_year,forward_2019_2026_screened_include,2024.0,2,OpenAlex venue bucket rule (anchor_bibliometrics),unknown_or_unindexed_venue
+venue_mix_by_year,forward_2019_2026_screened_include,2024.0,14,OpenAlex venue bucket rule (anchor_bibliometrics),preprint_server
+venue_mix_by_year,forward_2019_2026_screened_include,2025.0,276,OpenAlex venue bucket rule (anchor_bibliometrics),other
+venue_mix_by_year,forward_2019_2026_screened_include,2025.0,11,OpenAlex venue bucket rule (anchor_bibliometrics),domain_venue_TNSRE_TBME_JNE
+venue_mix_by_year,forward_2019_2026_screened_include,2025.0,30,OpenAlex venue bucket rule (anchor_bibliometrics),preprint_server
+venue_mix_by_year,forward_2019_2026_screened_include,2025.0,3,OpenAlex venue bucket rule (anchor_bibliometrics),ml_conference_NeurIPS_ICLR_ICML_AAAI
+venue_mix_by_year,forward_2019_2026_screened_include,2025.0,1,OpenAlex venue bucket rule (anchor_bibliometrics),unknown_or_unindexed_venue
+venue_mix_by_year,forward_2019_2026_screened_include,2026.0,8,OpenAlex venue bucket rule (anchor_bibliometrics),domain_venue_TNSRE_TBME_JNE
+venue_mix_by_year,forward_2019_2026_screened_include,2026.0,382,OpenAlex venue bucket rule (anchor_bibliometrics),other
+venue_mix_by_year,forward_2019_2026_screened_include,2026.0,1,OpenAlex venue bucket rule (anchor_bibliometrics),ml_conference_NeurIPS_ICLR_ICML_AAAI
+venue_mix_by_year,forward_2019_2026_screened_include,2026.0,68,OpenAlex venue bucket rule (anchor_bibliometrics),preprint_server
+venue_mix_by_year,forward_2019_2026_screened_include,2026.0,11,OpenAlex venue bucket rule (anchor_bibliometrics),unknown_or_unindexed_venue
+venue_mix_by_year,forward_2019_2026_screened_include,,1,OpenAlex venue bucket rule (anchor_bibliometrics),other
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2010.0,4,dl-eeg-review human coding,other
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2011.0,1,dl-eeg-review human coding,other
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2011.0,1,dl-eeg-review human coding,domain_venue_TNSRE_TBME_JNE
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2012.0,1,dl-eeg-review human coding,other
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2013.0,2,dl-eeg-review human coding,other
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2013.0,1,dl-eeg-review human coding,preprint_server
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2014.0,5,dl-eeg-review human coding,other
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2014.0,1,dl-eeg-review human coding,preprint_server
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2014.0,1,dl-eeg-review human coding,ml_conference_NeurIPS_ICLR_ICML_AAAI
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2015.0,8,dl-eeg-review human coding,other
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2015.0,1,dl-eeg-review human coding,unknown_or_unindexed_venue
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2015.0,3,dl-eeg-review human coding,preprint_server
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2016.0,19,dl-eeg-review human coding,other
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2016.0,6,dl-eeg-review human coding,preprint_server
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2016.0,1,dl-eeg-review human coding,domain_venue_TNSRE_TBME_JNE
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2017.0,34,dl-eeg-review human coding,other
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2017.0,2,dl-eeg-review human coding,domain_venue_TNSRE_TBME_JNE
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2017.0,6,dl-eeg-review human coding,preprint_server
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2018.0,5,dl-eeg-review human coding,domain_venue_TNSRE_TBME_JNE
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2018.0,37,dl-eeg-review human coding,other
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2018.0,12,dl-eeg-review human coding,preprint_server
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2018.0,1,dl-eeg-review human coding,ml_conference_NeurIPS_ICLR_ICML_AAAI
+venue_mix_by_year,baseline_2010_2018_dleeg_corpus,2019.0,3,dl-eeg-review human coding,other
+baseline_type_of_paper,baseline_2010_2018_dleeg_data_items,,61,dl-eeg-review human coding,Conference
+baseline_type_of_paper,baseline_2010_2018_dleeg_data_items,,51,dl-eeg-review human coding,Journal
+baseline_type_of_paper,baseline_2010_2018_dleeg_data_items,,43,dl-eeg-review human coding,Preprint
+baseline_type_of_paper,baseline_2010_2018_dleeg_data_items,,1,dl-eeg-review human coding,Supplement
+baseline_preprint_first,baseline_2010_2018_dleeg_data_items,,85,dl-eeg-review human coding,preprint_first=No
+baseline_preprint_first,baseline_2010_2018_dleeg_data_items,,71,dl-eeg-review human coding,preprint_first=Yes

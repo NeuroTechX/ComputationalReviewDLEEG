@@ -1,0 +1,955 @@
+{
+ "phase": 14,
+ "gate_name": "gate_assembly",
+ "actor": "DATAML (assembly self-check before 14V)",
+ "gate": "pass_with_deferred",
+ "gate_passed": true,
+ "deferred_checks": [
+  "RENDERED_HTML_ANYWIDGET_MARKER (pre-validator self-check 3): no _build/html because the site-server stage cannot run in this sandbox; evidence-explorer binding verified by direct transform invocation (PLUGIN_PAYLOAD_MATCHES_SOURCE pass). To be run at 19V/21 where HTML is produced."
+ ],
+ "inputs": {
+  "manifest": "bcf7b179 (corrected; path vbcf7b179_assembly_manifest.json)",
+  "phase_ledger": "9017e106 (corrected)",
+  "myst_toolchain_versions": "6d526b80-973b-4406-85f8-b4d437b1ba0a",
+  "spec": "ce97d0fa-b0f5-427e-add4-0367d4a2d32a",
+  "validator_skill": "315b9c3f-e11a-490b-9f6b-9b70e0bb738d",
+  "repository": "https://github.com/NeuroTechX/ComputationalReviewDLEEG @ d31b516274c64705b8e95c23ef587766fa928ea7",
+  "references_bib": "d7039993-6f61-4a8a-ac50-f5f0721f0bf9"
+ },
+ "tool_probe": {
+  "node22_node": "/home/mhough/.claude-science/conda/envs/node22/bin/node --version -> v22.23.5",
+  "myst_bundle": "conda env myst: lib/python3.12/site-packages/mystmd_py/myst.cjs (myst 1.13.0, reported by the CLI in build_html.log)",
+  "myst_env_node": "v26.13.1 (not used: crashes on template fetch, per provenance/myst_toolchain_versions.txt)",
+  "npm_install_g_mystmd": "not run: mystmd 1.13.0 already installed in conda env myst; executed under Node 22",
+  "jupyter_kernel_probe": {
+   "tcp": "RuntimeError: Kernel died before replying to kernel_info (jupyter_client: 'Unexpected error discovering local network interfaces: [Errno 1] Operation not permitted')",
+   "ipc": "zmq.error.ZMQError: Operation not permitted (addr='ipc:///tmp/jk-1')"
+  },
+  "tex": "system TeX Live 2026 binaries present but /etc/texlive is not visible in the sandbox (texmf.cnf dangling symlink, no formats); restored kpathsea config from TeX-Live/texlive-source texmf.cnf, built xelatex.fmt locally, dvipdfmx.cfg paper override, and fetched framed, enumitem, fmtcount, datetime from CTAN (ctan.math.illinois.edu, access granted). latexmk not used: xelatex, bibtex, xelatex, xelatex run manually."
+ },
+ "section_md_vids_final": {
+  "00_frontmatter.md": "cb062bb7-7e56-45a3-bc19-f21d238bfada",
+  "01_introduction.md": "cdb689c0-6098-4ac6-80be-921847632742",
+  "02_datasets_evaluation.md": "f1869d76-d474-41c0-8ca0-aedfaf64d1c6",
+  "03_input_representations.md": "6da04ed8-abda-4da6-a505-1274bca3602a",
+  "04_architectures.md": "b2685a77-202a-446f-b409-354e1ffae3aa",
+  "05_foundation_models.md": "d45e3a98-0218-4f52-adcd-c1cd7b626e59",
+  "06_clinical_applications.md": "3e49fb88-672b-4712-8339-8705b068bfee",
+  "07_brain_computer_interfaces.md": "505599de-346b-4f34-88a9-a08e3353d0c0",
+  "08_cognitive_affective.md": "a3f8e6d4-fd09-47c7-aa6d-70c11ff57cbf",
+  "09_transfer_generalisation.md": "87d5882c-1822-46f3-8b36-d17677a74fa2",
+  "10_interpretability.md": "e279d503-2ce7-4579-b843-ea88be014427",
+  "11_reproducibility.md": "c5b9e442-6135-4eb3-a1d3-72211afa7b75",
+  "12_conclusion.md": "6dccee32-d19f-4619-8a7b-3f92f63a99ff",
+  "Methods.md": "e3c937d8-7b5d-4f50-9f45-4b584eab46e9",
+  "evidence_database.md": "5e7313ac-688b-4847-ae7e-b1656a4bc9c8",
+  "provenance.md": "dc2e4862-72dc-408b-8519-aad6cd3d8cae"
+ },
+ "outputs": {
+  "repo_tar": "3cc7091b-6aa1-44a1-9858-7ab604837953",
+  "pdf": "6bdba0a6-2c0f-4c8c-a886-9dc53137e0a6",
+  "tex": "11831b94-4c3d-4c67-8e56-77ee7db0f6cd",
+  "latex_build_bundle": "a2c41677-89f1-4108-a569-96abbfeb54ec",
+  "build_logs": "d671b5ba-f499-4842-9eda-6dd161b00a3b",
+  "shared_style_merge_log_md": "69621edb-57b3-4798-a621-838ef1037efa",
+  "shared_style_merge_log_json": "6b1bc87b-e594-4cae-8b58-f85b3cb0404b",
+  "figure_pixel_diff_csv": "698556df-2d54-4b98-aaec-1d02ce5955c7",
+  "shared_style_py": "cfba1744-cfb7-4e54-8590-c82af97b6bcf"
+ },
+ "build_result": {
+  "myst_errors": 0,
+  "myst_warnings": 12,
+  "html": {
+   "command": "node22 myst.cjs build --html",
+   "pages_built": 16,
+   "could_not_link_citation": 0,
+   "xref_not_found": 0,
+   "cannot_find_image": 0,
+   "unknown_directive": 0,
+   "error_lines": [
+    "A system error occurred: uv_interface_addresses returned Unknown system error 1 (Unknown system error 1)"
+   ],
+   "warning_lines": 12,
+   "exit": "1",
+   "note": "0 ⛔; content stage complete; site-server stage exits on sandbox uv_interface_addresses error (no _build/html)"
+  },
+  "site": {
+   "command": "node22 myst.cjs build --site",
+   "pages_built": 16,
+   "could_not_link_citation": 0,
+   "xref_not_found": 0,
+   "cannot_find_image": 0,
+   "unknown_directive": 0,
+   "error_lines": 0,
+   "warning_lines": 12,
+   "exit": "0"
+  },
+  "tex": {
+   "command": "node22 myst.cjs build --tex",
+   "pages_built": 16,
+   "could_not_link_citation": 0,
+   "xref_not_found": 0,
+   "cannot_find_image": 0,
+   "unknown_directive": 0,
+   "error_lines": 122,
+   "warning_lines": 25,
+   "exit": "0",
+   "unhandled_latex_conversion": {
+    "aside": 70,
+    "details": 38,
+    "anywidget": 14
+   }
+  },
+  "pdf": {
+   "engine": "xelatex + bibtex (manual sequence)",
+   "step_exits": [
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   "latex_errors": 0,
+   "undefined_citations": 0,
+   "undefined_references": 0,
+   "missing_characters": 0,
+   "overfull_hbox": 194,
+   "bibtex_warnings": [
+    "empty chapter and pages in Zhang2025mclpd"
+   ],
+   "bibtex_error_count": [],
+   "pages": [
+    "377"
+   ],
+   "pdf_bytes": 17378154,
+   "author_line": "\\author{}",
+   "preamble_edits": [
+    {
+     "from": "\\documentclass[11pt]{article}\n",
+     "to": "\\documentclass[11pt]{article}\n\\usepackage{fontspec}\n\\setmainfont{Liberation Serif}\n\\setsansfont{Liberation Sans}\n\\setmonofont{Liberation Mono}[Scale=0.85]\n\\usepackage[expansion=false]{microtype}\n",
+     "why": "Unicode-capable static fonts under xelatex; microtype per spec 8b"
+    },
+    {
+     "from": "\\usepackage{natbib}\n",
+     "to": "\\usepackage[round,authoryear]{natbib}\n\\usepackage[section]{placeins}\n\\usepackage{amsmath}\n\\usepackage{amssymb}\n\\usepackage{enumitem}\n\\usepackage{xcolor}\n",
+     "why": "spec 8b required packages"
+    },
+    {
+     "from": "\\bibliography{main.bib}",
+     "to": "\\bibliography{main}",
+     "why": "bibtex database name without extension"
+    },
+    {
+     "from": "\\begin{document}",
+     "to": "\n% glyph fallback: Liberation Serif has no U+2713/U+2717\n\\newfontfamily\\symbolfallback{DejaVu Sans}\n\\catcode`✓=\\active \\def✓{{\\symbolfallback\\char\"2713}}\n\\catcode`✗=\\active \\def✗{{\\symbolfallback\\char\"2717}}\n\n\\begin{document}",
+     "why": "glyph fallback for U+2713/U+2717"
+    },
+    {
+     "file": "main.bib (build copy only)",
+     "change": "30 x \\i{{\\X }} -> {\\X\\i}; 330 x {\\X y} -> {\\Xy}",
+     "why": "MyST tex export writes accent commands with a space; bibtex line wrapping then breaks \\bibitem labels"
+    }
+   ],
+   "spec_8b_assertions": {
+    "thebibliography": true,
+    "one_documentclass": true,
+    "one_bibliography": true,
+    "microtype": true,
+    "abbrvnat": true,
+    "bare_figure": true,
+    "cite_keys_in_bib": true,
+    "cite_keys_in_full_bib": true,
+    "graphics_resolve": true
+   }
+  }
+ },
+ "build_warning_counts": {
+  "could_not_link_citation": 0,
+  "cross_reference_target_not_found": 0,
+  "cannot_find_image": 0,
+  "unknown_directive": 0,
+  "myst_error_lines_html": 0,
+  "html_sandbox_system_error_lines": 1,
+  "myst_config_warnings": 12,
+  "tex_unhandled_conversion_errors": 122,
+  "latex_errors": 0,
+  "latex_overfull_hbox": 194,
+  "bibtex_warnings": 1
+ },
+ "per_file_results": {
+  "00_frontmatter.md": {
+   "figures": 0,
+   "dropdowns": 0,
+   "cite_keys": 0,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 0
+  },
+  "01_introduction.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "cite_keys": 91,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 196
+  },
+  "02_datasets_evaluation.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "cite_keys": 240,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 156
+  },
+  "03_input_representations.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "cite_keys": 252,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 155
+  },
+  "04_architectures.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "cite_keys": 247,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 171
+  },
+  "05_foundation_models.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "cite_keys": 242,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 133
+  },
+  "06_clinical_applications.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "cite_keys": 244,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 197
+  },
+  "07_brain_computer_interfaces.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "cite_keys": 245,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 155
+  },
+  "08_cognitive_affective.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "cite_keys": 244,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 147
+  },
+  "09_transfer_generalisation.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "cite_keys": 245,
+   "forbidden_lexicon_hits": 3,
+   "max_dropdown_code_line": 191
+  },
+  "10_interpretability.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "cite_keys": 201,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 165
+  },
+  "11_reproducibility.md": {
+   "figures": 4,
+   "dropdowns": 4,
+   "cite_keys": 235,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 187
+  },
+  "12_conclusion.md": {
+   "figures": 3,
+   "dropdowns": 3,
+   "cite_keys": 92,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 114
+  },
+  "Methods.md": {
+   "figures": 1,
+   "dropdowns": 1,
+   "cite_keys": 8,
+   "forbidden_lexicon_hits": 5,
+   "max_dropdown_code_line": 136
+  },
+  "evidence_database.md": {
+   "figures": 0,
+   "dropdowns": 0,
+   "cite_keys": 0,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 0
+  },
+  "provenance.md": {
+   "figures": 0,
+   "dropdowns": 0,
+   "cite_keys": 0,
+   "forbidden_lexicon_hits": 0,
+   "max_dropdown_code_line": 0
+  }
+ },
+ "structural_results": {
+  "NO_LABEL_DIRECTIVE": "pass",
+  "NO_DUPLICATE_NAME": "pass",
+  "NO_ICON_COLOR": "pass",
+  "FIGURE_DROPDOWN_MATCH": "pass",
+  "FIGURE_HAS_IMAGE_PATH": "pass",
+  "NO_PROCESS_LANGUAGE": "pass",
+  "NO_WRITER_SCRATCHPAD": "pass",
+  "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+  "DIRECTIVE_WHITELIST_VIOLATION": "n/a",
+  "DIRECTIVE_WHITELIST_VIOLATION_reason": "check applies at 7V and 19V only; for the record: no contents/toctree/include/tableofcontents in body sections; directives used: admonition 71, margin 70, figure 38, dropdown 38, table 2, list-table 1, authorship-explorer 1 (frontmatter), evidence-explorer 1, include 1 (Methods)",
+  "CITE_KEYS_EXIST": "pass",
+  "NO_BARE_AUTHOR_NAMES": "pass",
+  "FORBIDDEN_LEXICON": "pass",
+  "MYSTMD_INSTALLED": "pass",
+  "BUILD_PASSES": "pass",
+  "ZERO_CITATION_ERRORS": "pass",
+  "ZERO_IMAGE_ERRORS": "pass",
+  "BIB_CITE_KEYS_RESOLVE": "pass",
+  "TOC_MATCHES_FILES": "pass",
+  "BIBLIOGRAPHY_PATH_MATCHES_MYSTYML": "pass",
+  "UNRESOLVED_CITE_KEYS": 0,
+  "BROKEN_FIGURE_REFS": 0,
+  "EVIDENCE_JSONS_EXIST": "pass",
+  "EVIDENCE_FINDINGS_ARE_OBJECTS": "pass",
+  "FIGURE_NOTEBOOK_MATCH": "pass",
+  "FIGURE_NOTEBOOK_SELF_CONTAINED": "pass",
+  "AUTHORS_YML_EXISTS": "pass",
+  "AUTHOR_IDENTITY_NOT_PLACEHOLDER": "pass",
+  "ALL_PLUGINS_LISTED": "pass",
+  "HEADING_STYLE_CONSISTENT": "pass",
+  "METHODS_LEDGER_FRESH": "n/a",
+  "METHODS_LEDGER_FRESH_reason": "Phase 20V only",
+  "PLUGIN_DIRECTIVES_INVOKED": "pass",
+  "EVIDENCE_PACKAGES_POPULATED": "pass",
+  "REVIEW_REQUEST_CAPTURED": "pass",
+  "FIGURE_WIDTH_DECLARED": "pass",
+  "EVIDENCE_PARAMETERS_HONORED": "pass_with_user_signoff",
+  "PLUGIN_PAYLOAD_MATCHES_SOURCE": "pass",
+  "DATA_PLUGIN_NEGATIVE_TEST": "pass",
+  "NO_BARE_AUTHOR_NAMES_note": "remaining candidates exempt: review title (00_frontmatter.md lines 2, 6) and a verbatim quoted source sentence (02_datasets_evaluation.md line 343)",
+  "FORBIDDEN_LEXICON_note": "content/*.md hits only under declared scoped_exclusions; content/authors.yml and myst.yml raw scan 0 hits",
+  "BUILD_PASSES_note": "0 ⛔ lines in myst build output; the only error line is the sandbox site-server error after the content stage",
+  "EVIDENCE_PARAMETERS_HONORED_note": "per coordinator resolution e98112e5: Phase 2V shortfalls signed off by the user (gate 2af06db9; phase_2 complete_with_user_signoff), saturation recorded as a documented exit; per-cluster minimum applies to sections 01-11 (195-293 unique papers each); section_12 is a synthesis section (floor 45, observed 46); bibliography target 1000 met (2024 unique DOIs, 1981 entries)"
+ },
+ "forbidden_lexicon": {
+  "scope": "content/*.md (scan_prose) + raw scan of content/authors.yml and myst.yml + provenance/review_request.md",
+  "scoped_exclusions": [
+   {
+    "file": "content/Methods.md",
+    "lines": "skills table (comprev-orchestrator.md, comprev-reviewer-agent.md, comprev-scaffold.md rows)",
+    "terms": [
+     "orchestrator",
+     "scaffold"
+    ],
+    "justification": "verbatim skill filenames and descriptions from skills/manifest.json at the template commit"
+   },
+   {
+    "file": "provenance/review_request.md (included into Methods.md)",
+    "terms": [
+     "orchestrator"
+    ],
+    "count": 2,
+    "justification": "verbatim user prompt"
+   },
+   {
+    "file": "content/09_transfer_generalisation.md",
+    "lines": [
+     568,
+     571,
+     573
+    ],
+    "terms": [
+     "batch"
+    ],
+    "justification": "scientific sense (test-time adaptation 'batch regime', 'batch size', 'test batch'); declared exclusion, no coordinator ruling recorded"
+   }
+  ],
+  "unexcluded_hits": []
+ },
+ "headings_audit": {
+  "problems": 0
+ },
+ "cite_keys": {
+  "cited_unique": 1787,
+  "bib_entries": 1981,
+  "unresolved": 0
+ },
+ "figures": {
+  "section_figures": 37,
+  "methods_figure": 1,
+  "pngs_present": 38,
+  "broken_refs": 0,
+  "dropdowns_injected": 38,
+  "width_injected": 0,
+  "registry": "figures/_figure_registry.json"
+ },
+ "notebooks_reexecuted": {
+  "n": 38,
+  "ok": 38,
+  "mode": "in-process: one fresh Python subprocess per notebook, cwd figures/notebooks, matplotlib Agg; Jupyter kernels blocked (tool_probe.jupyter_kernel_probe)",
+  "fixes": [
+   {
+    "notebook": "fig_sec11_independent_rerun_vs_published",
+    "error": "cell 3: TypeError: '<=' not supported between instances of 'str' and 'int'",
+    "cause": "merged EVAL_MARKERS uses (marker, filled) tuples (majority form, 4 of 5 referencing notebooks); this notebook passed the value to marker=",
+    "fix": "import-level adaptation after the shared_style import: EVAL_MARKERS projected to marker strings; values identical to the section_11 copy (Open EEG Bench -> s)",
+    "files": [
+     "figures/notebooks/fig_sec11_independent_rerun_vs_published.ipynb",
+     "figures/notebooks/fig_sec11_independent_rerun_vs_published.py"
+    ]
+   }
+  ],
+  "path_edits": 12,
+  "line_wraps": [
+   {
+    "notebook": "fig_sec1_forward_corpus_growth_venue",
+    "cell": 2,
+    "max_len_before": 201,
+    "max_len_after": 168,
+    "ast_identical": true,
+    "py_updated": true
+   },
+   {
+    "notebook": "fig_sec6_clinical_pretraining_vs_control",
+    "cell": 2,
+    "max_len_before": 235,
+    "max_len_after": 155,
+    "ast_identical": true,
+    "py_updated": true
+   },
+   {
+    "notebook": "fig_sec7_things_eeg_within_vs_cross_subject",
+    "cell": 3,
+    "max_len_before": 201,
+    "max_len_after": 150,
+    "ast_identical": true,
+    "py_updated": true
+   },
+   {
+    "notebook": "fig_sec9_alignment_gain_by_protocol",
+    "cell": 2,
+    "max_len_before": 220,
+    "max_len_after": 175,
+    "ast_identical": true,
+    "py_updated": true
+   },
+   {
+    "notebook": "fig_sec11_independent_rerun_vs_published",
+    "cell": 3,
+    "max_len_before": 390,
+    "max_len_after": 164,
+    "ast_identical": true,
+    "py_updated": true
+   }
+  ]
+ },
+ "pixel_diff": {
+  "threshold_changed_pixel_fraction": 0.05,
+  "flagged": [],
+  "identical": 26,
+  "max_changed_fraction": 0.02315,
+  "max_figure": "fig_sec10_model_inspection_then_now",
+  "size_changed": [
+   "fig_sec10_model_inspection_then_now"
+  ]
+ },
+ "shared_style_merge": {
+  "copies": 13,
+  "public_symbols": 38,
+  "conflict_resolutions": 8,
+  "log_artifact": "69621edb-57b3-4798-a621-838ef1037efa"
+ },
+ "evidence": {
+  "01": {
+   "vid": "396d1e0a-6f74-42da-a376-f10546c217a3",
+   "missing_keys": [],
+   "n_findings": 265,
+   "findings_all_objects": true,
+   "section_id": "section_01",
+   "title": "Introduction: from the 2019 systematic review to EEG foundation models",
+   "total_findings": 265,
+   "unique_papers": 261,
+   "n_conflicts": 146,
+   "n_fd": 39,
+   "bytes": 3106969
+  },
+  "02": {
+   "vid": "23e4d483-5317-42c7-8e47-0a688f384bf1",
+   "missing_keys": [],
+   "n_findings": 293,
+   "findings_all_objects": true,
+   "section_id": "section_02",
+   "title": "Datasets, benchmarks and evaluation practice (TUH, MOABB, Open EEG Bench, NeuroAtlas; within-subject, pooled and cross-subject splits; leakage and subject identity)",
+   "total_findings": 315,
+   "unique_papers": 293,
+   "n_conflicts": 92,
+   "n_fd": 18,
+   "bytes": 2886475
+  },
+  "03": {
+   "vid": "a2c3c3af-52f2-43ab-88ab-68d1db3982b7",
+   "missing_keys": [],
+   "n_findings": 298,
+   "findings_all_objects": true,
+   "section_id": "section_03",
+   "title": "Input representations and preprocessing (raw signals, spectrograms, channel handling)",
+   "total_findings": 303,
+   "unique_papers": 228,
+   "n_conflicts": 67,
+   "n_fd": 27,
+   "bytes": 4001758
+  },
+  "04": {
+   "vid": "0b47a82c-b477-489c-aa17-0a2bff6446d0",
+   "missing_keys": [],
+   "n_findings": 226,
+   "findings_all_objects": true,
+   "section_id": "section_04",
+   "title": "Architectures: CNNs, recurrent and hybrid models, transformers",
+   "total_findings": 238,
+   "unique_papers": 226,
+   "n_conflicts": 76,
+   "n_fd": 21,
+   "bytes": 3689097
+  },
+  "05": {
+   "vid": "bb8987ec-57ca-40f3-8c01-cdce04f04191",
+   "missing_keys": [],
+   "n_findings": 231,
+   "findings_all_objects": true,
+   "section_id": "section_05",
+   "title": "Self-supervised learning and EEG foundation models (BENDR, BIOT, LaBraM, EEGPT, CBraMod and successors)",
+   "total_findings": 246,
+   "unique_papers": 227,
+   "n_conflicts": 92,
+   "n_fd": 18,
+   "bytes": 2973526
+  },
+  "06": {
+   "vid": "5e910e72-e4fa-425e-8275-321ec0972c35",
+   "missing_keys": [],
+   "n_findings": 233,
+   "findings_all_objects": true,
+   "section_id": "section_06",
+   "title": "Clinical applications: epilepsy and seizure detection, sleep staging, pathology screening",
+   "total_findings": 243,
+   "unique_papers": 233,
+   "n_conflicts": 70,
+   "n_fd": 21,
+   "bytes": 2289604
+  },
+  "07": {
+   "vid": "7bee3b33-e440-4a2b-a919-1b7fd2e54aa0",
+   "missing_keys": [],
+   "n_findings": 234,
+   "findings_all_objects": true,
+   "section_id": "section_07",
+   "title": "Brain-computer interfaces: motor imagery, ERP/P300, SSVEP, decoding speech and vision",
+   "total_findings": 246,
+   "unique_papers": 234,
+   "n_conflicts": 54,
+   "n_fd": 23,
+   "bytes": 2221450
+  },
+  "08": {
+   "vid": "ca89632a-f7d2-4729-9090-fa24c38c902d",
+   "missing_keys": [],
+   "n_findings": 234,
+   "findings_all_objects": true,
+   "section_id": "section_08",
+   "title": "Cognitive, affective and mental-state monitoring",
+   "total_findings": 244,
+   "unique_papers": 234,
+   "n_conflicts": 56,
+   "n_fd": 11,
+   "bytes": 3467183
+  },
+  "09": {
+   "vid": "b87d35fb-5c2a-4298-a99e-8ea6ca4c5d02",
+   "missing_keys": [],
+   "n_findings": 234,
+   "findings_all_objects": true,
+   "section_id": "section_09",
+   "title": "Transfer, domain adaptation and generalisation across subjects, sessions and devices",
+   "total_findings": 236,
+   "unique_papers": 234,
+   "n_conflicts": 61,
+   "n_fd": 20,
+   "bytes": 2761577
+  },
+  "10": {
+   "vid": "b3a8b41e-81d0-4160-8643-bb3da5c1437c",
+   "missing_keys": [],
+   "n_findings": 195,
+   "findings_all_objects": true,
+   "section_id": "section_10",
+   "title": "Interpretability and neurophysiological validity",
+   "total_findings": 198,
+   "unique_papers": 195,
+   "n_conflicts": 37,
+   "n_fd": 11,
+   "bytes": 2086300
+  },
+  "11": {
+   "vid": "830a9382-58aa-4380-9e36-b4e4517669fb",
+   "missing_keys": [],
+   "n_findings": 750,
+   "findings_all_objects": true,
+   "section_id": "section_11",
+   "title": "Reproducibility and reporting: revisiting the 2019 checklist",
+   "total_findings": 757,
+   "unique_papers": 219,
+   "n_conflicts": 98,
+   "n_fd": 22,
+   "bytes": 11840485
+  },
+  "12": {
+   "vid": "045e97ef-d1dd-4920-8f64-b27cea2e412b",
+   "missing_keys": [],
+   "n_findings": 103,
+   "findings_all_objects": true,
+   "section_id": "section_12",
+   "title": "Conclusion: open problems and recommendations",
+   "total_findings": 112,
+   "unique_papers": 46,
+   "n_conflicts": 142,
+   "n_fd": 42,
+   "bytes": 2994273
+  }
+ },
+ "evidence_payload_check": {
+  "node_type": "anywidget",
+  "payload": {
+   "sections": 12,
+   "findings": 3296,
+   "conflicts": 991,
+   "figure_data": 273
+  },
+  "source": {
+   "sections": 12,
+   "findings": 3296,
+   "conflicts": 991,
+   "figure_data": 273
+  },
+  "findings_all_objects": true,
+  "warnings": [],
+  "equal": true
+ },
+ "myst_yml": {
+  "toc_entries": 16,
+  "other_fields_unchanged": true,
+  "bibliography": [
+   "content/references.bib"
+  ]
+ },
+ "bibliography_placement": {
+  "content/references.bib": {
+   "bytes": 884869,
+   "entries": 1981
+  }
+ },
+ "latex_assertions": {
+  "thebibliography": true,
+  "one_documentclass": true,
+  "one_bibliography": true,
+  "microtype": true,
+  "abbrvnat": true,
+  "bare_figure": true,
+  "cite_keys_in_bib": true,
+  "cite_keys_in_full_bib": true,
+  "graphics_resolve": true
+ },
+ "prerequisite_gates_present": {
+  "phase_1": true,
+  "phase_2": true,
+  "phase_3": true,
+  "phase_4": true,
+  "phase_5": true,
+  "phase_6": true,
+  "phase_7": true,
+  "phase_8": true,
+  "phase_9": true,
+  "phase_10": true,
+  "phase_11": true,
+  "phase_12": true,
+  "phase_13": true
+ },
+ "content_edits": [
+  {
+   "file": "01_introduction.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "02_datasets_evaluation.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "03_input_representations.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "04_architectures.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "05_foundation_models.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "06_clinical_applications.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "07_brain_computer_interfaces.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "08_cognitive_affective.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "09_transfer_generalisation.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "10_interpretability.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "11_reproducibility.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "12_conclusion.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "Methods.md",
+   "edit": "injected :::{dropdown} 📓 Figure code after each figure (notebook code cells joined per spec)"
+  },
+  {
+   "file": "content/evidence_database.md",
+   "edit": "rewritten: neutral description, :sections: 12 added"
+  },
+  {
+   "file": "content/provenance.md",
+   "edit": "rewritten: pipeline summary and 21-phase gate table from ledger 9017e106"
+  },
+  {
+   "file": "myst.yml",
+   "edit": "project.toc only (16 entries)"
+  },
+  {
+   "file": "content/provenance.md",
+   "edit": "cross-reference label corrected to sec-methods-pipeline (own text)"
+  }
+ ],
+ "blocking_items": [],
+ "advisories": [
+  "FORBIDDEN_LEXICON scientific uses in 09_transfer_generalisation.md lines 568, 571, 573: 'batch regime', 'batch size', 'test batch' (test-time adaptation sense). Not reworded; declared as scoped exclusions pending coordinator ruling.",
+  "PDF content: the LaTeX export drops 70 margin notes ('aside' nodes) and 38 code dropdowns and 14 widgets ('details'/'anywidget'), each reported by myst as '⛔ Unhandled LaTeX conversion'. Dropdowns and widgets are web-only by design; the margin-note text is absent from the PDF.",
+  "PDF front matter: \\author{} is empty because the jtex template reads doc.authors while content/authors.yml declares project.contributors; 00_frontmatter.md (abstract, AI disclosure) is not part of the tex export. Abstract placement for the PDF needs a template or frontmatter decision. Unchanged after the email fix.",
+  "Methods.md Reproducibility Statement says notebooks run 'with the evidence data in evidence/' and read a data table 'staged beside it'; in the assembled repository the notebooks read figures/data/ (and the methods notebook reads provenance/pipeline_metrics.json). Wording not changed; for the Phase 20a Methods refresh.",
+  "Methods.md says figure notebooks were executed in-process, not by Jupyter kernels; this is still true at Phase 14 (kernels blocked: see tool_probe).",
+  "Spec says the authorship-explorer goes after the abstract; 00_frontmatter.md follows the template layout (explorer before the AI disclosure and abstract). Kept as delivered by Phase 11.",
+  "HTML site-server stage: 'myst build --html' completed the content stage (16 pages) then exited 1 on the sandbox error 'uv_interface_addresses returned Unknown system error 1'; no _build/html was produced, so the class=\"anywidget\" HTML marker check could not run. 'myst build --site' exits 0. The evidence-explorer binding was verified by invoking the plugin transform directly (check 26).",
+  "LaTeX: 194 overfull hbox warnings (cosmetic); 1 bibtex warning 'empty chapter and pages in Zhang2025mclpd'.",
+  "Lines longer than 200 characters: none in injected dropdown code (max 197 after semantics-preserving wrapping of 7 lines in 5 notebooks, AST-identical). Single-line prose paragraphs and table rows exceed 200 characters by design (Markdown paragraphs); not rewrapped."
+ ],
+ "assembly_assertions": {
+  "REVIEW_REQUEST_CAPTURED": "pass",
+  "no_template_placeholders_in_review_request": "pass",
+  "section_count_12": "pass",
+  "toc_headings_verbatim": "pass",
+  "toc_headings_detail": [
+   [
+    "01_introduction.md",
+    true
+   ],
+   [
+    "02_datasets_evaluation.md",
+    true
+   ],
+   [
+    "03_input_representations.md",
+    true
+   ],
+   [
+    "04_architectures.md",
+    true
+   ],
+   [
+    "05_foundation_models.md",
+    true
+   ],
+   [
+    "06_clinical_applications.md",
+    true
+   ],
+   [
+    "07_brain_computer_interfaces.md",
+    true
+   ],
+   [
+    "08_cognitive_affective.md",
+    true
+   ],
+   [
+    "09_transfer_generalisation.md",
+    true
+   ],
+   [
+    "10_interpretability.md",
+    true
+   ],
+   [
+    "11_reproducibility.md",
+    true
+   ],
+   [
+    "12_conclusion.md",
+    true
+   ]
+  ],
+  "bibliography_entries_ge_1000": "pass (1981 entries, all keys unique)",
+  "myst_build_node_ge_22": "pass (0 ⛔; Node 22.23.5; site-server stage blocked by sandbox)"
+ },
+ "revision": {
+  "version": 3,
+  "supersedes": "44052b02-d208-4748-9cf2-1f3ef8a41ad9",
+  "trigger": "coordinator resolution log e98112e5-3866-4766-8bb1-d6a1b029c270 and updated repository 3cc7091b-6aa1-44a1-9858-7ab604837953",
+  "repository_diff_vs_v2": [
+   "content/02_datasets_evaluation.md (H1 = scope title)",
+   "content/03_input_representations.md (caption cite)",
+   "content/authors.yml (neutral descriptions; corresponding-author email added by the user)",
+   "provenance/review_request.md (H1 renamed)"
+  ],
+  "repository_after_rebuild_identical_to_3cc7091b": true,
+  "files_compared": 307
+ },
+ "self_checks_rerun": {
+  "script": "p14/selfchecks.py (in build_logs.tar.gz as logs/selfchecks.json output)",
+  "summary": {
+   "lex_md": {
+    "09_transfer_generalisation.md": [
+     [
+      568,
+      "batch"
+     ],
+     [
+      571,
+      "batch"
+     ],
+     [
+      573,
+      "batch"
+     ]
+    ],
+    "Methods.md": [
+     [
+      425,
+      "orchestrator"
+     ],
+     [
+      425,
+      "orchestrator"
+     ],
+     [
+      426,
+      "orchestrator"
+     ],
+     [
+      427,
+      "scaffold"
+     ],
+     [
+      427,
+      "scaffold"
+     ]
+    ]
+   },
+   "lex_yaml": 0,
+   "lex_prov": 2,
+   "headings": 0,
+   "scratch": 0,
+   "cite_syntax": 0,
+   "bib": {
+    "content/references.bib": {
+     "bytes": 884869,
+     "entries": 1981,
+     "unique": 1981
+    }
+   },
+   "cited": 1787,
+   "unres": 0,
+   "fig_eq_dd": true,
+   "nfig": 38,
+   "no_width": 0,
+   "icon": false,
+   "label": false,
+   "dupn": 0,
+   "gdup": 0,
+   "broken": 0,
+   "nonpng": 0,
+   "ddlong": 0,
+   "bare": 3,
+   "toc_head": 0,
+   "nsec": 12,
+   "rr": {
+    "txt_nonempty": true,
+    "md_h1": true,
+    "md_h2s": true,
+    "no_placeholders": true,
+    "gate_scope_path": true,
+    "methods_include": true
+   },
+   "ev_ok": true,
+   "plugins": {
+    "local_listed": true,
+    "evidence_explorer_invoked": [
+     "evidence_database.md"
+    ],
+    "authorship_explorer_invoked": [
+     "00_frontmatter.md"
+    ],
+    "bare_role_lines": []
+   },
+   "authors": {
+    "names": [
+     "Claude",
+     "Morgan Hough"
+    ],
+    "corresponding_with_email": [
+     "Morgan Hough"
+    ],
+    "corresponding_without_email": [],
+    "placeholder_tokens": []
+   }
+  }
+ },
+ "resolved_items": [
+  {
+   "item": "corresponding-author email",
+   "resolution": "user supplied email in authors.yml; build ⛔ gone"
+  },
+  {
+   "item": "authors.yml lexicon",
+   "resolution": "neutral descriptions; raw scan 0 hits"
+  },
+  {
+   "item": "review_request.md H1",
+   "resolution": "'# Original Review Request'; REVIEW_REQUEST_CAPTURED 5/5"
+  },
+  {
+   "item": "evidence parameters",
+   "resolution": "pass_with_user_signoff (coordinator ruling)"
+  },
+  {
+   "item": "section 02 H1 / section 03 bare name",
+   "resolution": "12/12 H1s match scope verbatim; caption now cites Roy2019deep"
+  }
+ ]
+}

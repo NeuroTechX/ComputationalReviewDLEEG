@@ -1,0 +1,16 @@
+cite_key,panel,label,arm,value,value_str,unit,derived_from,note,split_protocol_class,evaluation_protocol_class,text_access,audit_row_status
+Ugail2026quantifying,A_AUC,"MDD, logistic regression (subject level)",leaky,1.0,1.000,AUC,,,multiple,author-defined/none,fulltext,flag_only
+Ugail2026quantifying,A_AUC,"MDD, logistic regression (subject level)",strict,0.959,0.959,AUC,,,multiple,author-defined/none,fulltext,flag_only
+Aggul2026window,A_BA,"ADHD, 121 children",leaky,95.59,95.59,% balanced accuracy,,,multiple,author-defined/none,fulltext,clean
+Aggul2026window,A_BA,"ADHD, 121 children",strict,60.98,60.98,% balanced accuracy,,,multiple,author-defined/none,fulltext,clean
+Sibisanu2026high,A_BA,"EEGMAT rest vs mental arithmetic, MLP",leaky_low,63,63,% balanced accuracy,rescaled to percent from the reported fraction (0.63),leaky range over models (random epoch split),multiple,author-defined/none,fulltext,flag_only
+Sibisanu2026high,A_BA,"EEGMAT rest vs mental arithmetic, MLP",leaky_high,80,80,% balanced accuracy,rescaled to percent from the reported fraction (0.80),leaky range over models (random epoch split),multiple,author-defined/none,fulltext,flag_only
+Sibisanu2026high,A_BA,"EEGMAT rest vs mental arithmetic, MLP",strict_low,58,58,% balanced accuracy,rescaled to percent from the reported fraction (0.58),range over models (LOSO),multiple,author-defined/none,fulltext,flag_only
+Sibisanu2026high,A_BA,"EEGMAT rest vs mental arithmetic, MLP",strict_high,67,67,% balanced accuracy,rescaled to percent from the reported fraction (0.67),range over models (LOSO),multiple,author-defined/none,fulltext,flag_only
+Geethapriya2026subject,A_ACC,"ADHD, 121 children (same cohort), SVM",leaky,90.0,90.0,% accuracy,,,multiple,author-defined/none,fulltext,clean
+Geethapriya2026subject,A_ACC,"ADHD, 121 children (same cohort), SVM",strict,65.6,65.6,% accuracy,,,multiple,author-defined/none,fulltext,clean
+Duarte2026disentangling,B_delta,"Sleep-EDF staging, intra- to inter-subject",delta,3.4,3.4,pp accuracy decrease,,,multiple,author-defined/none,fulltext,clean
+Wang2024causes,B_delta,Labels constant per subject (SCPS),delta,30.66,30.66,% F1 decrease,,,multiple,author-defined/none,fulltext,clean
+Wang2024causes,B_delta,Labels vary within subject (MCPS),delta,0.9,0.90,% F1 decrease,,,multiple,author-defined/none,fulltext,clean
+Zhou2026preventing,C_stage,"Post-arrest outcome, independent test cohort",strict_isolation,0.618,0.618,sensitivity at 99% specificity,,,multiple,author-defined/none,fulltext,flag_only
+Zhou2026preventing,C_stage,"Post-arrest outcome, independent test cohort",leaky_between_stages,0.324,0.324,sensitivity at 99% specificity,,,multiple,author-defined/none,fulltext,flag_only

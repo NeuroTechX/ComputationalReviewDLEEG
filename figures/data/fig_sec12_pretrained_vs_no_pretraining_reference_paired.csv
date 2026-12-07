@@ -1,0 +1,4 @@
+cite_key,metric,pretrained_arm,pretrained_value,reference_arm,reference_value,split,label,chance
+Zare2026negative,AUROC,pretrained REVE,0.793,random-init encoder,0.701,cross-subject,Zare 2026,0.5
+Li2026corpus,accuracy (%),LaBraM,79.1,EEGNet,82.1,cross-subject (flag: random splits share subjects),Li 2026,
+Kastrati2025eeg,balanced accuracy,LaBraM (best FM),0.192,classical baselines (around),0.66,cross-subject,Kastrati et al. 2025,0.2

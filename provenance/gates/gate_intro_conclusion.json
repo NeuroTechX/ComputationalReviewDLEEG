@@ -1,0 +1,28 @@
+{
+ "phase": 11,
+ "introduction_artifact_id": "3f63a845-1179-46a0-b2f3-a673d6d71722",
+ "conclusion_artifact_id": "e5438ff8-1fd0-48f9-b318-5572abb0209f",
+ "abstract_artifact_id": "1cae8f09-8a95-4e72-b677-c712ded85217",
+ "frontmatter_artifact_id": "62872b6b-66ab-4c3d-ae99-58cb057fa78b",
+ "novel_citations": [],
+ "master_citation_count": 1787,
+ "master_citation_list": "6ce86f8b-4968-46d1-8986-3ea1b06fd52f",
+ "intro_cite_keys": 91,
+ "conclusion_cite_keys": 92,
+ "abstract_words": 387,
+ "labels_defined": [
+  "sec-intro-baseline-to-foundation-models",
+  "sec-conclusion-recommendations",
+  "fig-sec12-evaluation-ladder",
+  "fig-sec1-seven-dimension-change-map"
+ ],
+ "unresolved_refs_document_wide": [],
+ "documented_caveat_amendments": [
+  "s12 Mantegna2026pnpl caveat: author not in bibliography replaced by \"a separate 2026 report\"",
+  "s12 Li2026disciplined row removed from fig-sec12-named-protocol-results (not cited in body); caveat trimmed",
+  "s12 Sunitha2026leakage caveat de-duplicated"
+ ],
+ "frontmatter_departure": "What-the-AI/human-did as bold paragraphs instead of nested :::{warning} blocks (nested ::: fences do not render)",
+ "body_edit_during_phase11": "section_02 01197ee5 CBraMod baseline rating aligned to section 05",
+ "frontmatter_note": "coordinator replaced gendered pronouns for the human author with \"The author\""
+}

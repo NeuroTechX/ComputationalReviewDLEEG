@@ -1,0 +1,739 @@
+{
+ "phase": 20,
+ "validator": "20V",
+ "gate": "pass",
+ "gate_passed": true,
+ "deferred_checks": [
+  "METHODS_LEDGER_FRESH.sub3 (deferred_by_ruling: phrase added after Phase 21)"
+ ],
+ "target": {
+  "repo": "NeuroTechX/ComputationalReviewDLEEG",
+  "branch": "review-v1",
+  "head": "6459f5f1b510d1eb8f9634ad6f6d2596e1b34516",
+  "content_commit": "ad6558dcac2cfeef9b70fb040bbfe7cafa4d4b36",
+  "base": "d31b516274c64705b8e95c23ef587766fa928ea7",
+  "clone": "fresh anonymous git clone --branch review-v1 (v20/clone2)",
+  "remote_heads": {
+   "main": "d31b516274c64705b8e95c23ef587766fa928ea7",
+   "review-v1": "6459f5f1b510d1eb8f9634ad6f6d2596e1b34516"
+  },
+  "files_in_tree": 287,
+  "fix_commits": [
+   "cc27a78d0e402900b7bd88de74d22dcbe2ccbf56 (00_frontmatter.md, Methods.md)",
+   "6459f5f1b510d1eb8f9634ad6f6d2596e1b34516 (provenance/gates/gate_repository_push.json)"
+  ],
+  "changed_since_round1": [
+   "content/00_frontmatter.md",
+   "content/Methods.md",
+   "provenance/gates/gate_repository_push.json"
+  ]
+ },
+ "tool_probe": {
+  "which node": "/home/mhough/.claude-science/conda/envs/node22/bin/node",
+  "node --version": "v22.23.5",
+  "which npm": "/home/mhough/.claude-science/conda/envs/node22/bin/npm",
+  "npm --version": "10.9.9",
+  "myst --version": "v1.13.0",
+  "myst_invocation": "node /home/mhough/.claude-science/conda/envs/myst/lib/python3.12/site-packages/mystmd_py/myst.cjs build --html (node22 env first on PATH)",
+  "python": "3.11.18",
+  "matplotlib": "3.11.2",
+  "head_built": "6459f5f1b510d1eb8f9634ad6f6d2596e1b34516"
+ },
+ "build_result": {
+  "myst_errors": 0,
+  "myst_warnings": 12,
+  "could_not_link_citation": 0,
+  "cannot_find_image": 0,
+  "pages_built": 16,
+  "toc_entries": 16,
+  "exit_code": 1,
+  "exit_note": "content stage complete ('Built 16 pages for project'); exit 1 from site-server stage: uv_interface_addresses (sandbox, environmental)",
+  "warnings_summary": "12 x myst.yml contributors schema notes (unchanged from round 1)",
+  "authorship_tables_render": "index.json: authorship-tables directive resolved to 2 image nodes (credit-*.svg, sections-*.svg) present in _build/site/public"
+ },
+ "build_log_artifact_id": "4b216bb5-391b-4474-9fec-f35e9d572408",
+ "build_log_version_id": "31699779-44ec-4c1a-ad34-25f75817f7e6",
+ "files_match": {
+  "result": "pass",
+  "snapshot": "vafa50cc2_ComputationalReviewDLEEG_phase19.tar.gz (Phase 19 v4)",
+  "clone_files": 287,
+  "snapshot_files": 278,
+  "changed": [
+   "content/00_frontmatter.md",
+   "content/Methods.md",
+   "content/provenance.md",
+   "figures/_figure_registry.json",
+   "figures/fig_methods_pipeline.png",
+   "figures/notebooks/fig_methods_pipeline.ipynb",
+   "provenance/phase_ledger.json",
+   "provenance/pipeline_metrics.json"
+  ],
+  "only_in_clone": [
+   "provenance/gates/gate_assembly.json",
+   "provenance/gates/gate_assembly_validation.json",
+   "provenance/gates/gate_fix_application.json",
+   "provenance/gates/gate_fix_application_validation.json",
+   "provenance/gates/gate_fix_execution.json",
+   "provenance/gates/gate_fix_preparation.json",
+   "provenance/gates/gate_repository_push.json",
+   "provenance/gates/gate_triples.json",
+   "provenance/gates/gate_verification.json"
+  ],
+  "only_in_snapshot": [],
+  "registry_diff": [
+   {
+    "path": "/fig_methods_pipeline/regenerated_png_sha256",
+    "snapshot": "eb1afd8dc1c4096d4425f1503866c37c7068a0b52bf4157497a22925855bef5b",
+    "clone": "bc4ffda5cd9064ce2191d84234622eea399be01f292986b8701c238f8496dbe5"
+   }
+  ],
+  "unexpected_differences": [],
+  "round2_expected_extra": [
+   "content/00_frontmatter.md",
+   "content/Methods.md",
+   "provenance/gates/gate_repository_push.json"
+  ],
+  "diff_vs_round1_head": [
+   "content/00_frontmatter.md",
+   "content/Methods.md",
+   "provenance/gates/gate_repository_push.json"
+  ],
+  "figures_changed_vs_round1": []
+ },
+ "per_file_results": {
+  "NO_LABEL_DIRECTIVE": "pass",
+  "NO_DUPLICATE_NAME": "pass",
+  "NO_ICON_COLOR": "pass",
+  "FIGURE_DROPDOWN_MATCH": "pass",
+  "FIGURE_HAS_IMAGE_PATH": "pass",
+  "NO_PROCESS_LANGUAGE": "pass",
+  "NO_WRITER_SCRATCHPAD": "pass",
+  "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+  "DIRECTIVE_WHITELIST_VIOLATION": "n/a",
+  "CITE_KEYS_EXIST": "pass",
+  "NO_BARE_AUTHOR_NAMES": "pass",
+  "FORBIDDEN_LEXICON": "pass"
+ },
+ "structural_results": {
+  "FILES_MATCH_PHASE19_SNAPSHOT": "pass",
+  "MAIN_UNTOUCHED": "pass",
+  "CLONE_HEAD_MATCHES": "pass",
+  "PAGES_ENABLED": "not_applicable_branch_only",
+  "FIGURE_PNG_REPRODUCIBLE": "pass",
+  "FIGURE_REGISTRY_SHA_MATCH": "pass",
+  "DROPDOWN_CODE_MATCHES_NOTEBOOK": "pass",
+  "DIRECTIVE_WHITELIST_VIOLATION_reason": "skill tags 6a for Phase 7V and 19V only; informational: margin x76, table x2 (05,09) non-whitelisted directives present, unchanged from 19V-passed tree",
+  "MYSTMD_INSTALLED": "pass",
+  "BUILD_PASSES": "pass",
+  "ZERO_CITATION_ERRORS": "pass",
+  "ZERO_IMAGE_ERRORS": "pass",
+  "BIB_CITE_KEYS_RESOLVE": "pass",
+  "TOC_MATCHES_FILES": "pass",
+  "BIBLIOGRAPHY_PATH_MATCHES_MYSTYML": "pass",
+  "UNRESOLVED_CITE_KEYS": 0,
+  "BROKEN_FIGURE_REFS": 0,
+  "EVIDENCE_JSONS_EXIST": "pass",
+  "EVIDENCE_FINDINGS_ARE_OBJECTS": "pass",
+  "FIGURE_NOTEBOOK_MATCH": "pass",
+  "FIGURE_NOTEBOOK_SELF_CONTAINED": "pass",
+  "AUTHORS_YML_EXISTS": "pass",
+  "AUTHOR_IDENTITY_NOT_PLACEHOLDER": "pass",
+  "ALL_PLUGINS_LISTED": "pass",
+  "HEADING_STYLE_CONSISTENT": "pass",
+  "METHODS_LEDGER_FRESH": "pass_with_subcheck_deferred_by_ruling",
+  "PLUGIN_DIRECTIVES_INVOKED": "pass",
+  "EVIDENCE_PACKAGES_POPULATED": "pass",
+  "REVIEW_REQUEST_CAPTURED": "pass",
+  "FIGURE_WIDTH_DECLARED": "pass",
+  "EVIDENCE_PARAMETERS_HONORED": "pass_with_user_signoff",
+  "PLUGIN_PAYLOAD_MATCHES_SOURCE": "pass",
+  "DATA_PLUGIN_NEGATIVE_TEST": "pass"
+ },
+ "checks": {
+  "FILES_MATCH_PHASE19_SNAPSHOT": "pass",
+  "MAIN_UNTOUCHED": "pass",
+  "CLONE_HEAD_MATCHES": "pass",
+  "PAGES_ENABLED": "not_applicable_branch_only",
+  "FIGURE_PNG_REPRODUCIBLE": "pass",
+  "FIGURE_REGISTRY_SHA_MATCH": "pass",
+  "DROPDOWN_CODE_MATCHES_NOTEBOOK": "pass",
+  "NO_LABEL_DIRECTIVE": "pass",
+  "NO_DUPLICATE_NAME": "pass",
+  "NO_ICON_COLOR": "pass",
+  "FIGURE_DROPDOWN_MATCH": "pass",
+  "FIGURE_HAS_IMAGE_PATH": "pass",
+  "NO_PROCESS_LANGUAGE": "pass",
+  "NO_WRITER_SCRATCHPAD": "pass",
+  "CITE_DIRECTIVE_SYNTAX_CLEAN": "pass",
+  "DIRECTIVE_WHITELIST_VIOLATION": "n/a",
+  "DIRECTIVE_WHITELIST_VIOLATION_reason": "skill tags 6a for Phase 7V and 19V only; informational: margin x76, table x2 (05,09) non-whitelisted directives present, unchanged from 19V-passed tree",
+  "CITE_KEYS_EXIST": "pass",
+  "NO_BARE_AUTHOR_NAMES": "pass",
+  "FORBIDDEN_LEXICON": "pass",
+  "MYSTMD_INSTALLED": "pass",
+  "BUILD_PASSES": "pass",
+  "ZERO_CITATION_ERRORS": "pass",
+  "ZERO_IMAGE_ERRORS": "pass",
+  "BIB_CITE_KEYS_RESOLVE": "pass",
+  "TOC_MATCHES_FILES": "pass",
+  "BIBLIOGRAPHY_PATH_MATCHES_MYSTYML": "pass",
+  "UNRESOLVED_CITE_KEYS": 0,
+  "BROKEN_FIGURE_REFS": 0,
+  "EVIDENCE_JSONS_EXIST": "pass",
+  "EVIDENCE_FINDINGS_ARE_OBJECTS": "pass",
+  "FIGURE_NOTEBOOK_MATCH": "pass",
+  "FIGURE_NOTEBOOK_SELF_CONTAINED": "pass",
+  "AUTHORS_YML_EXISTS": "pass",
+  "AUTHOR_IDENTITY_NOT_PLACEHOLDER": "pass",
+  "ALL_PLUGINS_LISTED": "pass",
+  "HEADING_STYLE_CONSISTENT": "pass",
+  "METHODS_LEDGER_FRESH": "pass_with_subcheck_deferred_by_ruling",
+  "PLUGIN_DIRECTIVES_INVOKED": "pass",
+  "EVIDENCE_PACKAGES_POPULATED": "pass",
+  "REVIEW_REQUEST_CAPTURED": "pass",
+  "FIGURE_WIDTH_DECLARED": "pass",
+  "EVIDENCE_PARAMETERS_HONORED": "pass_with_user_signoff",
+  "PLUGIN_PAYLOAD_MATCHES_SOURCE": "pass",
+  "DATA_PLUGIN_NEGATIVE_TEST": "pass"
+ },
+ "check_details": {
+  "FIGURE_DROPDOWN_MATCH": {
+   "00_frontmatter.md": {
+    "figures": 0,
+    "dropdowns": 0
+   },
+   "01_introduction.md": {
+    "figures": 3,
+    "dropdowns": 3
+   },
+   "02_datasets_evaluation.md": {
+    "figures": 3,
+    "dropdowns": 3
+   },
+   "03_input_representations.md": {
+    "figures": 3,
+    "dropdowns": 3
+   },
+   "04_architectures.md": {
+    "figures": 3,
+    "dropdowns": 3
+   },
+   "05_foundation_models.md": {
+    "figures": 3,
+    "dropdowns": 3
+   },
+   "06_clinical_applications.md": {
+    "figures": 3,
+    "dropdowns": 3
+   },
+   "07_brain_computer_interfaces.md": {
+    "figures": 3,
+    "dropdowns": 3
+   },
+   "08_cognitive_affective.md": {
+    "figures": 3,
+    "dropdowns": 3
+   },
+   "09_transfer_generalisation.md": {
+    "figures": 3,
+    "dropdowns": 3
+   },
+   "10_interpretability.md": {
+    "figures": 3,
+    "dropdowns": 3
+   },
+   "11_reproducibility.md": {
+    "figures": 4,
+    "dropdowns": 4
+   },
+   "12_conclusion.md": {
+    "figures": 3,
+    "dropdowns": 3
+   },
+   "Methods.md": {
+    "figures": 1,
+    "dropdowns": 1
+   },
+   "evidence_database.md": {
+    "figures": 0,
+    "dropdowns": 0
+   },
+   "provenance.md": {
+    "figures": 0,
+    "dropdowns": 0
+   }
+  },
+  "NO_BARE_AUTHOR_NAMES": {
+   "raw_hits": 3,
+   "exempt": [
+    "content/00_frontmatter.md:2 and :6 - user-fixed review title 'Since Roy et al. (2019)'",
+    "content/02_datasets_evaluation.md:354 - verbatim quoted source sentence in a Provenance margin note, attributed by {cite:p}`Dan2025quantifying`"
+   ],
+   "non_exempt": 0,
+   "note": "same 3 hits exempted at 14V and 19V",
+   "round2_hits": [
+    "00_frontmatter.md:2",
+    "00_frontmatter.md:6",
+    "02_datasets_evaluation.md:354"
+   ]
+  },
+  "CITE_KEYS_EXIST": {
+   "cited_unique_keys": 1785,
+   "bib_entries": {
+    "bytes": 884923,
+    "entries": 1981,
+    "unique": 1981
+   },
+   "unresolved": 0,
+   "note": "matches the 1,785 count now stated in 00_frontmatter.md (x2) and Methods.md Phase 9 sentence"
+  },
+  "BIB_CITE_KEYS_RESOLVE": {
+   "sub1": {
+    "content/references.bib": {
+     "exists": true,
+     "bytes": 884923,
+     "entries": 1981,
+     "unique": 1981
+    }
+   },
+   "sub2_unresolved": 0,
+   "sub3": "n/a: no latex/manuscript.tex (latex/ holds only template/template.tex + template.yml from base d31b516)"
+  },
+  "METHODS_LEDGER_FRESH": {
+   "sub1_no_stale_phrasings": {
+    "result": "pass",
+    "hits": []
+   },
+   "sub2_frame_count": {
+    "result": "pass_with_explained_delta",
+    "methods_value": 195,
+    "methods_line": 394,
+    "live_count": 197,
+    "delta": 2,
+    "extra_frames": [
+     {
+      "id": "167e9d09",
+      "created_at": "2026-12-06T22:36:01.823Z",
+      "role": "this 20V validator"
+     },
+     {
+      "id": "754f53ba",
+      "created_at": "2026-12-06T22:36:40.594Z",
+      "role": "read-only PDF rebuild from review-v1"
+     }
+    ],
+    "push_released_at": "2026-12-06T22:34:51Z",
+    "rule": "coordinator ruling 2 (+/-1 own frame, +/-2 if >1 frame) and coordinator note: delta 2, both frames postdate push",
+    "note": "round 2 re-count: same two post-push frames (167e9d09 this validator, resumed for round 2; 754f53ba PDF rebuild); no new frames"
+   },
+   "sub3_all_21_phrase": {
+    "result": "deferred_by_ruling",
+    "phrase_present": false,
+    "phase21_completion_claims": [],
+    "phase21_status_sentence": "content/Methods.md:423 'Phase 21 (deployment checks) runs after the push and is not part of this commit.'",
+    "other_mentions": [
+     "content/provenance.md:48 'Phase 21 runs on the pushed branch' (future tense)",
+     "content/Methods.md:179 code string '... of 21 phases complete before the push'",
+     "figure text '19 of 21 phases complete before the push'"
+    ]
+   },
+   "sub4_figure_post_phase13": {
+    "result": "pass",
+    "phases_source": "provenance/pipeline_metrics.json phases[] (notebook reads it; no literal list in notebook)",
+    "statuses": {
+     "complete": 18,
+     "complete_with_user_signoff": 1,
+     "this_commit": 1,
+     "pending": 1
+    },
+    "scheduled_or_in_progress": 0,
+    "mtime_note": "fresh-clone mtime is checkout time (uninformative); substituted: content commit ad6558d 2026-12-06T22:34:51Z and fig_methods_pipeline.png artifact 7d4c7b77 created 2026-12-06T21:53:49Z both later than Phase 13 gate a9ea7ded created_at 2026-12-06T04:16:03.908Z; PNG differs from Phase 19 snapshot and reproduces byte-identically from the notebook (sha bc4ffda5...)"
+   },
+   "sub5_ledger_table": {
+    "result": "pass",
+    "n_rows": 20,
+    "ints": true,
+    "range_delims": [],
+    "pending": []
+   }
+  },
+  "PLUGIN_DIRECTIVES_INVOKED": {
+   "registered": {
+    "plugins/evidence-explorer-plugin.mjs": [
+     "evidence-explorer"
+    ],
+    "plugins/figure-lightbox-plugin.mjs": [],
+    "remote AuthorshipExtractor v0.1.6 (releases/latest)": [
+     "authorship-explorer",
+     "authorship-tables"
+    ]
+   },
+   "invocations": {
+    "evidence-explorer": [
+     "content/evidence_database.md"
+    ],
+    "authorship-explorer": [
+     "content/00_frontmatter.md"
+    ],
+    "authorship-tables": [
+     "content/00_frontmatter.md"
+    ]
+   },
+   "role_syntax_misuse": {
+    "evidence-explorer": [],
+    "authorship-explorer": [],
+    "authorship-tables": []
+   },
+   "missing_invocations": [],
+   "transforms_not_directives": [
+    "evidence-data-loader",
+    "figure-lightbox-installer",
+    "authorship-data-loader"
+   ],
+   "round2_note": "authorship-tables invoked at content/00_frontmatter.md:13 (:authors: ./authors.yml); plugin URL left unpinned by template requirement (coordinator decision, recorded)"
+  },
+  "PLUGIN_PAYLOAD_MATCHES_SOURCE": {
+   "bound": {
+    "sections": 12,
+    "findings": 3296,
+    "conflicts": 991,
+    "figure_data": 273,
+    "nonobject_findings": 0
+   },
+   "disk": {
+    "sections": 12,
+    "findings": 3296,
+    "conflicts": 991,
+    "figure_data": 273
+   },
+   "method": "evidence-data-loader transform invoked directly on content/evidence_database.md directive (:evidence-dir: ../evidence, :sections: 12); 0 warnings",
+   "round2": "re-run on 6459f5f: 12/3296/991/273, 0 non-object, equals disk"
+  },
+  "DATA_PLUGIN_NEGATIVE_TEST": {
+   "command": "node scripts/test_evidence_explorer.mjs",
+   "result": "8/8 passed, exit 0",
+   "regression_detection": "no known-bad revision in git history (plugin has one revision, a6194b0); substituted 2 injected regressions: (A) unmatched-JSON throw disabled -> exit 1, 7/8; (B) findings dropped -> exit 1, 6/8",
+   "round2": "re-run on 6459f5f: 8/8, exit 0"
+  },
+  "EVIDENCE_PARAMETERS_HONORED": {
+   "min_papers_per_cluster": {
+    "value": 150,
+    "result": "pass",
+    "per_cluster_unique_doi": {
+     "cluster_01": 280,
+     "cluster_02": 296,
+     "cluster_03": 228,
+     "cluster_04": 226,
+     "cluster_05": 224,
+     "cluster_06": 233,
+     "cluster_07": 234,
+     "cluster_08": 234,
+     "cluster_09": 234,
+     "cluster_10": 195,
+     "cluster_11": 231
+    },
+    "per_section_unique_doi": {
+     "01": 261,
+     "02": 293,
+     "03": 228,
+     "04": 226,
+     "05": 227,
+     "06": 233,
+     "07": 234,
+     "08": 234,
+     "09": 234,
+     "10": 195,
+     "11": 219,
+     "12": 46
+    },
+    "note": "measured per cluster (findings.source_cluster); section_12 is a synthesis package drawing on clusters 01+11 (46 unique DOIs), not a cluster"
+   },
+   "saturation_criterion": {
+    "value": "<2% new unique in last 100",
+    "result": "waived_by_user_signoff",
+    "fired_in": [
+     "cluster_10"
+    ],
+    "not_fired_in": [
+     "cluster_01",
+     "cluster_02",
+     "cluster_03",
+     "cluster_04",
+     "cluster_05",
+     "cluster_06",
+     "cluster_07",
+     "cluster_08",
+     "cluster_09",
+     "cluster_11"
+    ],
+    "logs": {
+     "cluster_01": "03d34c62-469d-4a99-9ad0-a95ce7c0c110",
+     "cluster_02": "9ad546dd-0e20-418f-b040-30a94887e153",
+     "cluster_03": "282fc3ac-ea1d-4815-880c-1d08d893840c",
+     "cluster_04": "9879723a-321f-4ae2-9c09-c87929316a58",
+     "cluster_05": "91f5ea2b-f134-4932-a2fc-b379f8047274",
+     "cluster_06": "ce60ee94-e52f-4ea0-a2ff-e38d7ed25528",
+     "cluster_07": "d43922c1-710d-457a-b4da-820650911b39",
+     "cluster_08": "f46eab07-ada1-4487-9c58-7864be61a43c",
+     "cluster_09": "c4b3cf22-f51f-4b45-8146-f0424e8ac6a3",
+     "cluster_10": "58dad373-db2b-4eb5-9d4f-7f34e8065c9f",
+     "cluster_11": "2377a4e5-dade-4185-97cf-54c4d72f66a4"
+    },
+    "signoff": "Phase 2 gate 6e598c70 (gate_evidence_compliance.json) user_signoff decision=proceed, accepted_documented_exits includes SATURATION_LOGGED; ledger phase_2 complete_with_user_signoff; Methods figure panel b states criterion met in 1 of 11 clusters"
+   },
+   "total_bibliography_target": {
+    "value": 1000,
+    "result": "pass",
+    "total_unique_doi": 2024,
+    "bib_entries": 1981
+   }
+  },
+  "FIGURE_REPRODUCTION": {
+   "notebooks_executed": 38,
+   "byte_identical_to_committed": 38,
+   "committed_equals_registry": 38,
+   "mode": "fresh python subprocess per notebook, MPLBACKEND=Agg, PYTHONPATH=figures/notebooks, cwd=repo root, separate copy of clone",
+   "registry_entries": 38,
+   "figure_refs": 38,
+   "round": "re-run on 6459f5f"
+  },
+  "DROPDOWN_CODE_MATCHES_NOTEBOOK": {
+   "dropdowns": 38,
+   "identical_after_ignoring_cell_separators": 38,
+   "only_difference": "'# ---' cell-separator comment lines inserted between notebook cells"
+  },
+  "AUTHOR_IDENTITY_NOT_PLACEHOLDER": {
+   "names": [
+    "Claude",
+    "Morgan Hough"
+   ],
+   "placeholder_hits": 0,
+   "scope": "content/authors.yml (project.contributors), myst.yml (extends authors.yml; no inline authors), content/*.md byline scan"
+  },
+  "HEADING_STYLE_CONSISTENT": {
+   "problems": 0,
+   "source": "audit_headings() from skills/comprev-critic.md (identical to artifact v59e6190b)"
+  },
+  "REVIEW_REQUEST_CAPTURED": {
+   "txt_utf8": true,
+   "1_txt_exists_nonempty": true,
+   "2_md_headings": {
+    "h1": true,
+    "verbatim": true,
+    "editorial": true
+   },
+   "3_placeholders": [],
+   "4_scope_path": true,
+   "5_include": {
+    "include_lines": [
+     263
+    ],
+    "review_request_h2": [
+     259
+    ],
+    "first_h2": [
+     259,
+     "## Review Request"
+    ]
+   },
+   "txt_sha_matches_scope": true,
+   "round2": {
+    "include_line": [
+     263
+    ],
+    "first_h2": [
+     259,
+     "## Review Request"
+    ]
+   }
+  },
+  "PAGES_ENABLED": {
+   "request": "GET /repos/NeuroTechX/ComputationalReviewDLEEG/pages (GitHub credential, read-only)",
+   "http_status": 200,
+   "build_type": "workflow",
+   "source": {
+    "branch": "main",
+    "path": "/"
+   },
+   "html_url": "https://neurotechx.github.io/ComputationalReviewDLEEG/",
+   "status": null,
+   "note": "Pages is configured on the repository (workflow build from main); deploy workflows trigger on main only, so review-v1 is not deployed. Validator cannot determine when Pages was configured; the push record states no settings were changed."
+  },
+  "SECRET_SCAN": {
+   "hits": 0,
+   "files_over_50MB": 0
+  }
+ },
+ "forbidden_lexicon": {
+  "result": "pass",
+  "scope": "scan_prose over content/*.md, content/*.yml, content/*.yaml, provenance/*.md (no manuscript.tex in tree)",
+  "raw_hits": 25,
+  "non_exempt": 0,
+  "scoped_exclusions": [
+   {
+    "file": "content/02_datasets_evaluation.md",
+    "line": 446,
+    "term": "prediction error",
+    "justification": "scientific sense: age-prediction error = MAE regression metric"
+   },
+   {
+    "file": "content/07_brain_computer_interfaces.md",
+    "line": 453,
+    "term": "batch",
+    "justification": "scientific sense: batch normalisation / test batch / batch size (network layer or test-time data batch)"
+   },
+   {
+    "file": "content/09_transfer_generalisation.md",
+    "line": 172,
+    "term": "batch",
+    "justification": "scientific sense: batch normalisation / test batch / batch size (network layer or test-time data batch)"
+   },
+   {
+    "file": "content/09_transfer_generalisation.md",
+    "line": 573,
+    "term": "batch",
+    "justification": "scientific sense: batch normalisation / test batch / batch size (network layer or test-time data batch)"
+   },
+   {
+    "file": "content/09_transfer_generalisation.md",
+    "line": 580,
+    "term": "batch",
+    "justification": "scientific sense: batch normalisation / test batch / batch size (network layer or test-time data batch)"
+   },
+   {
+    "file": "content/09_transfer_generalisation.md",
+    "line": 580,
+    "term": "batch",
+    "justification": "scientific sense: batch normalisation / test batch / batch size (network layer or test-time data batch)"
+   },
+   {
+    "file": "content/09_transfer_generalisation.md",
+    "line": 591,
+    "term": "batch",
+    "justification": "scientific sense: batch normalisation / test batch / batch size (network layer or test-time data batch)"
+   },
+   {
+    "file": "content/09_transfer_generalisation.md",
+    "line": 594,
+    "term": "batch",
+    "justification": "scientific sense: batch normalisation / test batch / batch size (network layer or test-time data batch)"
+   },
+   {
+    "file": "content/09_transfer_generalisation.md",
+    "line": 596,
+    "term": "batch",
+    "justification": "scientific sense: batch normalisation / test batch / batch size (network layer or test-time data batch)"
+   },
+   {
+    "file": "content/09_transfer_generalisation.md",
+    "line": 636,
+    "term": "batch",
+    "justification": "scientific sense: batch normalisation / test batch / batch size (network layer or test-time data batch)"
+   },
+   {
+    "file": "content/Methods.md",
+    "lines": [
+     387,
+     451,
+     452,
+     453,
+     535
+    ],
+    "terms": [
+     "orchestrator",
+     "scaffold",
+     "verdict"
+    ],
+    "hits": 13,
+    "justification": "coordinator ruling 4: designated process-disclosure page (skills table)"
+   },
+   {
+    "file": "provenance/review_request.md",
+    "lines": [
+     23,
+     25
+    ],
+    "terms": [
+     "orchestrator"
+    ],
+    "hits": 2,
+    "justification": "coordinator ruling 4: verbatim review request (included in Methods)"
+   }
+  ],
+  "round2": {
+   "non_exempt": 0,
+   "scientific_scoped": 10,
+   "exempt_page_hits": {
+    "content/Methods.md": 8,
+    "provenance/review_request.md": 2
+   },
+   "frontmatter_hits": 0
+  }
+ },
+ "coordinator_rulings": [
+  {
+   "n": 1,
+   "check": "METHODS_LEDGER_FRESH sub-check 3",
+   "ruling": "'All 21 pipeline phases completed' added in follow-up commit after Phase 21",
+   "applied": "recorded deferred_by_ruling (not pass); verified no sentence claims Phase 21 complete (Methods.md:423 states Phase 21 runs after the push)"
+  },
+  {
+   "n": 2,
+   "check": "METHODS_LEDGER_FRESH sub-check 2",
+   "ruling": "compare with host.frames(...max_results=500) count; +/-1 own frame, +/-2 if >1 frame; coordinator note: expected 197 with 167e9d09 + 754f53ba",
+   "applied": "Methods 195 vs live 197; delta 2 = this validator + PDF-rebuild frame, both created after 2026-12-06T22:34Z -> pass_with_explained_delta"
+  },
+  {
+   "n": 3,
+   "check": "PAGES_ENABLED",
+   "ruling": "branch-only push; read-only GET pages; mark not_applicable_branch_only with observed status",
+   "applied": "GET returned 200 (build_type workflow, source main); marked not_applicable_branch_only"
+  },
+  {
+   "n": 4,
+   "check": "NO_PROCESS_LANGUAGE / FORBIDDEN_LEXICON",
+   "ruling": "Methods.md, provenance.md, skills table and verbatim review request are designated process-disclosure pages",
+   "applied": "Methods.md 13 hits (skills table lines 451-453, lines 387/535 verdict) and provenance/review_request.md 2 hits exempted; provenance.md 0 hits"
+  },
+  {
+   "n": 5,
+   "check": "Phase 14 PDF",
+   "ruling": "PDF not part of this push; do not fail on absence",
+   "applied": "applied; correction to premise: latex/ exists in tree but holds only the upstream template (latex/template/template.tex, template.yml, unchanged from base d31b516); no manuscript .tex. gate_repository_push.json signature_checks.tex says 'no .tex files in tree', which is inaccurate for template.tex (informational); round 2: gate_repository_push.json tex note now corrected"
+  },
+  {
+   "n": 6,
+   "check": "PLUGIN_DIRECTIVES_INVOKED remedy",
+   "ruling": "myst.yml plugin URL left unpinned: template requires preserving the AuthorshipExtractor release URL",
+   "applied": "recorded; check passes on the added invocation; unpinned-URL drift risk remains an observation"
+  }
+ ],
+ "failures": [],
+ "observations": [
+  "myst.yml loads AuthorshipExtractor from releases/latest (unpinned by template requirement); a future release could add or rename directives and re-open PLUGIN_DIRECTIVES_INVOKED.",
+  "EVIDENCE_PARAMETERS_HONORED saturation sub-criterion fired in 1 of 11 clusters; accepted only via Phase 2 user sign-off (not a validator pass)."
+ ],
+ "validated_at": "2026-12-06T22:55:49Z",
+ "round": 2,
+ "round_history": [
+  {
+   "round": 1,
+   "gate": "fail",
+   "head": "ba7a8c882ce26f00407ba071a2f25cddc11142c8",
+   "artifact_version_id": "731bd26e-e5c6-4ae4-acaa-e8fda4bfc000",
+   "failures": [
+    {
+     "check": "PLUGIN_DIRECTIVES_INVOKED",
+     "file": "myst.yml:31",
+     "fragment": "project.plugins[0] = https://github.com/AllenNeuralDynamics/AuthorshipExtractor/releases/latest/download/authorship-plugin.mjs (resolves to v0.1.6, published 2026-11-03) registers directives ['authorship-explorer','authorship-tables'] (directives: [authorshipDirective, staticDirective]); 'authorship-tables' has 0 :::{authorship-tables} invocations across content/*.md",
+     "remedy": "Either (a) add a :::{authorship-tables} block (e.g. in content/00_frontmatter.md after the authorship-explorer block; it renders static CRediT/section-contribution tables for HTML and PDF export), or (b) obtain a coordinator ruling that unused alternative directives of a remote third-party plugin are out of scope for #21. Independently, pin the plugin URL to the v0.1.6 release instead of releases/latest so the registered-directive set cannot drift between gates.",
+     "severity": "non-content; one-line fix or ruling",
+     "pre_existing": true,
+     "note": "Pre-existing since Phase 14: v0.1.6 predates 14V, whose check_details listed only 'authorship-explorer' for the remote plugin."
+    }
+   ],
+   "build_log_version_id": "cc7153aa-041e-43c2-9553-13e4b954b196",
+   "build_log_artifact_id": "b09fbf4d-9ffd-4048-83f5-c70a44e11d40"
+  }
+ ]
+}
