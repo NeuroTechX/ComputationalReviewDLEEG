@@ -13,7 +13,7 @@ This page records how the review was produced. Each phase of the production pipe
 | Phase ledger | `provenance/phase_ledger.json` |
 | Run metrics | `provenance/pipeline_metrics.json` |
 | Toolchain versions | `provenance/myst_toolchain_versions.txt` |
-| Phases with a gate record | 21 of 21 (Phase 21 Tier B awaits a deployment) |
+| Phases with a gate record | 21 of 21 |
 
 The Methods chapter ({ref}`sec-methods-pipeline`) describes what each phase did and which interventions were made; this page lists the records.
 
@@ -44,9 +44,9 @@ The Methods chapter ({ref}`sec-methods-pipeline`) describes what each phase did 
 | 19V | Fix application validation | pass | `4288ff13-05eb-472e-b4c5-e9514cdbcd85` | `provenance/gates/gate_fix_application_validation.json` |
 | 20 | Repository push | complete | push record | `provenance/gates/gate_repository_push.json` |
 | 20V | Repository push validation | pass (round 2) | `a609b505-4cd7-4652-87fe-e8fff07da59a` | `provenance/gates/gate_repository_push_validation.json` |
-| 21 | Deployment checks | Tier A pass; Tier B awaits a deployment | `4419e561-ef42-4712-b4d3-bc114dd02d25` | `provenance/gates/gate_phase21_deploy_polish_attempt_2.json` (attempt 1: `gate_phase21_deploy_polish.json`) |
+| 21 | Deployment checks | Tier A pass; Tier B scripted checks pass; browser checklist run at desktop width | `4419e561-ef42-4712-b4d3-bc114dd02d25` | `provenance/gates/gate_phase21_deploy_polish_attempt_2.json` (attempt 1: `gate_phase21_deploy_polish.json`); Tier B: `provenance/gates/gate_phase21_tier_b.json` |
 
-Phase 21 checks that need a live deployment are listed in `provenance/manual_phase21_checklist.md`.
+Phase 21 checks that need a live deployment are listed in `provenance/manual_phase21_checklist.md`. The scripted ones were run after deployment and are recorded in `provenance/gates/gate_phase21_tier_b.json`, which also lists the browser items not yet checked.
 
 ## Figure Regeneration
 

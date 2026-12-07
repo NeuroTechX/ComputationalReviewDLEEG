@@ -1,0 +1,86 @@
+{
+ "gate": "phase21_deploy_polish_tier_b",
+ "verdict": "PASS",
+ "run_at": "2026-12-07T00:59:44Z",
+ "site": "https://neurotechx.github.io/ComputationalReviewDLEEG",
+ "deployed_commit": "7515216",
+ "deploy_workflow_run": "https://github.com/NeuroTechX/ComputationalReviewDLEEG/actions/runs/47725088717",
+ "method": "Scripted read-only checks from outside the run sandbox (tierb_check.py), plus a manual browser spot check. Not run by a pipeline validator frame.",
+ "checks": {
+  "BUILD_GREEN_AT_HEAD": {
+   "pass": true,
+   "note": "Build and deploy jobs green on main; 0 MyST errors in the pull-request build log."
+  },
+  "PER_PAGE_HTTP_200": {
+   "pass": true,
+   "pages": {
+    "/": 200,
+    "introduction": 200,
+    "datasets-evaluation": 200,
+    "input-representations": 200,
+    "architectures": 200,
+    "foundation-models": 200,
+    "clinical-applications": 200,
+    "brain-computer-interfaces": 200,
+    "cognitive-affective": 200,
+    "transfer-generalisation": 200,
+    "interpretability": 200,
+    "reproducibility": 200,
+    "conclusion": 200,
+    "methods": 200,
+    "evidence-database": 200,
+    "provenance": 200
+   }
+  },
+  "FIGURE_ASSETS_RESOLVE": {
+   "pass": true,
+   "assets_checked": 58,
+   "images": 40,
+   "note": "40 images = 38 figures and 2 static authorship charts."
+  },
+  "NO_RAW_MARKUP_LEAK": {
+   "pass": true,
+   "hits": []
+  },
+  "EXTERNAL_LINK_HEALTH": {
+   "pass": true,
+   "links_checked": 1820,
+   "hard_fail": 1,
+   "soft_fail": 330,
+   "hard_rate": 0.0005,
+   "threshold": 0.02,
+   "hard_list": [
+    {
+     "url": "https://doi.org/10.5281/zenodo.24377196",
+     "status": 410
+    }
+   ],
+   "note": "Soft failures are HTTP 401/403/405/406/429/503 responses, counted as publisher bot protection and not rechecked in a browser. The one hard failure is the Zenodo record cited as Islam2026eeg (HTTP 410, record withdrawn)."
+  }
+ },
+ "browser_spot_check": {
+  "scope": "All 16 pages in Chrome on Linux, desktop width, dark theme. Per-page figure checks were scripted in the page; explorer and authorship checks were done by hand.",
+  "confirmed": [
+   "Title and subtitle render once; no frontmatter leak; AI disclosure renders",
+   "Authorship explorer expands and shows both contributors; 2 CRediT charts load",
+   "Author byline renders on the Evidence Database page",
+   "Figures: 38 of 38 load on 13 pages, numbered 1 to 38 without gaps (introduction 3, datasets-evaluation 3, input-representations 3, architectures 3, foundation-models 3, clinical-applications 3, brain-computer-interfaces 3, cognitive-affective 3, transfer-generalisation 3, interpretability 3, reproducibility 4, conclusion 3, methods 1)",
+   "Lightbox opens and closes on the first figure of each of the 13 figure pages (close button; Esc confirmed on one page)",
+   "Figure code dropdowns: 38 of 38 expand to code, with no stray :open: text",
+   "No raw directive, cite-role or ref-role text on any page",
+   "Evidence explorer overview totals: 3296 findings, 991 conflicts, 273 figure comparisons",
+   "Evidence explorer: Findings search for 'TUAB' filters the list; Conflicts view shows both sides with DOI links; Figure Data view lists comparisons"
+  ],
+  "not_confirmed": [
+   "Mobile-width layout",
+   "Citation hover previews and margin-note placement",
+   "Explorer section and status filters; clearing the search",
+   "Figure cross-reference jumps between pages",
+   "Lightbox on figures other than the first on each page; click-outside close",
+   "Other browsers"
+  ],
+  "advisory": [
+   "Evidence explorer table has low contrast in the dark theme"
+  ]
+ }
+}
