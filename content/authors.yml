@@ -1,6 +1,11 @@
 version: 1
 
 project:
+  # Byline: references the contributor ids below. The AI tool stays in
+  # contributors (CRediT tables) and the disclosure, not the byline.
+  authors:
+    - morgan-hough
+
   affiliations:
     - id: anthropic
       name: Anthropic

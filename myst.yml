@@ -28,7 +28,7 @@ project:
     code:
       continue: true
   plugins:
-    - https://github.com/AllenNeuralDynamics/AuthorshipExtractor/releases/latest/download/authorship-plugin.mjs
+    - https://github.com/AllenNeuralDynamics/AuthorshipExtractor/releases/download/v0.1.6/authorship-plugin.mjs
     - plugins/evidence-explorer-plugin.mjs
     - plugins/figure-lightbox-plugin.mjs
   github: https://github.com/NeuroTechX/ComputationalReviewDLEEG
